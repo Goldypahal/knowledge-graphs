@@ -1737,10 +1737,10 @@
     "url": "https://github.com/Goldypahal/FFRE",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 93,
-    "files": 433,
+    "commits": 96,
+    "files": 472,
     "first_commit": "2026-08-13",
-    "last_commit": "2026-11-12",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -2107,8 +2107,17 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "FastAPI"
+   }
+  },
+  {
+   "id": "lib:pip:ffire-bench",
+   "label": "ffire-bench",
+   "type": "Library",
+   "props": {
+    "ecosystem": "pip",
+    "used_by_projects": 1
    }
   },
   {
@@ -2243,7 +2252,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 4,
+    "used_by_projects": 3,
     "technology": "dotenv"
    }
   },
@@ -2272,7 +2281,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 4,
+    "used_by_projects": 3,
     "technology": "Redis"
    }
   },
@@ -2321,7 +2330,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "Uvicorn"
    }
   },
@@ -2392,7 +2401,7 @@
    "label": "Fullstack",
    "type": "Project",
    "props": {
-    "title": "EXP-3/1.2 — Role-Based Access Control (RBAC)",
+    "title": "EXP-3/1.1 — Authentication & RBAC (Mock)",
     "description": "Full-stack web development lab experiments (React + Vite apps such as a multi-platform post composer).",
     "url": "https://github.com/Goldypahal/Fullstack",
     "owner": "Goldypahal",
@@ -2598,7 +2607,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 2,
+    "used_by_projects": 1,
     "technology": "Pillow"
    }
   },
@@ -2661,28 +2670,16 @@
    "label": "HR-tracker",
    "type": "Project",
    "props": {
-    "title": "HR-tracker",
+    "title": "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)",
     "description": "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.",
     "url": "https://github.com/Goldypahal/HR-tracker",
     "owner": "Goldypahal",
-    "status": "dormant",
-    "commits": 16,
-    "files": 7750,
+    "status": "active",
+    "commits": 17,
+    "files": 7721,
     "first_commit": "2026-02-04",
-    "last_commit": "2026-04-01",
+    "last_commit": "2026-11-20",
     "kind": "product"
-   }
-  },
-  {
-   "id": "component:HR-tracker/HR/client",
-   "label": "HR/client",
-   "type": "Component",
-   "props": {
-    "project": "HR-tracker",
-    "role": "frontend",
-    "ecosystems": [
-     "npm"
-    ]
    }
   },
   {
@@ -2779,14 +2776,6 @@
    "type": "Technology",
    "props": {
     "category": "Realtime / messaging"
-   }
-  },
-  {
-   "id": "tech:TimescaleDB",
-   "label": "TimescaleDB",
-   "type": "Technology",
-   "props": {
-    "category": "Database / storage"
    }
   },
   {
@@ -2919,7 +2908,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 2
+    "used_by_projects": 3
    }
   },
   {
@@ -2929,24 +2918,6 @@
    "props": {
     "ecosystem": "npm",
     "used_by_projects": 2
-   }
-  },
-  {
-   "id": "lib:npm:@typescript-eslint/eslint-plugin",
-   "label": "@typescript-eslint/eslint-plugin",
-   "type": "Library",
-   "props": {
-    "ecosystem": "npm",
-    "used_by_projects": 1
-   }
-  },
-  {
-   "id": "lib:npm:@typescript-eslint/parser",
-   "label": "@typescript-eslint/parser",
-   "type": "Library",
-   "props": {
-    "ecosystem": "npm",
-    "used_by_projects": 1
    }
   },
   {
@@ -3081,7 +3052,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 3,
+    "used_by_projects": 4,
     "technology": "PostgreSQL"
    }
   },
@@ -3181,22 +3152,6 @@
    }
   },
   {
-   "id": "service:Firebase",
-   "label": "Firebase",
-   "type": "Service",
-   "props": {
-    "category": "Database / storage"
-   }
-  },
-  {
-   "id": "service:JWT",
-   "label": "JWT",
-   "type": "Service",
-   "props": {
-    "category": "Auth / security"
-   }
-  },
-  {
    "id": "service:Kafka",
    "label": "Kafka",
    "type": "Service",
@@ -3221,16 +3176,14 @@
    }
   },
   {
-   "id": "service:TimescaleDB",
-   "label": "TimescaleDB",
-   "type": "Service",
-   "props": {
-    "category": "Database / storage"
-   }
-  },
-  {
    "id": "concept:Real-time tracking / IoT",
    "label": "Real-time tracking / IoT",
+   "type": "Concept",
+   "props": {}
+  },
+  {
+   "id": "concept:Women / personal safety",
+   "label": "Women / personal safety",
    "type": "Concept",
    "props": {}
   },
@@ -3384,11 +3337,19 @@
    }
   },
   {
+   "id": "service:JWT",
+   "label": "JWT",
+   "type": "Service",
+   "props": {
+    "category": "Auth / security"
+   }
+  },
+  {
    "id": "project:MMRA",
    "label": "MMRA",
    "type": "Project",
    "props": {
-    "title": "Multi-Agent vs Single-Model Research Framework",
+    "title": "MMRA Extended Adversarial Test Set",
     "description": "Research study comparing multi-agent and single-model LLM reasoning across 4 conditions, 7 task categories and 140 tasks, using OpenRouter models.",
     "url": "https://github.com/Goldypahal/MMRA",
     "owner": "Goldypahal",
@@ -3804,7 +3765,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 4,
+    "used_by_projects": 3,
     "technology": "Sentence Transformers"
    }
   },
@@ -3931,7 +3892,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 3,
+    "used_by_projects": 2,
     "technology": "Hugging Face Transformers"
    }
   },
@@ -3945,10 +3906,10 @@
     "url": "https://github.com/Goldypahal/ResearchReel",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 27,
-    "files": 422,
+    "commits": 33,
+    "files": 435,
     "first_commit": "2026-06-29",
-    "last_commit": "2026-11-13",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -4064,6 +4025,15 @@
   {
    "id": "lib:npm:@sentry/nextjs",
    "label": "@sentry/nextjs",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:@sentry/node",
+   "label": "@sentry/node",
    "type": "Library",
    "props": {
     "ecosystem": "npm",
@@ -4910,15 +4880,17 @@
    }
   },
   {
+   "id": "service:Firebase",
+   "label": "Firebase",
+   "type": "Service",
+   "props": {
+    "category": "Database / storage"
+   }
+  },
+  {
    "id": "platform:Kaggle",
    "label": "Kaggle",
    "type": "Platform",
-   "props": {}
-  },
-  {
-   "id": "concept:Women / personal safety",
-   "label": "Women / personal safety",
-   "type": "Concept",
    "props": {}
   },
   {
@@ -5156,15 +5128,15 @@
    "label": "campusRideshare",
    "type": "Project",
    "props": {
-    "title": "campusRideshare",
+    "title": "CampusRideshare",
     "description": "Campus ride-sharing platform with ML-ranked smart matching, atomic seat booking, WebSocket messaging and safety verification.",
     "url": "https://github.com/Goldypahal/campusRideshare",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 7,
-    "files": 116,
+    "commits": 20,
+    "files": 165,
     "first_commit": "2025-09-08",
-    "last_commit": "2026-10-18",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -5237,15 +5209,15 @@
    "label": "jarvis",
    "type": "Project",
    "props": {
-    "title": "NEXUS: Advanced AI Personal Assistant",
-    "description": "This project implements NEXUS (Neural Executive Understanding System), an advanced AI personal assistant designed to transcend conventional assistant capabilities.",
+    "title": "Jarvis + Oblivion",
+    "description": "Jarvis is an executive personal desktop interface powered by Oblivion, an autonomous, sandboxed coding and automation engine written in Rust.",
     "url": "https://github.com/Goldypahal/jarvis",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 7,
-    "files": 157,
+    "commits": 93,
+    "files": 407,
     "first_commit": "2026-09-09",
-    "last_commit": "2026-11-15",
+    "last_commit": "2026-11-22",
     "kind": "personal"
    }
   },
@@ -5276,57 +5248,6 @@
    }
   },
   {
-   "id": "tech:NLTK",
-   "label": "NLTK",
-   "type": "Technology",
-   "props": {
-    "category": "ML / data science"
-   }
-  },
-  {
-   "id": "tech:PyAudio",
-   "label": "PyAudio",
-   "type": "Technology",
-   "props": {
-    "category": "Computer vision / audio"
-   }
-  },
-  {
-   "id": "tech:spaCy",
-   "label": "spaCy",
-   "type": "Technology",
-   "props": {
-    "category": "ML / data science"
-   }
-  },
-  {
-   "id": "lib:pip:asyncio",
-   "label": "asyncio",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1
-   }
-  },
-  {
-   "id": "lib:pip:black",
-   "label": "black",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1
-   }
-  },
-  {
-   "id": "lib:pip:flake8",
-   "label": "flake8",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1
-   }
-  },
-  {
    "id": "lib:pip:flask",
    "label": "flask",
    "type": "Library",
@@ -5334,74 +5255,6 @@
     "ecosystem": "pip",
     "used_by_projects": 1,
     "technology": "Flask"
-   }
-  },
-  {
-   "id": "lib:pip:mypy",
-   "label": "mypy",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 2
-   }
-  },
-  {
-   "id": "lib:pip:nltk",
-   "label": "nltk",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 2,
-    "technology": "NLTK"
-   }
-  },
-  {
-   "id": "lib:pip:opencv-python",
-   "label": "opencv-python",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1,
-    "technology": "OpenCV"
-   }
-  },
-  {
-   "id": "lib:pip:pyaudio",
-   "label": "pyaudio",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1,
-    "technology": "PyAudio"
-   }
-  },
-  {
-   "id": "lib:pip:spacy",
-   "label": "spacy",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1,
-    "technology": "spaCy"
-   }
-  },
-  {
-   "id": "lib:pip:sqlite3",
-   "label": "sqlite3",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1,
-    "technology": "SQLite"
-   }
-  },
-  {
-   "id": "lib:pip:typing-extensions",
-   "label": "typing-extensions",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1
    }
   },
   {
@@ -5490,6 +5343,14 @@
    }
   },
   {
+   "id": "tech:NLTK",
+   "label": "NLTK",
+   "type": "Technology",
+   "props": {
+    "category": "ML / data science"
+   }
+  },
+  {
    "id": "lib:pip:accelerate",
    "label": "accelerate",
    "type": "Library",
@@ -5571,6 +5432,25 @@
    "props": {
     "ecosystem": "pip",
     "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:pip:mypy",
+   "label": "mypy",
+   "type": "Library",
+   "props": {
+    "ecosystem": "pip",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:pip:nltk",
+   "label": "nltk",
+   "type": "Library",
+   "props": {
+    "ecosystem": "pip",
+    "used_by_projects": 1,
+    "technology": "NLTK"
    }
   },
   {
@@ -6929,6 +6809,15 @@
   },
   {
    "source": "project:EV-optimal-charging-planner-for-long-routes",
+   "target": "language:Python",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 1,
+    "share": 0.077
+   }
+  },
+  {
+   "source": "project:EV-optimal-charging-planner-for-long-routes",
    "target": "language:HTML",
    "type": "WRITTEN_IN",
    "props": {
@@ -6939,15 +6828,6 @@
   {
    "source": "project:EV-optimal-charging-planner-for-long-routes",
    "target": "language:JavaScript",
-   "type": "WRITTEN_IN",
-   "props": {
-    "files": 1,
-    "share": 0.077
-   }
-  },
-  {
-   "source": "project:EV-optimal-charging-planner-for-long-routes",
-   "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
     "files": 1,
@@ -8385,8 +8265,8 @@
    "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 179,
-    "share": 0.734
+    "files": 200,
+    "share": 0.752
    }
   },
   {
@@ -8395,7 +8275,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 55,
-    "share": 0.225
+    "share": 0.207
    }
   },
   {
@@ -8403,8 +8283,8 @@
    "target": "language:HTML",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 6,
-    "share": 0.025
+    "files": 7,
+    "share": 0.026
    }
   },
   {
@@ -8413,7 +8293,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 3,
-    "share": 0.012
+    "share": 0.011
    }
   },
   {
@@ -8674,6 +8554,7 @@
    "type": "USES",
    "props": {
     "via": [
+     ".",
      "backend",
      "imports"
     ]
@@ -8990,6 +8871,7 @@
    "type": "USES",
    "props": {
     "via": [
+     ".",
      "backend",
      "imports"
     ]
@@ -9414,6 +9296,16 @@
   },
   {
    "source": "project:FFRE",
+   "target": "lib:pip:ffire-bench",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:FFRE",
    "target": "lib:pip:joblib",
    "type": "DEPENDS_ON",
    "props": {
@@ -9592,6 +9484,7 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
+     ".",
      "backend"
     ]
    }
@@ -9602,6 +9495,7 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
+     ".",
      "backend"
     ]
    }
@@ -9664,6 +9558,7 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
+     ".",
      "backend"
     ]
    }
@@ -9870,7 +9765,7 @@
    "type": "ABOUT",
    "props": {
     "source": "readme",
-    "mentions": 28
+    "mentions": 31
    }
   },
   {
@@ -9914,7 +9809,7 @@
    "target": "project:FFRE",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 81
+    "commits": 84
    }
   },
   {
@@ -10004,25 +9899,7 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-3/1.2",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Fullstack/EXP-1/1.2",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Fullstack/EXP-2/1.1",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Fullstack/EXP-1/1.1",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -10034,7 +9911,25 @@
    "props": {}
   },
   {
+   "source": "component:Fullstack/EXP-3/1.2",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
    "source": "component:Fullstack/EXP-3/1.1",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-1/1.2",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-1/1.1",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -10052,12 +9947,6 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-3/1.2",
-   "target": "tech:React Router",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Fullstack/EXP-3/1.1",
    "target": "tech:React Router",
    "type": "USES",
@@ -10065,6 +9954,12 @@
   },
   {
    "source": "component:Fullstack/EXP-2/1.2",
+   "target": "tech:React Router",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-3/1.2",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
@@ -10083,12 +9978,6 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-3/1.2",
-   "target": "tech:Redux",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Fullstack/EXP-3/1.1",
    "target": "tech:Redux",
    "type": "USES",
@@ -10102,6 +9991,12 @@
   },
   {
    "source": "component:Fullstack/EXP-2/1.2",
+   "target": "tech:Redux",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-3/1.2",
    "target": "tech:Redux",
    "type": "USES",
    "props": {}
@@ -10122,25 +10017,7 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-3/1.2",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Fullstack/EXP-1/1.2",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Fullstack/EXP-2/1.1",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Fullstack/EXP-1/1.1",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -10152,7 +10029,25 @@
    "props": {}
   },
   {
+   "source": "component:Fullstack/EXP-3/1.2",
+   "target": "tech:Vite",
+   "type": "USES",
+   "props": {}
+  },
+  {
    "source": "component:Fullstack/EXP-3/1.1",
+   "target": "tech:Vite",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-1/1.2",
+   "target": "tech:Vite",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-1/1.1",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -10784,8 +10679,8 @@
    "target": "language:TypeScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 107,
-    "share": 0.817
+    "files": 95,
+    "share": 0.812
    }
   },
   {
@@ -10794,7 +10689,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 15,
-    "share": 0.115
+    "share": 0.128
    }
   },
   {
@@ -10803,14 +10698,8 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 3,
-    "share": 0.023
+    "share": 0.026
    }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "component:HR-tracker/HR/client",
-   "type": "HAS_COMPONENT",
-   "props": {}
   },
   {
    "source": "project:HR-tracker",
@@ -10830,16 +10719,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Axios",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -10885,16 +10767,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:ESLint",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -10924,16 +10799,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Framer Motion",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -10996,16 +10864,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Leaflet",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -11019,16 +10880,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Lucide icons",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -11132,16 +10986,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -11155,16 +11002,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:React Router",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -11179,7 +11019,6 @@
    "props": {
     "via": [
      ".",
-     "HR",
      "server"
     ]
    }
@@ -11196,16 +11035,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Redux",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -11229,17 +11061,10 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client",
      "server"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Socket.IO",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/server",
@@ -11259,16 +11084,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Tailwind CSS",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -11294,31 +11112,14 @@
   },
   {
    "source": "project:HR-tracker",
-   "target": "tech:TimescaleDB",
-   "type": "USES",
-   "props": {
-    "via": [
-     "HR"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client",
      "server"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:TypeScript",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/server",
@@ -11338,16 +11139,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -11361,16 +11155,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "server"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Vitest",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/server",
@@ -11514,7 +11301,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11605,7 +11391,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11667,7 +11452,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11678,7 +11462,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11695,31 +11478,10 @@
   },
   {
    "source": "project:HR-tracker",
-   "target": "lib:npm:@typescript-eslint/eslint-plugin",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "HR/client"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "lib:npm:@typescript-eslint/parser",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "HR/client"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
    "target": "lib:npm:@vitejs/plugin-react",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11730,7 +11492,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11741,7 +11502,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11794,7 +11554,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11815,7 +11574,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11826,7 +11584,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11837,7 +11594,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11874,7 +11630,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11953,7 +11708,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -11970,7 +11724,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12059,7 +11812,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12080,7 +11832,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12091,7 +11842,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12112,7 +11862,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12123,7 +11872,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12140,7 +11888,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12151,7 +11898,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12194,7 +11940,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12211,7 +11956,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12242,7 +11986,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client",
      "server"
     ]
@@ -12274,7 +12017,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -12285,7 +12027,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "server"
     ]
    }
@@ -12328,26 +12069,6 @@
   },
   {
    "source": "project:HR-tracker",
-   "target": "service:Firebase",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
-     "env"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "service:JWT",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
-     "env"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
    "target": "service:Kafka",
    "type": "CONNECTS_TO",
    "props": {
@@ -12378,41 +12099,11 @@
   },
   {
    "source": "project:HR-tracker",
-   "target": "service:PostgreSQL",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
-     "env"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
    "target": "service:Redis",
    "type": "CONNECTS_TO",
    "props": {
     "detected_from": [
      "docker-compose",
-     "env"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "service:TimescaleDB",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
-     "docker-compose"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "service:Twilio",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
      "env"
     ]
    }
@@ -12454,11 +12145,38 @@
    }
   },
   {
+   "source": "project:HR-tracker",
+   "target": "concept:Authentication & access control",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 7
+   }
+  },
+  {
+   "source": "project:HR-tracker",
+   "target": "concept:Route optimisation",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 2
+   }
+  },
+  {
+   "source": "project:HR-tracker",
+   "target": "concept:Women / personal safety",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 2
+   }
+  },
+  {
    "source": "person:HR Bus Tracker Dev",
    "target": "project:HR-tracker",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 16
+    "commits": 17
    }
   },
   {
@@ -15238,20 +14956,20 @@
   },
   {
    "source": "project:ResearchReel",
-   "target": "language:TypeScript",
+   "target": "language:JavaScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 126,
-    "share": 0.394
+    "files": 130,
+    "share": 0.395
    }
   },
   {
    "source": "project:ResearchReel",
-   "target": "language:JavaScript",
+   "target": "language:TypeScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 125,
-    "share": 0.391
+    "files": 130,
+    "share": 0.395
    }
   },
   {
@@ -15260,7 +14978,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 66,
-    "share": 0.206
+    "share": 0.201
    }
   },
   {
@@ -15904,13 +15622,13 @@
    }
   },
   {
-   "source": "component:ResearchReel/e2e",
+   "source": "component:ResearchReel/frontend",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:ResearchReel/frontend",
+   "source": "component:ResearchReel/e2e",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
@@ -16127,6 +15845,16 @@
    "props": {
     "via": [
      "frontend"
+    ]
+   }
+  },
+  {
+   "source": "project:ResearchReel",
+   "target": "lib:npm:@sentry/node",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "backend"
     ]
    }
   },
@@ -16991,7 +16719,7 @@
    "target": "project:ResearchReel",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 27
+    "commits": 33
    }
   },
   {
@@ -17852,7 +17580,7 @@
   },
   {
    "source": "project:Shield",
-   "target": "language:CSS",
+   "target": "language:Jupyter Notebook",
    "type": "WRITTEN_IN",
    "props": {
     "files": 3,
@@ -17861,7 +17589,7 @@
   },
   {
    "source": "project:Shield",
-   "target": "language:Jupyter Notebook",
+   "target": "language:CSS",
    "type": "WRITTEN_IN",
    "props": {
     "files": 3,
@@ -18049,25 +17777,25 @@
    }
   },
   {
-   "source": "component:Shield/backend/routing",
-   "target": "tech:NumPy",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Shield/backend/ml/models/scream_detection",
-   "target": "tech:NumPy",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Shield/backend",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
   },
   {
+   "source": "component:Shield/backend/routing",
+   "target": "tech:NumPy",
+   "type": "USES",
+   "props": {}
+  },
+  {
    "source": "component:Shield/app/assets/models",
+   "target": "tech:NumPy",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
@@ -19388,13 +19116,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/code-collab/server",
+   "source": "component:Skill-Bridge/aptitude_quiz/backend",
    "target": "tech:CORS",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/aptitude_quiz/backend",
+   "source": "component:Skill-Bridge/code-collab/server",
    "target": "tech:CORS",
    "type": "USES",
    "props": {}
@@ -19411,13 +19139,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
@@ -19435,7 +19163,7 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/code-collab/server",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Express",
    "type": "USES",
    "props": {}
@@ -19447,7 +19175,7 @@
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab/server",
    "target": "tech:Express",
    "type": "USES",
    "props": {}
@@ -19465,13 +19193,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Lucide icons",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:Lucide icons",
    "type": "USES",
    "props": {}
@@ -19557,13 +19285,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:React",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -19580,13 +19308,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
@@ -19605,7 +19333,7 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
@@ -19623,7 +19351,7 @@
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
@@ -19661,13 +19389,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -20650,8 +20378,17 @@
    "target": "language:TypeScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 96,
-    "share": 0.932
+    "files": 115,
+    "share": 0.898
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "language:HTML",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 5,
+    "share": 0.039
    }
   },
   {
@@ -20660,7 +20397,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
-    "share": 0.039
+    "share": 0.031
    }
   },
   {
@@ -20765,6 +20502,16 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "tech:PostgreSQL",
+   "type": "USES",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "tech:Pydantic",
    "type": "USES",
    "props": {
@@ -20793,6 +20540,16 @@
   {
    "source": "project:campusRideshare",
    "target": "tech:Recharts",
+   "type": "USES",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "tech:Redis",
    "type": "USES",
    "props": {
     "via": [
@@ -21386,6 +21143,16 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "lib:npm:@types/pg",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "lib:npm:@types/react",
    "type": "DEPENDS_ON",
    "props": {
@@ -21663,6 +21430,16 @@
   {
    "source": "project:campusRideshare",
    "target": "lib:npm:passport-local",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:pg",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -21968,6 +21745,44 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "service:PostgreSQL",
+   "type": "CONNECTS_TO",
+   "props": {
+    "detected_from": [
+     "docker-compose"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "service:Redis",
+   "type": "CONNECTS_TO",
+   "props": {
+    "detected_from": [
+     "docker-compose"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "platform:Docker",
+   "type": "DEPLOYS_WITH",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "platform:Docker Compose",
+   "type": "DEPLOYS_WITH",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "platform:GitHub Actions",
+   "type": "AUTOMATED_BY",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "platform:Replit",
    "type": "DEPLOYS_WITH",
    "props": {}
@@ -21975,15 +21790,6 @@
   {
    "source": "project:campusRideshare",
    "target": "concept:Transportation & mobility",
-   "type": "ABOUT",
-   "props": {
-    "source": "manual",
-    "mentions": 0
-   }
-  },
-  {
-   "source": "project:campusRideshare",
-   "target": "concept:Ride sharing",
    "type": "ABOUT",
    "props": {
     "source": "manual",
@@ -22001,6 +21807,33 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "concept:Ride sharing",
+   "type": "ABOUT",
+   "props": {
+    "source": "manual",
+    "mentions": 0
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "concept:Education / ed-tech",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 3
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "concept:Authentication & access control",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 2
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "project:EduSteam",
    "type": "STARTED_FROM_TEMPLATE_OF",
    "props": {
@@ -22012,7 +21845,7 @@
    "target": "project:campusRideshare",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 7
+    "commits": 20
    }
   },
   {
@@ -22020,8 +21853,8 @@
    "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 57,
-    "share": 0.594
+    "files": 159,
+    "share": 0.602
    }
   },
   {
@@ -22029,8 +21862,8 @@
    "target": "language:Rust",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 35,
-    "share": 0.365
+    "files": 65,
+    "share": 0.246
    }
   },
   {
@@ -22038,8 +21871,35 @@
    "target": "language:HTML",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 2,
-    "share": 0.021
+    "files": 19,
+    "share": 0.072
+   }
+  },
+  {
+   "source": "project:jarvis",
+   "target": "language:JavaScript",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 13,
+    "share": 0.049
+   }
+  },
+  {
+   "source": "project:jarvis",
+   "target": "language:CSS",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 4,
+    "share": 0.015
+   }
+  },
+  {
+   "source": "project:jarvis",
+   "target": "language:SQL",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 4,
+    "share": 0.015
    }
   },
   {
@@ -22050,20 +21910,11 @@
   },
   {
    "source": "project:jarvis",
-   "target": "tech:FastAPI",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
    "target": "tech:Flask",
    "type": "USES",
    "props": {
     "via": [
+     ".",
      "imports",
      "web"
     ]
@@ -22074,56 +21925,6 @@
    "target": "tech:Flask",
    "type": "USES",
    "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:Hugging Face Transformers",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:NLTK",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:OpenCV",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:Pillow",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:PyAudio",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
   },
   {
    "source": "project:jarvis",
@@ -22141,33 +21942,14 @@
    "type": "USES",
    "props": {
     "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:Redis",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
+     ".",
+     "imports"
     ]
    }
   },
   {
    "source": "project:jarvis",
    "target": "tech:Requests / HTTPX",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:SQLite",
    "type": "USES",
    "props": {
     "via": [
@@ -22178,31 +21960,11 @@
   },
   {
    "source": "project:jarvis",
-   "target": "tech:Sentence Transformers",
+   "target": "tech:SQLite",
    "type": "USES",
    "props": {
     "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:Uvicorn",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:dotenv",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
+     "imports"
     ]
    }
   },
@@ -22222,7 +21984,8 @@
    "type": "USES",
    "props": {
     "via": [
-     "."
+     ".",
+     "imports"
     ]
    }
   },
@@ -22238,57 +22001,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "tech:spaCy",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
    "target": "lib:pip:aiohttp",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:asyncio",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:black",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:fastapi",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:flake8",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -22302,6 +22015,7 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
+     ".",
      "web"
     ]
    }
@@ -22309,74 +22023,6 @@
   {
    "source": "lib:pip:flask",
    "target": "tech:Flask",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:mypy",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:nltk",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:nltk",
-   "target": "tech:NLTK",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:opencv-python",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:opencv-python",
-   "target": "tech:OpenCV",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:pillow",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:pyaudio",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:pyaudio",
-   "target": "tech:PyAudio",
    "type": "IMPLEMENTS",
    "props": {}
   },
@@ -22402,99 +22048,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "lib:pip:python-dotenv",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:redis",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
    "target": "lib:pip:requests",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:sentence-transformers",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:spacy",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:spacy",
-   "target": "tech:spaCy",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:sqlite3",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:sqlite3",
-   "target": "tech:SQLite",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:transformers",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:typing-extensions",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:uvicorn",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -22510,7 +22064,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "concept:Personal AI assistant",
+   "target": "concept:Audio / speech",
    "type": "ABOUT",
    "props": {
     "source": "manual",
@@ -22519,7 +22073,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "concept:Audio / speech",
+   "target": "concept:Personal AI assistant",
    "type": "ABOUT",
    "props": {
     "source": "manual",
@@ -22545,11 +22099,20 @@
    }
   },
   {
+   "source": "project:jarvis",
+   "target": "concept:Research paper / benchmark",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 1
+   }
+  },
+  {
    "source": "person:Goldy Pahal",
    "target": "project:jarvis",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 7
+    "commits": 93
    }
   },
   {
@@ -23352,6 +22915,12 @@
    }
   },
   {
+   "source": "lib:pip:nltk",
+   "target": "tech:NLTK",
+   "type": "IMPLEMENTS",
+   "props": {}
+  },
+  {
    "source": "project:researchpaper2-",
    "target": "lib:pip:openai",
    "type": "DEPENDS_ON",
@@ -23930,7 +23499,7 @@
    "target": "project:campusRideshare",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.56,
+    "score": 0.52,
     "shared": [
      "Drizzle ORM",
      "Express",
@@ -24006,11 +23575,36 @@
    }
   },
   {
+   "source": "project:FFRE",
+   "target": "project:campusRideshare",
+   "type": "SIMILAR_STACK",
+   "props": {
+    "score": 0.34,
+    "shared": [
+     "FastAPI",
+     "JWT",
+     "Lucide icons",
+     "NumPy",
+     "PostgreSQL",
+     "Pydantic",
+     "React",
+     "Redis",
+     "Tailwind CSS",
+     "TanStack Query",
+     "TypeScript",
+     "Uvicorn",
+     "Vite",
+     "bcrypt",
+     "pytest"
+    ]
+   }
+  },
+  {
    "source": "project:HR-tracker",
    "target": "project:Labsmart",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.42,
+    "score": 0.43,
     "shared": [
      "Axios",
      "CORS",
@@ -24035,7 +23629,7 @@
    "target": "project:SHREE",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.36,
+    "score": 0.37,
     "shared": [
      "CORS",
      "ESLint",
@@ -24059,7 +23653,7 @@
    "target": "project:ResearchReel",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.34,
+    "score": 0.35,
     "shared": [
      "Axios",
      "CORS",
@@ -24251,6 +23845,27 @@
    }
   },
   {
+   "source": "project:campusRideshare",
+   "target": "project:Labsmart",
+   "type": "SIMILAR_STACK",
+   "props": {
+    "score": 0.32,
+    "shared": [
+     "Express",
+     "JWT",
+     "Lucide icons",
+     "PostgreSQL",
+     "React",
+     "Redis",
+     "Tailwind CSS",
+     "TypeScript",
+     "Vite",
+     "Zod",
+     "bcrypt"
+    ]
+   }
+  },
+  {
    "source": "project:researchpaper1",
    "target": "project:researchpaper2-",
    "type": "SIMILAR_STACK",
@@ -24274,7 +23889,7 @@
    "target": "project:EduSteam",
    "type": "SHARES_CODE_WITH",
    "props": {
-    "identical_files": 50,
+    "identical_files": 49,
     "examples": [
      "client/src/components/ui/accordion.tsx",
      "client/src/components/ui/alert-dialog.tsx",

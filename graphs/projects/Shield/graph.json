@@ -176,10 +176,10 @@
     "url": "https://github.com/Goldypahal/FFRE",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 93,
-    "files": 433,
+    "commits": 96,
+    "files": 472,
     "first_commit": "2026-08-13",
-    "last_commit": "2026-11-12",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -313,7 +313,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "FastAPI"
    }
   },
@@ -352,7 +352,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 4,
+    "used_by_projects": 3,
     "technology": "Redis"
    }
   },
@@ -371,7 +371,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "Uvicorn"
    }
   },
@@ -468,12 +468,10 @@
    }
   },
   {
-   "id": "service:Firebase",
-   "label": "Firebase",
-   "type": "Service",
-   "props": {
-    "category": "Database / storage"
-   }
+   "id": "concept:Women / personal safety",
+   "label": "Women / personal safety",
+   "type": "Concept",
+   "props": {}
   },
   {
    "id": "service:JWT",
@@ -1097,15 +1095,17 @@
    }
   },
   {
+   "id": "service:Firebase",
+   "label": "Firebase",
+   "type": "Service",
+   "props": {
+    "category": "Database / storage"
+   }
+  },
+  {
    "id": "platform:Kaggle",
    "label": "Kaggle",
    "type": "Platform",
-   "props": {}
-  },
-  {
-   "id": "concept:Women / personal safety",
-   "label": "Women / personal safety",
-   "type": "Concept",
    "props": {}
   },
   {
@@ -1232,7 +1232,7 @@
   },
   {
    "source": "project:Shield",
-   "target": "language:CSS",
+   "target": "language:Jupyter Notebook",
    "type": "WRITTEN_IN",
    "props": {
     "files": 3,
@@ -1241,7 +1241,7 @@
   },
   {
    "source": "project:Shield",
-   "target": "language:Jupyter Notebook",
+   "target": "language:CSS",
    "type": "WRITTEN_IN",
    "props": {
     "files": 3,
@@ -1429,25 +1429,25 @@
    }
   },
   {
-   "source": "component:Shield/backend/routing",
-   "target": "tech:NumPy",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Shield/backend/ml/models/scream_detection",
-   "target": "tech:NumPy",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Shield/backend",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
   },
   {
+   "source": "component:Shield/backend/routing",
+   "target": "tech:NumPy",
+   "type": "USES",
+   "props": {}
+  },
+  {
    "source": "component:Shield/app/assets/models",
+   "target": "tech:NumPy",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}

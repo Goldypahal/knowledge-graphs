@@ -161,7 +161,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 4,
+    "used_by_projects": 3,
     "technology": "dotenv"
    }
   },
@@ -220,7 +220,7 @@
    "label": "MMRA",
    "type": "Project",
    "props": {
-    "title": "Multi-Agent vs Single-Model Research Framework",
+    "title": "MMRA Extended Adversarial Test Set",
     "description": "Research study comparing multi-agent and single-model LLM reasoning across 4 conditions, 7 task categories and 140 tasks, using OpenRouter models.",
     "url": "https://github.com/Goldypahal/MMRA",
     "owner": "Goldypahal",
@@ -417,7 +417,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 3,
+    "used_by_projects": 2,
     "technology": "Hugging Face Transformers"
    }
   },
@@ -426,33 +426,6 @@
    "label": "Kaggle",
    "type": "Platform",
    "props": {}
-  },
-  {
-   "id": "tech:NLTK",
-   "label": "NLTK",
-   "type": "Technology",
-   "props": {
-    "category": "ML / data science"
-   }
-  },
-  {
-   "id": "lib:pip:mypy",
-   "label": "mypy",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 2
-   }
-  },
-  {
-   "id": "lib:pip:nltk",
-   "label": "nltk",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 2,
-    "technology": "NLTK"
-   }
   },
   {
    "id": "project:researchpaper1",
@@ -504,6 +477,14 @@
   {
    "id": "tech:Accelerate",
    "label": "Accelerate",
+   "type": "Technology",
+   "props": {
+    "category": "ML / data science"
+   }
+  },
+  {
+   "id": "tech:NLTK",
+   "label": "NLTK",
    "type": "Technology",
    "props": {
     "category": "ML / data science"
@@ -591,6 +572,25 @@
    "props": {
     "ecosystem": "pip",
     "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:pip:mypy",
+   "label": "mypy",
+   "type": "Library",
+   "props": {
+    "ecosystem": "pip",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:pip:nltk",
+   "label": "nltk",
+   "type": "Library",
+   "props": {
+    "ecosystem": "pip",
+    "used_by_projects": 1,
+    "technology": "NLTK"
    }
   },
   {
@@ -775,12 +775,6 @@
   {
    "source": "lib:pip:transformers",
    "target": "tech:Hugging Face Transformers",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "lib:pip:nltk",
-   "target": "tech:NLTK",
    "type": "IMPLEMENTS",
    "props": {}
   },
@@ -1293,6 +1287,12 @@
      "evade"
     ]
    }
+  },
+  {
+   "source": "lib:pip:nltk",
+   "target": "tech:NLTK",
+   "type": "IMPLEMENTS",
+   "props": {}
   },
   {
    "source": "project:researchpaper2-",

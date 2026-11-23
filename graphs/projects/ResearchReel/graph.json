@@ -579,7 +579,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "FastAPI"
    }
   },
@@ -607,7 +607,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "Uvicorn"
    }
   },
@@ -660,15 +660,15 @@
    "label": "HR-tracker",
    "type": "Project",
    "props": {
-    "title": "HR-tracker",
+    "title": "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)",
     "description": "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.",
     "url": "https://github.com/Goldypahal/HR-tracker",
     "owner": "Goldypahal",
-    "status": "dormant",
-    "commits": 16,
-    "files": 7750,
+    "status": "active",
+    "commits": 17,
+    "files": 7721,
     "first_commit": "2026-02-04",
-    "last_commit": "2026-04-01",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -802,7 +802,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 3,
+    "used_by_projects": 4,
     "technology": "PostgreSQL"
    }
   },
@@ -847,20 +847,20 @@
    }
   },
   {
-   "id": "service:JWT",
-   "label": "JWT",
-   "type": "Service",
-   "props": {
-    "category": "Auth / security"
-   }
-  },
-  {
    "id": "lib:npm:cookie-parser",
    "label": "cookie-parser",
    "type": "Library",
    "props": {
     "ecosystem": "npm",
     "used_by_projects": 2
+   }
+  },
+  {
+   "id": "service:JWT",
+   "label": "JWT",
+   "type": "Service",
+   "props": {
+    "category": "Auth / security"
    }
   },
   {
@@ -1037,7 +1037,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 4,
+    "used_by_projects": 3,
     "technology": "Sentence Transformers"
    }
   },
@@ -1067,10 +1067,10 @@
     "url": "https://github.com/Goldypahal/ResearchReel",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 27,
-    "files": 422,
+    "commits": 33,
+    "files": 435,
     "first_commit": "2026-06-29",
-    "last_commit": "2026-11-13",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -1186,6 +1186,15 @@
   {
    "id": "lib:npm:@sentry/nextjs",
    "label": "@sentry/nextjs",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:@sentry/node",
+   "label": "@sentry/node",
    "type": "Library",
    "props": {
     "ecosystem": "npm",
@@ -1553,20 +1562,20 @@
   },
   {
    "source": "project:ResearchReel",
-   "target": "language:TypeScript",
+   "target": "language:JavaScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 126,
-    "share": 0.394
+    "files": 130,
+    "share": 0.395
    }
   },
   {
    "source": "project:ResearchReel",
-   "target": "language:JavaScript",
+   "target": "language:TypeScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 125,
-    "share": 0.391
+    "files": 130,
+    "share": 0.395
    }
   },
   {
@@ -1575,7 +1584,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 66,
-    "share": 0.206
+    "share": 0.201
    }
   },
   {
@@ -2219,13 +2228,13 @@
    }
   },
   {
-   "source": "component:ResearchReel/e2e",
+   "source": "component:ResearchReel/frontend",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:ResearchReel/frontend",
+   "source": "component:ResearchReel/e2e",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
@@ -2442,6 +2451,16 @@
    "props": {
     "via": [
      "frontend"
+    ]
+   }
+  },
+  {
+   "source": "project:ResearchReel",
+   "target": "lib:npm:@sentry/node",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "backend"
     ]
    }
   },
@@ -3306,7 +3325,7 @@
    "target": "project:ResearchReel",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 27
+    "commits": 33
    }
   },
   {
@@ -3314,7 +3333,7 @@
    "target": "project:ResearchReel",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.34,
+    "score": 0.35,
     "shared": [
      "Axios",
      "CORS",

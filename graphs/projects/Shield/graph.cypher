@@ -22,7 +22,7 @@ MERGE (n:Entity {id: "service:Twilio"}) SET n:Service, n.`name` = "Twilio", n.`c
 MERGE (n:Entity {id: "concept:Audio / speech"}) SET n:Concept, n.`name` = "Audio / speech";
 MERGE (n:Entity {id: "concept:Healthcare / diagnostics"}) SET n:Concept, n.`name` = "Healthcare / diagnostics";
 MERGE (n:Entity {id: "concept:Route optimisation"}) SET n:Concept, n.`name` = "Route optimisation";
-MERGE (n:Entity {id: "project:FFRE"}) SET n:Project, n.`name` = "FFRE", n.`title` = "Financial Fraud Investigation Reasoning Engine (FFIRE)", n.`description` = "FFIRE, a Financial Fraud Investigation Reasoning Engine for running investigations over evidence, with a FastAPI backend, React frontend and a large enterprise specification set.", n.`url` = "https://github.com/Goldypahal/FFRE", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 93, n.`files` = 433, n.`first_commit` = "2026-08-13", n.`last_commit` = "2026-11-12", n.`kind` = "product";
+MERGE (n:Entity {id: "project:FFRE"}) SET n:Project, n.`name` = "FFRE", n.`title` = "Financial Fraud Investigation Reasoning Engine (FFIRE)", n.`description` = "FFIRE, a Financial Fraud Investigation Reasoning Engine for running investigations over evidence, with a FastAPI backend, React frontend and a large enterprise specification set.", n.`url` = "https://github.com/Goldypahal/FFRE", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 96, n.`files` = 472, n.`first_commit` = "2026-08-13", n.`last_commit` = "2026-11-20", n.`kind` = "product";
 MERGE (n:Entity {id: "tech:FastAPI"}) SET n:Technology, n.`name` = "FastAPI", n.`category` = "Backend framework";
 MERGE (n:Entity {id: "tech:JWT"}) SET n:Technology, n.`name` = "JWT", n.`category` = "Auth / security";
 MERGE (n:Entity {id: "tech:NetworkX"}) SET n:Technology, n.`name` = "NetworkX", n.`category` = "ML / data science";
@@ -38,13 +38,13 @@ MERGE (n:Entity {id: "tech:joblib"}) SET n:Technology, n.`name` = "joblib", n.`c
 MERGE (n:Entity {id: "tech:scikit-learn"}) SET n:Technology, n.`name` = "scikit-learn", n.`category` = "ML / data science";
 MERGE (n:Entity {id: "lib:npm:zustand"}) SET n:Library, n.`name` = "zustand", n.`ecosystem` = "npm", n.`used_by_projects` = 3, n.`technology` = "Zustand";
 MERGE (n:Entity {id: "lib:pip:bcrypt"}) SET n:Library, n.`name` = "bcrypt", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "bcrypt";
-MERGE (n:Entity {id: "lib:pip:fastapi"}) SET n:Library, n.`name` = "fastapi", n.`ecosystem` = "pip", n.`used_by_projects` = 7, n.`technology` = "FastAPI";
+MERGE (n:Entity {id: "lib:pip:fastapi"}) SET n:Library, n.`name` = "fastapi", n.`ecosystem` = "pip", n.`used_by_projects` = 6, n.`technology` = "FastAPI";
 MERGE (n:Entity {id: "lib:pip:networkx"}) SET n:Library, n.`name` = "networkx", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "NetworkX";
 MERGE (n:Entity {id: "lib:pip:numpy"}) SET n:Library, n.`name` = "numpy", n.`ecosystem` = "pip", n.`used_by_projects` = 9, n.`technology` = "NumPy";
 MERGE (n:Entity {id: "lib:pip:python-multipart"}) SET n:Library, n.`name` = "python-multipart", n.`ecosystem` = "pip", n.`used_by_projects` = 4;
-MERGE (n:Entity {id: "lib:pip:redis"}) SET n:Library, n.`name` = "redis", n.`ecosystem` = "pip", n.`used_by_projects` = 4, n.`technology` = "Redis";
+MERGE (n:Entity {id: "lib:pip:redis"}) SET n:Library, n.`name` = "redis", n.`ecosystem` = "pip", n.`used_by_projects` = 3, n.`technology` = "Redis";
 MERGE (n:Entity {id: "lib:pip:reportlab"}) SET n:Library, n.`name` = "reportlab", n.`ecosystem` = "pip", n.`used_by_projects` = 2;
-MERGE (n:Entity {id: "lib:pip:uvicorn"}) SET n:Library, n.`name` = "uvicorn", n.`ecosystem` = "pip", n.`used_by_projects` = 7, n.`technology` = "Uvicorn";
+MERGE (n:Entity {id: "lib:pip:uvicorn"}) SET n:Library, n.`name` = "uvicorn", n.`ecosystem` = "pip", n.`used_by_projects` = 6, n.`technology` = "Uvicorn";
 MERGE (n:Entity {id: "service:PostgreSQL"}) SET n:Service, n.`name` = "PostgreSQL", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "service:Redis"}) SET n:Service, n.`name` = "Redis", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "platform:Docker"}) SET n:Platform, n.`name` = "Docker";
@@ -57,7 +57,7 @@ MERGE (n:Entity {id: "tech:Axios"}) SET n:Technology, n.`name` = "Axios", n.`cat
 MERGE (n:Entity {id: "lib:npm:@types/uuid"}) SET n:Library, n.`name` = "@types/uuid", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
 MERGE (n:Entity {id: "lib:npm:axios"}) SET n:Library, n.`name` = "axios", n.`ecosystem` = "npm", n.`used_by_projects` = 4, n.`technology` = "Axios";
 MERGE (n:Entity {id: "lib:npm:uuid"}) SET n:Library, n.`name` = "uuid", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
-MERGE (n:Entity {id: "service:Firebase"}) SET n:Service, n.`name` = "Firebase", n.`category` = "Database / storage";
+MERGE (n:Entity {id: "concept:Women / personal safety"}) SET n:Concept, n.`name` = "Women / personal safety";
 MERGE (n:Entity {id: "service:JWT"}) SET n:Service, n.`name` = "JWT", n.`category` = "Auth / security";
 MERGE (n:Entity {id: "language:Jupyter Notebook"}) SET n:Language, n.`name` = "Jupyter Notebook";
 MERGE (n:Entity {id: "lib:pip:torch"}) SET n:Library, n.`name` = "torch", n.`ecosystem` = "pip", n.`used_by_projects` = 5, n.`technology` = "PyTorch";
@@ -125,8 +125,8 @@ MERGE (n:Entity {id: "lib:pip:soundfile"}) SET n:Library, n.`name` = "soundfile"
 MERGE (n:Entity {id: "lib:pip:spaces"}) SET n:Library, n.`name` = "spaces", n.`ecosystem` = "pip", n.`used_by_projects` = 1;
 MERGE (n:Entity {id: "lib:pip:structlog"}) SET n:Library, n.`name` = "structlog", n.`ecosystem` = "pip", n.`used_by_projects` = 1;
 MERGE (n:Entity {id: "lib:pip:twilio"}) SET n:Library, n.`name` = "twilio", n.`ecosystem` = "pip", n.`used_by_projects` = 1, n.`technology` = "Twilio";
+MERGE (n:Entity {id: "service:Firebase"}) SET n:Service, n.`name` = "Firebase", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "platform:Kaggle"}) SET n:Platform, n.`name` = "Kaggle";
-MERGE (n:Entity {id: "concept:Women / personal safety"}) SET n:Concept, n.`name` = "Women / personal safety";
 MERGE (n:Entity {id: "person:Codebuff"}) SET n:Person, n.`name` = "Codebuff";
 MATCH (a:Entity {id: "lib:pip:pydantic"}), (b:Entity {id: "tech:Pydantic"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:pip:pytest"}), (b:Entity {id: "tech:pytest"}) MERGE (a)-[r:IMPLEMENTS]->(b);
@@ -145,8 +145,8 @@ MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "language:TypeScript"}) 
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "language:Python"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 83, r.`share` = 0.337;
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "language:HTML"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 7, r.`share` = 0.028;
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "language:JavaScript"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 5, r.`share` = 0.02;
-MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "language:CSS"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 3, r.`share` = 0.012;
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "language:Jupyter Notebook"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 3, r.`share` = 0.012;
+MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "language:CSS"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 3, r.`share` = 0.012;
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "component:Shield/app"}) MERGE (a)-[r:HAS_COMPONENT]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "component:Shield/app/assets/models"}) MERGE (a)-[r:HAS_COMPONENT]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "component:Shield/backend"}) MERGE (a)-[r:HAS_COMPONENT]->(b);
@@ -170,10 +170,10 @@ MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:NetworkX"}) MERGE 
 MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:NetworkX"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/backend"}), (b:Entity {id: "tech:NetworkX"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["app/assets/models", "backend", "backend/ml/models/scream_detection", "backend/routing", "imports"];
-MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
-MATCH (a:Entity {id: "component:Shield/backend/ml/models/scream_detection"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/backend"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/app/assets/models"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:Shield/backend/ml/models/scream_detection"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:OSMnx"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/routing", "imports"];
 MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:OSMnx"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:PostgreSQL"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "imports"];

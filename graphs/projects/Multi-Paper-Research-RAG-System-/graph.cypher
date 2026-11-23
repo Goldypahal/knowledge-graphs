@@ -19,11 +19,11 @@ MERGE (n:Entity {id: "tech:PyMuPDF"}) SET n:Technology, n.`name` = "PyMuPDF", n.
 MERGE (n:Entity {id: "tech:SQLite"}) SET n:Technology, n.`name` = "SQLite", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "tech:Uvicorn"}) SET n:Technology, n.`name` = "Uvicorn", n.`category` = "Backend framework";
 MERGE (n:Entity {id: "lib:pip:chromadb"}) SET n:Library, n.`name` = "chromadb", n.`ecosystem` = "pip", n.`used_by_projects` = 3, n.`technology` = "ChromaDB";
-MERGE (n:Entity {id: "lib:pip:fastapi"}) SET n:Library, n.`name` = "fastapi", n.`ecosystem` = "pip", n.`used_by_projects` = 7, n.`technology` = "FastAPI";
+MERGE (n:Entity {id: "lib:pip:fastapi"}) SET n:Library, n.`name` = "fastapi", n.`ecosystem` = "pip", n.`used_by_projects` = 6, n.`technology` = "FastAPI";
 MERGE (n:Entity {id: "lib:pip:langchain-openai"}) SET n:Library, n.`name` = "langchain-openai", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "LangChain";
 MERGE (n:Entity {id: "lib:pip:pytest-mock"}) SET n:Library, n.`name` = "pytest-mock", n.`ecosystem` = "pip", n.`used_by_projects` = 3;
 MERGE (n:Entity {id: "lib:pip:python-multipart"}) SET n:Library, n.`name` = "python-multipart", n.`ecosystem` = "pip", n.`used_by_projects` = 4;
-MERGE (n:Entity {id: "lib:pip:uvicorn"}) SET n:Library, n.`name` = "uvicorn", n.`ecosystem` = "pip", n.`used_by_projects` = 7, n.`technology` = "Uvicorn";
+MERGE (n:Entity {id: "lib:pip:uvicorn"}) SET n:Library, n.`name` = "uvicorn", n.`ecosystem` = "pip", n.`used_by_projects` = 6, n.`technology` = "Uvicorn";
 MERGE (n:Entity {id: "tech:MinIO / S3"}) SET n:Technology, n.`name` = "MinIO / S3", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "tech:pandas"}) SET n:Technology, n.`name` = "pandas", n.`category` = "ML / data science";
 MERGE (n:Entity {id: "lib:pip:pandas"}) SET n:Library, n.`name` = "pandas", n.`ecosystem` = "pip", n.`used_by_projects` = 6, n.`technology` = "pandas";
@@ -47,11 +47,11 @@ MERGE (n:Entity {id: "lib:pip:pydantic-settings"}) SET n:Library, n.`name` = "py
 MERGE (n:Entity {id: "lib:pip:pymupdf"}) SET n:Library, n.`name` = "pymupdf", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "PyMuPDF";
 MERGE (n:Entity {id: "lib:pip:python-docx"}) SET n:Library, n.`name` = "python-docx", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "python-docx";
 MERGE (n:Entity {id: "lib:pip:rank-bm25"}) SET n:Library, n.`name` = "rank-bm25", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "BM25";
-MERGE (n:Entity {id: "lib:pip:sentence-transformers"}) SET n:Library, n.`name` = "sentence-transformers", n.`ecosystem` = "pip", n.`used_by_projects` = 4, n.`technology` = "Sentence Transformers";
+MERGE (n:Entity {id: "lib:pip:sentence-transformers"}) SET n:Library, n.`name` = "sentence-transformers", n.`ecosystem` = "pip", n.`used_by_projects` = 3, n.`technology` = "Sentence Transformers";
 MERGE (n:Entity {id: "lib:pip:unstructured"}) SET n:Library, n.`name` = "unstructured", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "Unstructured";
 MERGE (n:Entity {id: "platform:Render"}) SET n:Platform, n.`name` = "Render";
 MERGE (n:Entity {id: "concept:Knowledge graphs"}) SET n:Concept, n.`name` = "Knowledge graphs";
-MERGE (n:Entity {id: "project:ResearchReel"}) SET n:Project, n.`name` = "ResearchReel", n.`title` = "ResearchReel", n.`description` = "A social platform for research. People share findings as posts, papers and short video reels, follow each other, discuss, collaborate on projects, host live lectures, and ask an AI assistant about papers.", n.`url` = "https://github.com/Goldypahal/ResearchReel", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 27, n.`files` = 422, n.`first_commit` = "2026-06-29", n.`last_commit` = "2026-11-13", n.`kind` = "product";
+MERGE (n:Entity {id: "project:ResearchReel"}) SET n:Project, n.`name` = "ResearchReel", n.`title` = "ResearchReel", n.`description` = "A social platform for research. People share findings as posts, papers and short video reels, follow each other, discuss, collaborate on projects, host live lectures, and ask an AI assistant about papers.", n.`url` = "https://github.com/Goldypahal/ResearchReel", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 33, n.`files` = 435, n.`first_commit` = "2026-06-29", n.`last_commit` = "2026-11-20", n.`kind` = "product";
 MATCH (a:Entity {id: "lib:pip:pydantic"}), (b:Entity {id: "tech:Pydantic"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:pip:pytest"}), (b:Entity {id: "tech:pytest"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:pip:chromadb"}), (b:Entity {id: "tech:ChromaDB"}) MERGE (a)-[r:IMPLEMENTS]->(b);

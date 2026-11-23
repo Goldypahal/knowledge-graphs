@@ -155,7 +155,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "FastAPI"
    }
   },
@@ -193,7 +193,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "Uvicorn"
    }
   },
@@ -418,7 +418,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 4,
+    "used_by_projects": 3,
     "technology": "Sentence Transformers"
    }
   },
@@ -454,10 +454,10 @@
     "url": "https://github.com/Goldypahal/ResearchReel",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 27,
-    "files": 422,
+    "commits": 33,
+    "files": 435,
     "first_commit": "2026-06-29",
-    "last_commit": "2026-11-13",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   }

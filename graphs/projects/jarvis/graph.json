@@ -55,18 +55,28 @@
    "props": {}
   },
   {
-   "id": "language:HTML",
-   "label": "HTML",
+   "id": "language:CSS",
+   "label": "CSS",
    "type": "Language",
    "props": {}
   },
   {
-   "id": "tech:dotenv",
-   "label": "dotenv",
-   "type": "Technology",
-   "props": {
-    "category": "Tooling"
-   }
+   "id": "language:JavaScript",
+   "label": "JavaScript",
+   "type": "Language",
+   "props": {}
+  },
+  {
+   "id": "language:SQL",
+   "label": "SQL",
+   "type": "Language",
+   "props": {}
+  },
+  {
+   "id": "language:HTML",
+   "label": "HTML",
+   "type": "Language",
+   "props": {}
   },
   {
    "id": "concept:Audio / speech",
@@ -75,27 +85,11 @@
    "props": {}
   },
   {
-   "id": "tech:FastAPI",
-   "label": "FastAPI",
-   "type": "Technology",
-   "props": {
-    "category": "Backend framework"
-   }
-  },
-  {
    "id": "tech:PyPDF",
    "label": "PyPDF",
    "type": "Technology",
    "props": {
     "category": "Documents / parsing"
-   }
-  },
-  {
-   "id": "tech:Redis",
-   "label": "Redis",
-   "type": "Technology",
-   "props": {
-    "category": "Database / storage"
    }
   },
   {
@@ -115,78 +109,10 @@
    }
   },
   {
-   "id": "tech:Uvicorn",
-   "label": "Uvicorn",
-   "type": "Technology",
-   "props": {
-    "category": "Backend framework"
-   }
-  },
-  {
-   "id": "lib:pip:fastapi",
-   "label": "fastapi",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 7,
-    "technology": "FastAPI"
-   }
-  },
-  {
-   "id": "lib:pip:python-dotenv",
-   "label": "python-dotenv",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 4,
-    "technology": "dotenv"
-   }
-  },
-  {
-   "id": "lib:pip:redis",
-   "label": "redis",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 4,
-    "technology": "Redis"
-   }
-  },
-  {
-   "id": "lib:pip:uvicorn",
-   "label": "uvicorn",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 7,
-    "technology": "Uvicorn"
-   }
-  },
-  {
-   "id": "tech:OpenCV",
-   "label": "OpenCV",
-   "type": "Technology",
-   "props": {
-    "category": "Computer vision / audio"
-   }
-  },
-  {
-   "id": "tech:Pillow",
-   "label": "Pillow",
-   "type": "Technology",
-   "props": {
-    "category": "Computer vision / audio"
-   }
-  },
-  {
-   "id": "lib:pip:pillow",
-   "label": "pillow",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 2,
-    "technology": "Pillow"
-   }
+   "id": "concept:Research paper / benchmark",
+   "label": "Research paper / benchmark",
+   "type": "Concept",
+   "props": {}
   },
   {
    "id": "lib:pip:requests",
@@ -237,42 +163,6 @@
    }
   },
   {
-   "id": "tech:Sentence Transformers",
-   "label": "Sentence Transformers",
-   "type": "Technology",
-   "props": {
-    "category": "LLM / GenAI"
-   }
-  },
-  {
-   "id": "lib:pip:sentence-transformers",
-   "label": "sentence-transformers",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 4,
-    "technology": "Sentence Transformers"
-   }
-  },
-  {
-   "id": "tech:Hugging Face Transformers",
-   "label": "Hugging Face Transformers",
-   "type": "Technology",
-   "props": {
-    "category": "LLM / GenAI"
-   }
-  },
-  {
-   "id": "lib:pip:transformers",
-   "label": "transformers",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 3,
-    "technology": "Hugging Face Transformers"
-   }
-  },
-  {
    "id": "concept:Personal AI assistant",
    "label": "Personal AI assistant",
    "type": "Concept",
@@ -283,15 +173,15 @@
    "label": "jarvis",
    "type": "Project",
    "props": {
-    "title": "NEXUS: Advanced AI Personal Assistant",
-    "description": "This project implements NEXUS (Neural Executive Understanding System), an advanced AI personal assistant designed to transcend conventional assistant capabilities.",
+    "title": "Jarvis + Oblivion",
+    "description": "Jarvis is an executive personal desktop interface powered by Oblivion, an autonomous, sandboxed coding and automation engine written in Rust.",
     "url": "https://github.com/Goldypahal/jarvis",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 7,
-    "files": 157,
+    "commits": 93,
+    "files": 407,
     "first_commit": "2026-09-09",
-    "last_commit": "2026-11-15",
+    "last_commit": "2026-11-22",
     "kind": "personal"
    }
   },
@@ -322,57 +212,6 @@
    }
   },
   {
-   "id": "tech:NLTK",
-   "label": "NLTK",
-   "type": "Technology",
-   "props": {
-    "category": "ML / data science"
-   }
-  },
-  {
-   "id": "tech:PyAudio",
-   "label": "PyAudio",
-   "type": "Technology",
-   "props": {
-    "category": "Computer vision / audio"
-   }
-  },
-  {
-   "id": "tech:spaCy",
-   "label": "spaCy",
-   "type": "Technology",
-   "props": {
-    "category": "ML / data science"
-   }
-  },
-  {
-   "id": "lib:pip:asyncio",
-   "label": "asyncio",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1
-   }
-  },
-  {
-   "id": "lib:pip:black",
-   "label": "black",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1
-   }
-  },
-  {
-   "id": "lib:pip:flake8",
-   "label": "flake8",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1
-   }
-  },
-  {
    "id": "lib:pip:flask",
    "label": "flask",
    "type": "Library",
@@ -380,74 +219,6 @@
     "ecosystem": "pip",
     "used_by_projects": 1,
     "technology": "Flask"
-   }
-  },
-  {
-   "id": "lib:pip:mypy",
-   "label": "mypy",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 2
-   }
-  },
-  {
-   "id": "lib:pip:nltk",
-   "label": "nltk",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 2,
-    "technology": "NLTK"
-   }
-  },
-  {
-   "id": "lib:pip:opencv-python",
-   "label": "opencv-python",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1,
-    "technology": "OpenCV"
-   }
-  },
-  {
-   "id": "lib:pip:pyaudio",
-   "label": "pyaudio",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1,
-    "technology": "PyAudio"
-   }
-  },
-  {
-   "id": "lib:pip:spacy",
-   "label": "spacy",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1,
-    "technology": "spaCy"
-   }
-  },
-  {
-   "id": "lib:pip:sqlite3",
-   "label": "sqlite3",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1,
-    "technology": "SQLite"
-   }
-  },
-  {
-   "id": "lib:pip:typing-extensions",
-   "label": "typing-extensions",
-   "type": "Library",
-   "props": {
-    "ecosystem": "pip",
-    "used_by_projects": 1
    }
   }
  ],
@@ -465,36 +236,6 @@
    "props": {}
   },
   {
-   "source": "lib:pip:fastapi",
-   "target": "tech:FastAPI",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "lib:pip:python-dotenv",
-   "target": "tech:dotenv",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "lib:pip:redis",
-   "target": "tech:Redis",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "lib:pip:uvicorn",
-   "target": "tech:Uvicorn",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "lib:pip:pillow",
-   "target": "tech:Pillow",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
    "source": "lib:pip:requests",
    "target": "tech:Requests / HTTPX",
    "type": "IMPLEMENTS",
@@ -507,24 +248,12 @@
    "props": {}
   },
   {
-   "source": "lib:pip:sentence-transformers",
-   "target": "tech:Sentence Transformers",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "lib:pip:transformers",
-   "target": "tech:Hugging Face Transformers",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
    "source": "project:jarvis",
    "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 57,
-    "share": 0.594
+    "files": 159,
+    "share": 0.602
    }
   },
   {
@@ -532,8 +261,8 @@
    "target": "language:Rust",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 35,
-    "share": 0.365
+    "files": 65,
+    "share": 0.246
    }
   },
   {
@@ -541,8 +270,35 @@
    "target": "language:HTML",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 2,
-    "share": 0.021
+    "files": 19,
+    "share": 0.072
+   }
+  },
+  {
+   "source": "project:jarvis",
+   "target": "language:JavaScript",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 13,
+    "share": 0.049
+   }
+  },
+  {
+   "source": "project:jarvis",
+   "target": "language:CSS",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 4,
+    "share": 0.015
+   }
+  },
+  {
+   "source": "project:jarvis",
+   "target": "language:SQL",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 4,
+    "share": 0.015
    }
   },
   {
@@ -553,20 +309,11 @@
   },
   {
    "source": "project:jarvis",
-   "target": "tech:FastAPI",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
    "target": "tech:Flask",
    "type": "USES",
    "props": {
     "via": [
+     ".",
      "imports",
      "web"
     ]
@@ -577,56 +324,6 @@
    "target": "tech:Flask",
    "type": "USES",
    "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:Hugging Face Transformers",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:NLTK",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:OpenCV",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:Pillow",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:PyAudio",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
   },
   {
    "source": "project:jarvis",
@@ -644,33 +341,14 @@
    "type": "USES",
    "props": {
     "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:Redis",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
+     ".",
+     "imports"
     ]
    }
   },
   {
    "source": "project:jarvis",
    "target": "tech:Requests / HTTPX",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:SQLite",
    "type": "USES",
    "props": {
     "via": [
@@ -681,31 +359,11 @@
   },
   {
    "source": "project:jarvis",
-   "target": "tech:Sentence Transformers",
+   "target": "tech:SQLite",
    "type": "USES",
    "props": {
     "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:Uvicorn",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "tech:dotenv",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
+     "imports"
     ]
    }
   },
@@ -725,7 +383,8 @@
    "type": "USES",
    "props": {
     "via": [
-     "."
+     ".",
+     "imports"
     ]
    }
   },
@@ -741,57 +400,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "tech:spaCy",
-   "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
    "target": "lib:pip:aiohttp",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:asyncio",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:black",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:fastapi",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:flake8",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -805,6 +414,7 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
+     ".",
      "web"
     ]
    }
@@ -812,74 +422,6 @@
   {
    "source": "lib:pip:flask",
    "target": "tech:Flask",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:mypy",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:nltk",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:nltk",
-   "target": "tech:NLTK",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:opencv-python",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:opencv-python",
-   "target": "tech:OpenCV",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:pillow",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:pyaudio",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:pyaudio",
-   "target": "tech:PyAudio",
    "type": "IMPLEMENTS",
    "props": {}
   },
@@ -905,99 +447,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "lib:pip:python-dotenv",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:redis",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
    "target": "lib:pip:requests",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:sentence-transformers",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:spacy",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:spacy",
-   "target": "tech:spaCy",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:sqlite3",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "lib:pip:sqlite3",
-   "target": "tech:SQLite",
-   "type": "IMPLEMENTS",
-   "props": {}
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:transformers",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:typing-extensions",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
-  },
-  {
-   "source": "project:jarvis",
-   "target": "lib:pip:uvicorn",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -1013,7 +463,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "concept:Personal AI assistant",
+   "target": "concept:Audio / speech",
    "type": "ABOUT",
    "props": {
     "source": "manual",
@@ -1022,7 +472,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "concept:Audio / speech",
+   "target": "concept:Personal AI assistant",
    "type": "ABOUT",
    "props": {
     "source": "manual",
@@ -1048,11 +498,20 @@
    }
   },
   {
+   "source": "project:jarvis",
+   "target": "concept:Research paper / benchmark",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 1
+   }
+  },
+  {
    "source": "person:Goldy Pahal",
    "target": "project:jarvis",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 7
+    "commits": 93
    }
   }
  ]

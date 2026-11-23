@@ -500,15 +500,15 @@
    "label": "HR-tracker",
    "type": "Project",
    "props": {
-    "title": "HR-tracker",
+    "title": "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)",
     "description": "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.",
     "url": "https://github.com/Goldypahal/HR-tracker",
     "owner": "Goldypahal",
-    "status": "dormant",
-    "commits": 16,
-    "files": 7750,
+    "status": "active",
+    "commits": 17,
+    "files": 7721,
     "first_commit": "2026-02-04",
-    "last_commit": "2026-04-01",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -553,7 +553,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 2
+    "used_by_projects": 3
    }
   },
   {
@@ -592,16 +592,8 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 3,
+    "used_by_projects": 4,
     "technology": "PostgreSQL"
-   }
-  },
-  {
-   "id": "service:JWT",
-   "label": "JWT",
-   "type": "Service",
-   "props": {
-    "category": "Auth / security"
    }
   },
   {
@@ -748,6 +740,14 @@
    }
   },
   {
+   "id": "service:JWT",
+   "label": "JWT",
+   "type": "Service",
+   "props": {
+    "category": "Auth / security"
+   }
+  },
+  {
    "id": "project:SHREE",
    "label": "SHREE",
    "type": "Project",
@@ -778,6 +778,23 @@
     "files": 183,
     "first_commit": "2026-08-28",
     "last_commit": "2026-10-27",
+    "kind": "product"
+   }
+  },
+  {
+   "id": "project:campusRideshare",
+   "label": "campusRideshare",
+   "type": "Project",
+   "props": {
+    "title": "CampusRideshare",
+    "description": "Campus ride-sharing platform with ML-ranked smart matching, atomic seat booking, WebSocket messaging and safety verification.",
+    "url": "https://github.com/Goldypahal/campusRideshare",
+    "owner": "Goldypahal",
+    "status": "active",
+    "commits": 20,
+    "files": 165,
+    "first_commit": "2025-09-08",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   }
@@ -1970,7 +1987,7 @@
    "target": "project:Labsmart",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.42,
+    "score": 0.43,
     "shared": [
      "Axios",
      "CORS",
@@ -2027,6 +2044,27 @@
      "Vite",
      "bcrypt",
      "dotenv"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "project:Labsmart",
+   "type": "SIMILAR_STACK",
+   "props": {
+    "score": 0.32,
+    "shared": [
+     "Express",
+     "JWT",
+     "Lucide icons",
+     "PostgreSQL",
+     "React",
+     "Redis",
+     "Tailwind CSS",
+     "TypeScript",
+     "Vite",
+     "Zod",
+     "bcrypt"
     ]
    }
   }

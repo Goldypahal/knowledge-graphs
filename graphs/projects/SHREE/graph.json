@@ -366,15 +366,15 @@
    "label": "HR-tracker",
    "type": "Project",
    "props": {
-    "title": "HR-tracker",
+    "title": "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)",
     "description": "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.",
     "url": "https://github.com/Goldypahal/HR-tracker",
     "owner": "Goldypahal",
-    "status": "dormant",
-    "commits": 16,
-    "files": 7750,
+    "status": "active",
+    "commits": 17,
+    "files": 7721,
     "first_commit": "2026-02-04",
-    "last_commit": "2026-04-01",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -426,14 +426,6 @@
    }
   },
   {
-   "id": "service:JWT",
-   "label": "JWT",
-   "type": "Service",
-   "props": {
-    "category": "Auth / security"
-   }
-  },
-  {
    "id": "project:Labsmart",
    "label": "Labsmart",
    "type": "Project",
@@ -448,6 +440,14 @@
     "first_commit": "2026-09-09",
     "last_commit": "2026-10-25",
     "kind": "product"
+   }
+  },
+  {
+   "id": "service:JWT",
+   "label": "JWT",
+   "type": "Service",
+   "props": {
+    "category": "Auth / security"
    }
   },
   {
@@ -1353,7 +1353,7 @@
    "target": "project:SHREE",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.36,
+    "score": 0.37,
     "shared": [
      "CORS",
      "ESLint",

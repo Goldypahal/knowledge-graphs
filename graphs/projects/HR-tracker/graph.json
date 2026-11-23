@@ -217,6 +217,12 @@
    }
   },
   {
+   "id": "concept:Authentication & access control",
+   "label": "Authentication & access control",
+   "type": "Concept",
+   "props": {}
+  },
+  {
    "id": "language:JavaScript",
    "label": "JavaScript",
    "type": "Language",
@@ -295,14 +301,6 @@
    }
   },
   {
-   "id": "service:Twilio",
-   "label": "Twilio",
-   "type": "Service",
-   "props": {
-    "category": "Tooling"
-   }
-  },
-  {
    "id": "tech:Vite",
    "label": "Vite",
    "type": "Technology",
@@ -369,6 +367,12 @@
   {
    "id": "concept:Transportation & mobility",
    "label": "Transportation & mobility",
+   "type": "Concept",
+   "props": {}
+  },
+  {
+   "id": "concept:Route optimisation",
+   "label": "Route optimisation",
    "type": "Concept",
    "props": {}
   },
@@ -520,14 +524,6 @@
    }
   },
   {
-   "id": "service:PostgreSQL",
-   "label": "PostgreSQL",
-   "type": "Service",
-   "props": {
-    "category": "Database / storage"
-   }
-  },
-  {
    "id": "service:Redis",
    "label": "Redis",
    "type": "Service",
@@ -579,28 +575,16 @@
    "label": "HR-tracker",
    "type": "Project",
    "props": {
-    "title": "HR-tracker",
+    "title": "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)",
     "description": "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.",
     "url": "https://github.com/Goldypahal/HR-tracker",
     "owner": "Goldypahal",
-    "status": "dormant",
-    "commits": 16,
-    "files": 7750,
+    "status": "active",
+    "commits": 17,
+    "files": 7721,
     "first_commit": "2026-02-04",
-    "last_commit": "2026-04-01",
+    "last_commit": "2026-11-20",
     "kind": "product"
-   }
-  },
-  {
-   "id": "component:HR-tracker/HR/client",
-   "label": "HR/client",
-   "type": "Component",
-   "props": {
-    "project": "HR-tracker",
-    "role": "frontend",
-    "ecosystems": [
-     "npm"
-    ]
    }
   },
   {
@@ -697,14 +681,6 @@
    "type": "Technology",
    "props": {
     "category": "Realtime / messaging"
-   }
-  },
-  {
-   "id": "tech:TimescaleDB",
-   "label": "TimescaleDB",
-   "type": "Technology",
-   "props": {
-    "category": "Database / storage"
    }
   },
   {
@@ -837,7 +813,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 2
+    "used_by_projects": 3
    }
   },
   {
@@ -847,24 +823,6 @@
    "props": {
     "ecosystem": "npm",
     "used_by_projects": 2
-   }
-  },
-  {
-   "id": "lib:npm:@typescript-eslint/eslint-plugin",
-   "label": "@typescript-eslint/eslint-plugin",
-   "type": "Library",
-   "props": {
-    "ecosystem": "npm",
-    "used_by_projects": 1
-   }
-  },
-  {
-   "id": "lib:npm:@typescript-eslint/parser",
-   "label": "@typescript-eslint/parser",
-   "type": "Library",
-   "props": {
-    "ecosystem": "npm",
-    "used_by_projects": 1
    }
   },
   {
@@ -999,7 +957,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 3,
+    "used_by_projects": 4,
     "technology": "PostgreSQL"
    }
   },
@@ -1099,22 +1057,6 @@
    }
   },
   {
-   "id": "service:Firebase",
-   "label": "Firebase",
-   "type": "Service",
-   "props": {
-    "category": "Database / storage"
-   }
-  },
-  {
-   "id": "service:JWT",
-   "label": "JWT",
-   "type": "Service",
-   "props": {
-    "category": "Auth / security"
-   }
-  },
-  {
    "id": "service:Kafka",
    "label": "Kafka",
    "type": "Service",
@@ -1139,16 +1081,14 @@
    }
   },
   {
-   "id": "service:TimescaleDB",
-   "label": "TimescaleDB",
-   "type": "Service",
-   "props": {
-    "category": "Database / storage"
-   }
-  },
-  {
    "id": "concept:Real-time tracking / IoT",
    "label": "Real-time tracking / IoT",
+   "type": "Concept",
+   "props": {}
+  },
+  {
+   "id": "concept:Women / personal safety",
+   "label": "Women / personal safety",
    "type": "Concept",
    "props": {}
   },
@@ -1185,10 +1125,10 @@
     "url": "https://github.com/Goldypahal/ResearchReel",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 27,
-    "files": 422,
+    "commits": 33,
+    "files": 435,
     "first_commit": "2026-06-29",
-    "last_commit": "2026-11-13",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -1318,8 +1258,8 @@
    "target": "language:TypeScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 107,
-    "share": 0.817
+    "files": 95,
+    "share": 0.812
    }
   },
   {
@@ -1328,7 +1268,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 15,
-    "share": 0.115
+    "share": 0.128
    }
   },
   {
@@ -1337,14 +1277,8 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 3,
-    "share": 0.023
+    "share": 0.026
    }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "component:HR-tracker/HR/client",
-   "type": "HAS_COMPONENT",
-   "props": {}
   },
   {
    "source": "project:HR-tracker",
@@ -1364,16 +1298,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Axios",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1419,16 +1346,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:ESLint",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1458,16 +1378,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Framer Motion",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1530,16 +1443,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Leaflet",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1553,16 +1459,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Lucide icons",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1666,16 +1565,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1689,16 +1581,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:React Router",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1713,7 +1598,6 @@
    "props": {
     "via": [
      ".",
-     "HR",
      "server"
     ]
    }
@@ -1730,16 +1614,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Redux",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1763,17 +1640,10 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client",
      "server"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Socket.IO",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/server",
@@ -1793,16 +1663,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Tailwind CSS",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1828,31 +1691,14 @@
   },
   {
    "source": "project:HR-tracker",
-   "target": "tech:TimescaleDB",
-   "type": "USES",
-   "props": {
-    "via": [
-     "HR"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client",
      "server"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:TypeScript",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/server",
@@ -1872,16 +1718,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/client",
@@ -1895,16 +1734,9 @@
    "type": "USES",
    "props": {
     "via": [
-     "HR/client",
      "server"
     ]
    }
-  },
-  {
-   "source": "component:HR-tracker/HR/client",
-   "target": "tech:Vitest",
-   "type": "USES",
-   "props": {}
   },
   {
    "source": "component:HR-tracker/server",
@@ -2048,7 +1880,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2139,7 +1970,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2201,7 +2031,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2212,7 +2041,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2229,31 +2057,10 @@
   },
   {
    "source": "project:HR-tracker",
-   "target": "lib:npm:@typescript-eslint/eslint-plugin",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "HR/client"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "lib:npm:@typescript-eslint/parser",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "HR/client"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
    "target": "lib:npm:@vitejs/plugin-react",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2264,7 +2071,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2275,7 +2081,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2328,7 +2133,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2349,7 +2153,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2360,7 +2163,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2371,7 +2173,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2408,7 +2209,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2487,7 +2287,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2504,7 +2303,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2593,7 +2391,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2614,7 +2411,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2625,7 +2421,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2646,7 +2441,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2657,7 +2451,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2674,7 +2467,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2685,7 +2477,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2728,7 +2519,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2745,7 +2535,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2776,7 +2565,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client",
      "server"
     ]
@@ -2808,7 +2596,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "client"
     ]
    }
@@ -2819,7 +2606,6 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "HR/client",
      "server"
     ]
    }
@@ -2862,26 +2648,6 @@
   },
   {
    "source": "project:HR-tracker",
-   "target": "service:Firebase",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
-     "env"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "service:JWT",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
-     "env"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
    "target": "service:Kafka",
    "type": "CONNECTS_TO",
    "props": {
@@ -2912,41 +2678,11 @@
   },
   {
    "source": "project:HR-tracker",
-   "target": "service:PostgreSQL",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
-     "env"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
    "target": "service:Redis",
    "type": "CONNECTS_TO",
    "props": {
     "detected_from": [
      "docker-compose",
-     "env"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "service:TimescaleDB",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
-     "docker-compose"
-    ]
-   }
-  },
-  {
-   "source": "project:HR-tracker",
-   "target": "service:Twilio",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
      "env"
     ]
    }
@@ -2988,11 +2724,38 @@
    }
   },
   {
+   "source": "project:HR-tracker",
+   "target": "concept:Authentication & access control",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 7
+   }
+  },
+  {
+   "source": "project:HR-tracker",
+   "target": "concept:Route optimisation",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 2
+   }
+  },
+  {
+   "source": "project:HR-tracker",
+   "target": "concept:Women / personal safety",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 2
+   }
+  },
+  {
    "source": "person:HR Bus Tracker Dev",
    "target": "project:HR-tracker",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 16
+    "commits": 17
    }
   },
   {
@@ -3000,7 +2763,7 @@
    "target": "project:Labsmart",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.42,
+    "score": 0.43,
     "shared": [
      "Axios",
      "CORS",
@@ -3025,7 +2788,7 @@
    "target": "project:SHREE",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.36,
+    "score": 0.37,
     "shared": [
      "CORS",
      "ESLint",
@@ -3049,7 +2812,7 @@
    "target": "project:ResearchReel",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.34,
+    "score": 0.35,
     "shared": [
      "Axios",
      "CORS",

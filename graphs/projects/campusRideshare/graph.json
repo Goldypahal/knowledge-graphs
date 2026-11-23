@@ -43,6 +43,12 @@
    }
   },
   {
+   "id": "platform:GitHub Actions",
+   "label": "GitHub Actions",
+   "type": "Platform",
+   "props": {}
+  },
+  {
    "id": "person:Goldy Pahal",
    "label": "Goldy Pahal",
    "type": "Person",
@@ -215,6 +221,24 @@
     "used_by_projects": 7,
     "technology": "Zod"
    }
+  },
+  {
+   "id": "concept:Education / ed-tech",
+   "label": "Education / ed-tech",
+   "type": "Concept",
+   "props": {}
+  },
+  {
+   "id": "concept:Authentication & access control",
+   "label": "Authentication & access control",
+   "type": "Concept",
+   "props": {}
+  },
+  {
+   "id": "language:HTML",
+   "label": "HTML",
+   "type": "Language",
+   "props": {}
   },
   {
    "id": "tech:Express",
@@ -976,6 +1000,23 @@
    "props": {}
   },
   {
+   "id": "project:FFRE",
+   "label": "FFRE",
+   "type": "Project",
+   "props": {
+    "title": "Financial Fraud Investigation Reasoning Engine (FFIRE)",
+    "description": "FFIRE, a Financial Fraud Investigation Reasoning Engine for running investigations over evidence, with a FastAPI backend, React frontend and a large enterprise specification set.",
+    "url": "https://github.com/Goldypahal/FFRE",
+    "owner": "Goldypahal",
+    "status": "active",
+    "commits": 96,
+    "files": 472,
+    "first_commit": "2026-08-13",
+    "last_commit": "2026-11-20",
+    "kind": "product"
+   }
+  },
+  {
    "id": "tech:FastAPI",
    "label": "FastAPI",
    "type": "Technology",
@@ -997,6 +1038,22 @@
    "type": "Technology",
    "props": {
     "category": "ML / data science"
+   }
+  },
+  {
+   "id": "tech:PostgreSQL",
+   "label": "PostgreSQL",
+   "type": "Technology",
+   "props": {
+    "category": "Database / storage"
+   }
+  },
+  {
+   "id": "tech:Redis",
+   "label": "Redis",
+   "type": "Technology",
+   "props": {
+    "category": "Database / storage"
    }
   },
   {
@@ -1029,7 +1086,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "FastAPI"
    }
   },
@@ -1059,9 +1116,37 @@
    "type": "Library",
    "props": {
     "ecosystem": "pip",
-    "used_by_projects": 7,
+    "used_by_projects": 6,
     "technology": "Uvicorn"
    }
+  },
+  {
+   "id": "service:PostgreSQL",
+   "label": "PostgreSQL",
+   "type": "Service",
+   "props": {
+    "category": "Database / storage"
+   }
+  },
+  {
+   "id": "service:Redis",
+   "label": "Redis",
+   "type": "Service",
+   "props": {
+    "category": "Database / storage"
+   }
+  },
+  {
+   "id": "platform:Docker",
+   "label": "Docker",
+   "type": "Platform",
+   "props": {}
+  },
+  {
+   "id": "platform:Docker Compose",
+   "label": "Docker Compose",
+   "type": "Platform",
+   "props": {}
   },
   {
    "id": "tech:pandas",
@@ -1081,6 +1166,15 @@
    }
   },
   {
+   "id": "lib:npm:@types/pg",
+   "label": "@types/pg",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 3
+   }
+  },
+  {
    "id": "lib:npm:jsonwebtoken",
    "label": "jsonwebtoken",
    "type": "Library",
@@ -1088,6 +1182,39 @@
     "ecosystem": "npm",
     "used_by_projects": 5,
     "technology": "JWT"
+   }
+  },
+  {
+   "id": "lib:npm:pg",
+   "label": "pg",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 4,
+    "technology": "PostgreSQL"
+   }
+  },
+  {
+   "id": "concept:Women / personal safety",
+   "label": "Women / personal safety",
+   "type": "Concept",
+   "props": {}
+  },
+  {
+   "id": "project:Labsmart",
+   "label": "Labsmart",
+   "type": "Project",
+   "props": {
+    "title": "Labsmart",
+    "description": "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.",
+    "url": "https://github.com/Goldypahal/Labsmart",
+    "owner": "Goldypahal",
+    "status": "active",
+    "commits": 7,
+    "files": 243,
+    "first_commit": "2026-09-09",
+    "last_commit": "2026-10-25",
+    "kind": "product"
    }
   },
   {
@@ -1109,25 +1236,19 @@
    }
   },
   {
-   "id": "concept:Women / personal safety",
-   "label": "Women / personal safety",
-   "type": "Concept",
-   "props": {}
-  },
-  {
    "id": "project:campusRideshare",
    "label": "campusRideshare",
    "type": "Project",
    "props": {
-    "title": "campusRideshare",
+    "title": "CampusRideshare",
     "description": "Campus ride-sharing platform with ML-ranked smart matching, atomic seat booking, WebSocket messaging and safety verification.",
     "url": "https://github.com/Goldypahal/campusRideshare",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 7,
-    "files": 116,
+    "commits": 20,
+    "files": 165,
     "first_commit": "2025-09-08",
-    "last_commit": "2026-10-18",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   },
@@ -1330,6 +1451,12 @@
    "props": {}
   },
   {
+   "source": "lib:npm:pg",
+   "target": "tech:PostgreSQL",
+   "type": "IMPLEMENTS",
+   "props": {}
+  },
+  {
    "source": "lib:pip:pandas",
    "target": "tech:pandas",
    "type": "IMPLEMENTS",
@@ -1340,8 +1467,17 @@
    "target": "language:TypeScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 96,
-    "share": 0.932
+    "files": 115,
+    "share": 0.898
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "language:HTML",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 5,
+    "share": 0.039
    }
   },
   {
@@ -1350,7 +1486,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
-    "share": 0.039
+    "share": 0.031
    }
   },
   {
@@ -1455,6 +1591,16 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "tech:PostgreSQL",
+   "type": "USES",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "tech:Pydantic",
    "type": "USES",
    "props": {
@@ -1483,6 +1629,16 @@
   {
    "source": "project:campusRideshare",
    "target": "tech:Recharts",
+   "type": "USES",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "tech:Redis",
    "type": "USES",
    "props": {
     "via": [
@@ -2076,6 +2232,16 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "lib:npm:@types/pg",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "lib:npm:@types/react",
    "type": "DEPENDS_ON",
    "props": {
@@ -2353,6 +2519,16 @@
   {
    "source": "project:campusRideshare",
    "target": "lib:npm:passport-local",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:pg",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -2658,6 +2834,44 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "service:PostgreSQL",
+   "type": "CONNECTS_TO",
+   "props": {
+    "detected_from": [
+     "docker-compose"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "service:Redis",
+   "type": "CONNECTS_TO",
+   "props": {
+    "detected_from": [
+     "docker-compose"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "platform:Docker",
+   "type": "DEPLOYS_WITH",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "platform:Docker Compose",
+   "type": "DEPLOYS_WITH",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "platform:GitHub Actions",
+   "type": "AUTOMATED_BY",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "platform:Replit",
    "type": "DEPLOYS_WITH",
    "props": {}
@@ -2665,15 +2879,6 @@
   {
    "source": "project:campusRideshare",
    "target": "concept:Transportation & mobility",
-   "type": "ABOUT",
-   "props": {
-    "source": "manual",
-    "mentions": 0
-   }
-  },
-  {
-   "source": "project:campusRideshare",
-   "target": "concept:Ride sharing",
    "type": "ABOUT",
    "props": {
     "source": "manual",
@@ -2691,6 +2896,33 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "concept:Ride sharing",
+   "type": "ABOUT",
+   "props": {
+    "source": "manual",
+    "mentions": 0
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "concept:Education / ed-tech",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 3
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "concept:Authentication & access control",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 2
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "project:EduSteam",
    "type": "STARTED_FROM_TEMPLATE_OF",
    "props": {
@@ -2702,7 +2934,7 @@
    "target": "project:campusRideshare",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 7
+    "commits": 20
    }
   },
   {
@@ -2710,7 +2942,7 @@
    "target": "project:campusRideshare",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.56,
+    "score": 0.52,
     "shared": [
      "Drizzle ORM",
      "Express",
@@ -2730,11 +2962,57 @@
    }
   },
   {
+   "source": "project:FFRE",
+   "target": "project:campusRideshare",
+   "type": "SIMILAR_STACK",
+   "props": {
+    "score": 0.34,
+    "shared": [
+     "FastAPI",
+     "JWT",
+     "Lucide icons",
+     "NumPy",
+     "PostgreSQL",
+     "Pydantic",
+     "React",
+     "Redis",
+     "Tailwind CSS",
+     "TanStack Query",
+     "TypeScript",
+     "Uvicorn",
+     "Vite",
+     "bcrypt",
+     "pytest"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "project:Labsmart",
+   "type": "SIMILAR_STACK",
+   "props": {
+    "score": 0.32,
+    "shared": [
+     "Express",
+     "JWT",
+     "Lucide icons",
+     "PostgreSQL",
+     "React",
+     "Redis",
+     "Tailwind CSS",
+     "TypeScript",
+     "Vite",
+     "Zod",
+     "bcrypt"
+    ]
+   }
+  },
+  {
    "source": "project:campusRideshare",
    "target": "project:EduSteam",
    "type": "SHARES_CODE_WITH",
    "props": {
-    "identical_files": 50,
+    "identical_files": 49,
     "examples": [
      "client/src/components/ui/accordion.tsx",
      "client/src/components/ui/alert-dialog.tsx",

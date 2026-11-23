@@ -1042,15 +1042,15 @@
    "label": "campusRideshare",
    "type": "Project",
    "props": {
-    "title": "campusRideshare",
+    "title": "CampusRideshare",
     "description": "Campus ride-sharing platform with ML-ranked smart matching, atomic seat booking, WebSocket messaging and safety verification.",
     "url": "https://github.com/Goldypahal/campusRideshare",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 7,
-    "files": 116,
+    "commits": 20,
+    "files": 165,
     "first_commit": "2025-09-08",
-    "last_commit": "2026-10-18",
+    "last_commit": "2026-11-20",
     "kind": "product"
    }
   }
@@ -2272,7 +2272,7 @@
    "target": "project:campusRideshare",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.56,
+    "score": 0.52,
     "shared": [
      "Drizzle ORM",
      "Express",
@@ -2327,7 +2327,7 @@
    "target": "project:EduSteam",
    "type": "SHARES_CODE_WITH",
    "props": {
-    "identical_files": 50,
+    "identical_files": 49,
     "examples": [
      "client/src/components/ui/accordion.tsx",
      "client/src/components/ui/alert-dialog.tsx",

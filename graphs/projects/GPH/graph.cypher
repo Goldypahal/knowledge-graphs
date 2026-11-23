@@ -22,12 +22,12 @@ MERGE (n:Entity {id: "tech:Requests / HTTPX"}) SET n:Technology, n.`name` = "Req
 MERGE (n:Entity {id: "tech:SQLAlchemy"}) SET n:Technology, n.`name` = "SQLAlchemy", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "tech:Uvicorn"}) SET n:Technology, n.`name` = "Uvicorn", n.`category` = "Backend framework";
 MERGE (n:Entity {id: "lib:pip:alembic"}) SET n:Library, n.`name` = "alembic", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "Alembic";
-MERGE (n:Entity {id: "lib:pip:fastapi"}) SET n:Library, n.`name` = "fastapi", n.`ecosystem` = "pip", n.`used_by_projects` = 7, n.`technology` = "FastAPI";
+MERGE (n:Entity {id: "lib:pip:fastapi"}) SET n:Library, n.`name` = "fastapi", n.`ecosystem` = "pip", n.`used_by_projects` = 6, n.`technology` = "FastAPI";
 MERGE (n:Entity {id: "lib:pip:numpy"}) SET n:Library, n.`name` = "numpy", n.`ecosystem` = "pip", n.`used_by_projects` = 9, n.`technology` = "NumPy";
 MERGE (n:Entity {id: "lib:pip:psycopg2-binary"}) SET n:Library, n.`name` = "psycopg2-binary", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "PostgreSQL";
-MERGE (n:Entity {id: "lib:pip:redis"}) SET n:Library, n.`name` = "redis", n.`ecosystem` = "pip", n.`used_by_projects` = 4, n.`technology` = "Redis";
+MERGE (n:Entity {id: "lib:pip:redis"}) SET n:Library, n.`name` = "redis", n.`ecosystem` = "pip", n.`used_by_projects` = 3, n.`technology` = "Redis";
 MERGE (n:Entity {id: "lib:pip:sqlalchemy"}) SET n:Library, n.`name` = "sqlalchemy", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "SQLAlchemy";
-MERGE (n:Entity {id: "lib:pip:uvicorn"}) SET n:Library, n.`name` = "uvicorn", n.`ecosystem` = "pip", n.`used_by_projects` = 7, n.`technology` = "Uvicorn";
+MERGE (n:Entity {id: "lib:pip:uvicorn"}) SET n:Library, n.`name` = "uvicorn", n.`ecosystem` = "pip", n.`used_by_projects` = 6, n.`technology` = "Uvicorn";
 MERGE (n:Entity {id: "service:PostgreSQL"}) SET n:Service, n.`name` = "PostgreSQL", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "service:Redis"}) SET n:Service, n.`name` = "Redis", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "platform:Docker"}) SET n:Platform, n.`name` = "Docker";
@@ -41,7 +41,7 @@ MERGE (n:Entity {id: "tech:PyTorch"}) SET n:Technology, n.`name` = "PyTorch", n.
 MERGE (n:Entity {id: "tech:Ultralytics YOLO"}) SET n:Technology, n.`name` = "Ultralytics YOLO", n.`category` = "Computer vision / audio";
 MERGE (n:Entity {id: "lib:pip:minio"}) SET n:Library, n.`name` = "minio", n.`ecosystem` = "pip", n.`used_by_projects` = 1, n.`technology` = "MinIO / S3";
 MERGE (n:Entity {id: "lib:pip:opencv-python-headless"}) SET n:Library, n.`name` = "opencv-python-headless", n.`ecosystem` = "pip", n.`used_by_projects` = 1, n.`technology` = "OpenCV";
-MERGE (n:Entity {id: "lib:pip:pillow"}) SET n:Library, n.`name` = "pillow", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "Pillow";
+MERGE (n:Entity {id: "lib:pip:pillow"}) SET n:Library, n.`name` = "pillow", n.`ecosystem` = "pip", n.`used_by_projects` = 1, n.`technology` = "Pillow";
 MERGE (n:Entity {id: "lib:pip:requests"}) SET n:Library, n.`name` = "requests", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "Requests / HTTPX";
 MERGE (n:Entity {id: "lib:pip:ultralytics"}) SET n:Library, n.`name` = "ultralytics", n.`ecosystem` = "pip", n.`used_by_projects` = 1, n.`technology` = "Ultralytics YOLO";
 MERGE (n:Entity {id: "service:MinIO / S3"}) SET n:Service, n.`name` = "MinIO / S3", n.`category` = "Database / storage";
