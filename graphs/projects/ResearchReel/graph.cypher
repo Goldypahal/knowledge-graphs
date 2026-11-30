@@ -269,8 +269,8 @@ MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:T
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Three.js"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["frontend"];
 MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:Three.js"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["e2e", "frontend"];
-MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:ResearchReel/e2e"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Unstructured"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/research_rag", "imports"];
 MATCH (a:Entity {id: "component:ResearchReel/backend/research_rag"}), (b:Entity {id: "tech:Unstructured"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Uvicorn"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/research_rag", "imports"];

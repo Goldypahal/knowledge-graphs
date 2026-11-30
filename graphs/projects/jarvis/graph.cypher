@@ -23,7 +23,7 @@ MERGE (n:Entity {id: "lib:pip:aiohttp"}) SET n:Library, n.`name` = "aiohttp", n.
 MERGE (n:Entity {id: "concept:Career guidance & skills"}) SET n:Concept, n.`name` = "Career guidance & skills";
 MERGE (n:Entity {id: "tech:python-docx"}) SET n:Technology, n.`name` = "python-docx", n.`category` = "Documents / parsing";
 MERGE (n:Entity {id: "concept:Personal AI assistant"}) SET n:Concept, n.`name` = "Personal AI assistant";
-MERGE (n:Entity {id: "project:jarvis"}) SET n:Project, n.`name` = "jarvis", n.`title` = "Jarvis + Oblivion", n.`description` = "Jarvis is an executive personal desktop interface powered by Oblivion, an autonomous, sandboxed coding and automation engine written in Rust.", n.`url` = "https://github.com/Goldypahal/jarvis", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 93, n.`files` = 407, n.`first_commit` = "2026-09-09", n.`last_commit` = "2026-11-22", n.`kind` = "personal";
+MERGE (n:Entity {id: "project:jarvis"}) SET n:Project, n.`name` = "jarvis", n.`title` = "Jarvis + Oblivion", n.`description` = "Jarvis is an executive personal desktop interface powered by Oblivion, an autonomous, sandboxed coding and automation engine written in Rust.", n.`url` = "https://github.com/Goldypahal/jarvis", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 125, n.`files` = 638, n.`first_commit` = "2026-09-09", n.`last_commit` = "2026-11-28", n.`kind` = "personal";
 MERGE (n:Entity {id: "language:Rust"}) SET n:Language, n.`name` = "Rust";
 MERGE (n:Entity {id: "component:jarvis/web"}) SET n:Component, n.`name` = "web", n.`project` = "jarvis", n.`role` = "frontend", n.`ecosystems` = ["pip"];
 MERGE (n:Entity {id: "tech:Flask"}) SET n:Technology, n.`name` = "Flask", n.`category` = "Backend framework";
@@ -32,12 +32,12 @@ MATCH (a:Entity {id: "lib:pip:pydantic"}), (b:Entity {id: "tech:Pydantic"}) MERG
 MATCH (a:Entity {id: "lib:pip:pytest"}), (b:Entity {id: "tech:pytest"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:pip:requests"}), (b:Entity {id: "tech:Requests / HTTPX"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:pip:aiohttp"}), (b:Entity {id: "tech:Requests / HTTPX"}) MERGE (a)-[r:IMPLEMENTS]->(b);
-MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:Python"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 159, r.`share` = 0.602;
-MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:Rust"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 65, r.`share` = 0.246;
-MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:HTML"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 19, r.`share` = 0.072;
-MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:JavaScript"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 13, r.`share` = 0.049;
-MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:CSS"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 4, r.`share` = 0.015;
-MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:SQL"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 4, r.`share` = 0.015;
+MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:Python"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 256, r.`share` = 0.651;
+MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:Rust"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 86, r.`share` = 0.219;
+MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:HTML"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 25, r.`share` = 0.064;
+MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:JavaScript"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 18, r.`share` = 0.046;
+MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:CSS"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 4, r.`share` = 0.01;
+MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "language:SQL"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 4, r.`share` = 0.01;
 MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "component:jarvis/web"}) MERGE (a)-[r:HAS_COMPONENT]->(b);
 MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "tech:Flask"}) MERGE (a)-[r:USES]->(b) SET r.`via` = [".", "imports", "web"];
 MATCH (a:Entity {id: "component:jarvis/web"}), (b:Entity {id: "tech:Flask"}) MERGE (a)-[r:USES]->(b);
@@ -57,7 +57,7 @@ MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "lib:pip:requests"}) MER
 MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "platform:GitHub Actions"}) MERGE (a)-[r:AUTOMATED_BY]->(b);
 MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "concept:Audio / speech"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "manual", r.`mentions` = 0;
 MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "concept:Personal AI assistant"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "manual", r.`mentions` = 0;
-MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "concept:Career guidance & skills"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 5;
+MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "concept:Career guidance & skills"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 6;
 MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "concept:Computer vision"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 2;
 MATCH (a:Entity {id: "project:jarvis"}), (b:Entity {id: "concept:Research paper / benchmark"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 1;
-MATCH (a:Entity {id: "person:Goldy Pahal"}), (b:Entity {id: "project:jarvis"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 93;
+MATCH (a:Entity {id: "person:Goldy Pahal"}), (b:Entity {id: "project:jarvis"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 125;

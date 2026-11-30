@@ -2228,13 +2228,13 @@
    }
   },
   {
-   "source": "component:ResearchReel/frontend",
+   "source": "component:ResearchReel/e2e",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:ResearchReel/e2e",
+   "source": "component:ResearchReel/frontend",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}

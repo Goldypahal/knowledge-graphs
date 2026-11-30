@@ -512,7 +512,7 @@
     "description": "Heimdal SafeRoute, a personal-safety app for the Chandigarh tricity with fastest/safest route planning and on-device ML such as scream detection.",
     "url": "https://github.com/Goldypahal/Shield",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 51,
     "files": 309,
     "first_commit": "2026-09-09",
@@ -1362,13 +1362,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/app/assets/models",
    "target": "tech:Gradio",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:Gradio",
    "type": "USES",
    "props": {}
@@ -1429,12 +1429,6 @@
    }
   },
   {
-   "source": "component:Shield/backend",
-   "target": "tech:NumPy",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Shield/backend/routing",
    "target": "tech:NumPy",
    "type": "USES",
@@ -1442,6 +1436,12 @@
   },
   {
    "source": "component:Shield/app/assets/models",
+   "target": "tech:NumPy",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Shield/backend",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
@@ -1499,13 +1499,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/app/assets/models",
    "target": "tech:PyTorch",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:PyTorch",
    "type": "USES",
    "props": {}
@@ -1719,13 +1719,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/app/assets/models",
    "target": "tech:librosa",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:librosa",
    "type": "USES",
    "props": {}

@@ -2405,7 +2405,7 @@
     "description": "Full-stack web development lab experiments (React + Vite apps such as a multi-platform post composer).",
     "url": "https://github.com/Goldypahal/Fullstack",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 3,
     "files": 3300,
     "first_commit": "2026-09-01",
@@ -3202,7 +3202,7 @@
     "description": "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.",
     "url": "https://github.com/Goldypahal/Labsmart",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 7,
     "files": 243,
     "first_commit": "2026-09-09",
@@ -3841,7 +3841,7 @@
     "description": "A research framework and benchmarking suite for Retrieval-Augmented Generation (RAG) systems. This project explores, implements, and empirically evaluates 9 different RAG architectures—combining classical computer science data structures (HashMaps, Tries, Inverted Indexes, Knowledge Graphs) with dense vector representations and adaptive query routing.",
     "url": "https://github.com/Goldypahal/RAGS",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 13,
     "files": 175,
     "first_commit": "2026-10-05",
@@ -4172,7 +4172,7 @@
     "description": "An agentic AI architecture designed to provide continuous, explainable, and precise career guidance, skill gap analysis, course sequencing, opportunity matching, and industry intelligence.",
     "url": "https://github.com/Goldypahal/SAP-hackathon-",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 13,
     "files": 80,
     "first_commit": "2026-08-28",
@@ -4201,7 +4201,7 @@
     "description": "SHREE, an e-commerce store for premium ethnic wear with product catalogue, cart, orders, inquiries and auth on an Express + MongoDB backend.",
     "url": "https://github.com/Goldypahal/SHREE",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 18,
     "files": 103,
     "first_commit": "2026-04-12",
@@ -4297,7 +4297,7 @@
     "description": "Heimdal SafeRoute, a personal-safety app for the Chandigarh tricity with fastest/safest route planning and on-device ML such as scream detection.",
     "url": "https://github.com/Goldypahal/Shield",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 51,
     "files": 309,
     "first_commit": "2026-09-09",
@@ -4908,7 +4908,7 @@
     "description": "Skill-Bridge, a career and skills platform combining an agent-driven AI career engine, a real-time multiplayer aptitude quiz, group-discussion rooms and collaborative coding.",
     "url": "https://github.com/Om07092208/Skill-Bridge",
     "owner": "Om07092208",
-    "status": "active",
+    "status": "recent",
     "commits": 75,
     "files": 183,
     "first_commit": "2026-08-28",
@@ -5214,10 +5214,10 @@
     "url": "https://github.com/Goldypahal/jarvis",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 93,
-    "files": 407,
+    "commits": 125,
+    "files": 638,
     "first_commit": "2026-09-09",
-    "last_commit": "2026-11-22",
+    "last_commit": "2026-11-28",
     "kind": "personal"
    }
   },
@@ -5266,7 +5266,7 @@
     "description": "This repository contains the experimental infrastructure, mathematically formalized benchmarks, immutable evaluator, and statistical analysis pipeline for Research Paper 1.",
     "url": "https://github.com/Goldypahal/researchpaper1",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 24,
     "files": 346,
     "first_commit": "2026-09-23",
@@ -9905,12 +9905,6 @@
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-2/1.2",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Fullstack/EXP-3/1.2",
    "target": "tech:React",
    "type": "USES",
@@ -9924,6 +9918,12 @@
   },
   {
    "source": "component:Fullstack/EXP-1/1.2",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-2/1.2",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -9947,13 +9947,13 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-3/1.1",
+   "source": "component:Fullstack/EXP-2/1.2",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-2/1.2",
+   "source": "component:Fullstack/EXP-3/1.1",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
@@ -9978,6 +9978,12 @@
    }
   },
   {
+   "source": "component:Fullstack/EXP-2/1.2",
+   "target": "tech:Redux",
+   "type": "USES",
+   "props": {}
+  },
+  {
    "source": "component:Fullstack/EXP-3/1.1",
    "target": "tech:Redux",
    "type": "USES",
@@ -9985,12 +9991,6 @@
   },
   {
    "source": "component:Fullstack/EXP-2/1.1",
-   "target": "tech:Redux",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Fullstack/EXP-2/1.2",
    "target": "tech:Redux",
    "type": "USES",
    "props": {}
@@ -10023,12 +10023,6 @@
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-2/1.2",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Fullstack/EXP-3/1.2",
    "target": "tech:Vite",
    "type": "USES",
@@ -10042,6 +10036,12 @@
   },
   {
    "source": "component:Fullstack/EXP-1/1.2",
+   "target": "tech:Vite",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-2/1.2",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -12320,12 +12320,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
-   "target": "tech:ESLint",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:ESLint",
    "type": "USES",
@@ -12333,6 +12327,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:ESLint",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
@@ -12389,12 +12389,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
-   "target": "tech:Lucide icons",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:Lucide icons",
    "type": "USES",
@@ -12402,6 +12396,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:Lucide icons",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:Lucide icons",
    "type": "USES",
    "props": {}
@@ -12469,12 +12469,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:React",
    "type": "USES",
@@ -12482,6 +12476,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -12616,12 +12616,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:Vite",
    "type": "USES",
@@ -12629,6 +12623,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:Vite",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -15622,13 +15622,13 @@
    }
   },
   {
-   "source": "component:ResearchReel/frontend",
+   "source": "component:ResearchReel/e2e",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:ResearchReel/e2e",
+   "source": "component:ResearchReel/frontend",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
@@ -17710,13 +17710,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/app/assets/models",
    "target": "tech:Gradio",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:Gradio",
    "type": "USES",
    "props": {}
@@ -17777,12 +17777,6 @@
    }
   },
   {
-   "source": "component:Shield/backend",
-   "target": "tech:NumPy",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Shield/backend/routing",
    "target": "tech:NumPy",
    "type": "USES",
@@ -17790,6 +17784,12 @@
   },
   {
    "source": "component:Shield/app/assets/models",
+   "target": "tech:NumPy",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Shield/backend",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
@@ -17847,13 +17847,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/app/assets/models",
    "target": "tech:PyTorch",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:PyTorch",
    "type": "USES",
    "props": {}
@@ -18067,13 +18067,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/app/assets/models",
    "target": "tech:librosa",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:librosa",
    "type": "USES",
    "props": {}
@@ -19116,13 +19116,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/aptitude_quiz/backend",
+   "source": "component:Skill-Bridge/code-collab/server",
    "target": "tech:CORS",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab/server",
+   "source": "component:Skill-Bridge/aptitude_quiz/backend",
    "target": "tech:CORS",
    "type": "USES",
    "props": {}
@@ -19163,7 +19163,7 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab/server",
    "target": "tech:Express",
    "type": "USES",
    "props": {}
@@ -19175,7 +19175,7 @@
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab/server",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Express",
    "type": "USES",
    "props": {}
@@ -19333,12 +19333,6 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
-   "target": "tech:Socket.IO",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Skill-Bridge/code-collab/server",
    "target": "tech:Socket.IO",
    "type": "USES",
@@ -19346,6 +19340,12 @@
   },
   {
    "source": "component:Skill-Bridge/aptitude_quiz/backend",
+   "target": "tech:Socket.IO",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
@@ -21853,8 +21853,8 @@
    "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 159,
-    "share": 0.602
+    "files": 256,
+    "share": 0.651
    }
   },
   {
@@ -21862,8 +21862,8 @@
    "target": "language:Rust",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 65,
-    "share": 0.246
+    "files": 86,
+    "share": 0.219
    }
   },
   {
@@ -21871,8 +21871,8 @@
    "target": "language:HTML",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 19,
-    "share": 0.072
+    "files": 25,
+    "share": 0.064
    }
   },
   {
@@ -21880,8 +21880,8 @@
    "target": "language:JavaScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 13,
-    "share": 0.049
+    "files": 18,
+    "share": 0.046
    }
   },
   {
@@ -21890,7 +21890,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
-    "share": 0.015
+    "share": 0.01
    }
   },
   {
@@ -21899,7 +21899,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
-    "share": 0.015
+    "share": 0.01
    }
   },
   {
@@ -22086,7 +22086,7 @@
    "type": "ABOUT",
    "props": {
     "source": "readme",
-    "mentions": 5
+    "mentions": 6
    }
   },
   {
@@ -22112,7 +22112,7 @@
    "target": "project:jarvis",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 93
+    "commits": 125
    }
   },
   {

@@ -477,7 +477,7 @@
     "description": "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.",
     "url": "https://github.com/Goldypahal/Labsmart",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 7,
     "files": 243,
     "first_commit": "2026-09-09",
@@ -526,7 +526,7 @@
     "description": "An agentic AI architecture designed to provide continuous, explainable, and precise career guidance, skill gap analysis, course sequencing, opportunity matching, and industry intelligence.",
     "url": "https://github.com/Goldypahal/SAP-hackathon-",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 13,
     "files": 80,
     "first_commit": "2026-08-28",
@@ -543,7 +543,7 @@
     "description": "Skill-Bridge, a career and skills platform combining an agent-driven AI career engine, a real-time multiplayer aptitude quiz, group-discussion rooms and collaborative coding.",
     "url": "https://github.com/Om07092208/Skill-Bridge",
     "owner": "Om07092208",
-    "status": "active",
+    "status": "recent",
     "commits": 75,
     "files": 183,
     "first_commit": "2026-08-28",
@@ -951,13 +951,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/aptitude_quiz/backend",
+   "source": "component:Skill-Bridge/code-collab/server",
    "target": "tech:CORS",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab/server",
+   "source": "component:Skill-Bridge/aptitude_quiz/backend",
    "target": "tech:CORS",
    "type": "USES",
    "props": {}
@@ -998,7 +998,7 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab/server",
    "target": "tech:Express",
    "type": "USES",
    "props": {}
@@ -1010,7 +1010,7 @@
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab/server",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Express",
    "type": "USES",
    "props": {}
@@ -1168,12 +1168,6 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
-   "target": "tech:Socket.IO",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Skill-Bridge/code-collab/server",
    "target": "tech:Socket.IO",
    "type": "USES",
@@ -1181,6 +1175,12 @@
   },
   {
    "source": "component:Skill-Bridge/aptitude_quiz/backend",
+   "target": "tech:Socket.IO",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}

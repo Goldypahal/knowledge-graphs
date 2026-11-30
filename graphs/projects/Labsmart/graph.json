@@ -605,7 +605,7 @@
     "description": "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.",
     "url": "https://github.com/Goldypahal/Labsmart",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 7,
     "files": 243,
     "first_commit": "2026-09-09",
@@ -756,7 +756,7 @@
     "description": "SHREE, an e-commerce store for premium ethnic wear with product catalogue, cart, orders, inquiries and auth on an Express + MongoDB backend.",
     "url": "https://github.com/Goldypahal/SHREE",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 18,
     "files": 103,
     "first_commit": "2026-04-12",
@@ -773,7 +773,7 @@
     "description": "Skill-Bridge, a career and skills platform combining an agent-driven AI career engine, a real-time multiplayer aptitude quiz, group-discussion rooms and collaborative coding.",
     "url": "https://github.com/Om07092208/Skill-Bridge",
     "owner": "Om07092208",
-    "status": "active",
+    "status": "recent",
     "commits": 75,
     "files": 183,
     "first_commit": "2026-08-28",
@@ -1049,12 +1049,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
-   "target": "tech:ESLint",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:ESLint",
    "type": "USES",
@@ -1062,6 +1056,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:ESLint",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
@@ -1118,12 +1118,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
-   "target": "tech:Lucide icons",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:Lucide icons",
    "type": "USES",
@@ -1131,6 +1125,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:Lucide icons",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:Lucide icons",
    "type": "USES",
    "props": {}
@@ -1198,12 +1198,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:React",
    "type": "USES",
@@ -1211,6 +1205,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -1345,12 +1345,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:Vite",
    "type": "USES",
@@ -1358,6 +1352,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:Vite",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
