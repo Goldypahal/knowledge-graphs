@@ -2,7 +2,7 @@
 CREATE CONSTRAINT node_id IF NOT EXISTS FOR (n:Entity) REQUIRE n.id IS UNIQUE;
 MERGE (n:Entity {id: "language:Python"}) SET n:Language, n.`name` = "Python";
 MERGE (n:Entity {id: "person:Goldy Pahal"}) SET n:Person, n.`name` = "Goldy Pahal";
-MERGE (n:Entity {id: "project:CPSET"}) SET n:Project, n.`name` = "CPSET", n.`title` = "CPSET", n.`description` = "Web portal and admin platform for the Centre for Privacy and Security in Emerging Technologies (Chandigarh University), with a public site and an admin console in one Next.js codebase.", n.`url` = "https://github.com/Pathi-AmanPal/CPSET", n.`owner` = "Pathi-AmanPal", n.`status` = "recent", n.`commits` = 103, n.`files` = 141, n.`first_commit` = "2026-08-08", n.`last_commit` = "2026-09-12", n.`kind` = "product";
+MERGE (n:Entity {id: "project:CPSET"}) SET n:Project, n.`name` = "CPSET", n.`title` = "CPSET", n.`description` = "Web portal and admin platform for the Centre for Privacy and Security in Emerging Technologies (Chandigarh University), with a public site and an admin console in one Next.js codebase.", n.`url` = "https://github.com/Pathi-AmanPal/CPSET", n.`owner` = "Pathi-AmanPal", n.`status` = "active", n.`commits` = 107, n.`files` = 273, n.`first_commit` = "2026-08-08", n.`last_commit` = "2026-12-03", n.`kind` = "product";
 MERGE (n:Entity {id: "language:TypeScript"}) SET n:Language, n.`name` = "TypeScript";
 MERGE (n:Entity {id: "language:CSS"}) SET n:Language, n.`name` = "CSS";
 MERGE (n:Entity {id: "tech:ESLint"}) SET n:Technology, n.`name` = "ESLint", n.`category` = "Tooling";

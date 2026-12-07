@@ -10,7 +10,7 @@ MERGE (n:Entity {id: "language:JavaScript"}) SET n:Language, n.`name` = "JavaScr
 MERGE (n:Entity {id: "language:HTML"}) SET n:Language, n.`name` = "HTML";
 MERGE (n:Entity {id: "tech:Vite"}) SET n:Technology, n.`name` = "Vite", n.`category` = "Frontend framework";
 MERGE (n:Entity {id: "lib:npm:vite"}) SET n:Library, n.`name` = "vite", n.`ecosystem` = "npm", n.`used_by_projects` = 12, n.`technology` = "Vite";
-MERGE (n:Entity {id: "project:Portfolio"}) SET n:Project, n.`name` = "Portfolio", n.`title` = "Portfolio", n.`description` = "Personal portfolio site (AI/ML engineer, developer, researcher) with an animated sky-to-space scroll engine and preloader.", n.`url` = "https://github.com/Goldypahal/Portfolio", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 6, n.`files` = 29, n.`first_commit` = "2026-08-19", n.`last_commit` = "2026-11-07", n.`kind` = "personal";
+MERGE (n:Entity {id: "project:Portfolio"}) SET n:Project, n.`name` = "Portfolio", n.`title` = "Portfolio", n.`description` = "Personal portfolio site (AI/ML engineer, developer, researcher) with an animated sky-to-space scroll engine and preloader.", n.`url` = "https://github.com/Goldypahal/Portfolio", n.`owner` = "Goldypahal", n.`status` = "recent", n.`commits` = 6, n.`files` = 29, n.`first_commit` = "2026-08-19", n.`last_commit` = "2026-11-07", n.`kind` = "personal";
 MERGE (n:Entity {id: "lib:npm:lenis"}) SET n:Library, n.`name` = "lenis", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
 MERGE (n:Entity {id: "lib:npm:lucide"}) SET n:Library, n.`name` = "lucide", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
 MERGE (n:Entity {id: "concept:Portfolio / personal site"}) SET n:Concept, n.`name` = "Portfolio / personal site";

@@ -224,7 +224,7 @@
     "description": "Research study comparing multi-agent and single-model LLM reasoning across 4 conditions, 7 task categories and 140 tasks, using OpenRouter models.",
     "url": "https://github.com/Goldypahal/MMRA",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 26,
     "files": 44,
     "first_commit": "2026-08-16",

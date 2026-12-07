@@ -197,11 +197,11 @@
     "description": "Web portal and admin platform for the Centre for Privacy and Security in Emerging Technologies (Chandigarh University), with a public site and an admin console in one Next.js codebase.",
     "url": "https://github.com/Pathi-AmanPal/CPSET",
     "owner": "Pathi-AmanPal",
-    "status": "recent",
-    "commits": 103,
-    "files": 141,
+    "status": "active",
+    "commits": 107,
+    "files": 273,
     "first_commit": "2026-08-08",
-    "last_commit": "2026-09-12",
+    "last_commit": "2026-12-03",
     "kind": "product"
    }
   },
@@ -343,6 +343,15 @@
    }
   },
   {
+   "id": "lib:npm:@react-three/rapier",
+   "label": "@react-three/rapier",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
    "id": "lib:npm:@types/node",
    "label": "@types/node",
    "type": "Library",
@@ -452,6 +461,15 @@
     "ecosystem": "npm",
     "used_by_projects": 11,
     "technology": "Lucide icons"
+   }
+  },
+  {
+   "id": "lib:npm:meshline",
+   "label": "meshline",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
    }
   },
   {
@@ -618,7 +636,7 @@
     "description": " Production-ready, deterministic AI engines with exact document byte-offset citations, hybrid vector retrieval, and sovereign VPC / air-gapped deployment.",
     "url": "https://github.com/Goldypahal/Cortex-Hub",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 9,
     "files": 59,
     "first_commit": "2026-09-16",
@@ -3353,7 +3371,7 @@
     "description": "Research study comparing multi-agent and single-model LLM reasoning across 4 conditions, 7 task categories and 140 tasks, using OpenRouter models.",
     "url": "https://github.com/Goldypahal/MMRA",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 26,
     "files": 44,
     "first_commit": "2026-08-16",
@@ -3800,7 +3818,7 @@
     "description": "Personal portfolio site (AI/ML engineer, developer, researcher) with an animated sky-to-space scroll engine and preloader.",
     "url": "https://github.com/Goldypahal/Portfolio",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 6,
     "files": 29,
     "first_commit": "2026-08-19",
@@ -5214,10 +5232,10 @@
     "url": "https://github.com/Goldypahal/jarvis",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 125,
-    "files": 638,
+    "commits": 156,
+    "files": 687,
     "first_commit": "2026-09-09",
-    "last_commit": "2026-11-28",
+    "last_commit": "2026-12-05",
     "kind": "personal"
    }
   },
@@ -5816,8 +5834,8 @@
    "target": "language:TypeScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 92,
-    "share": 0.939
+    "files": 119,
+    "share": 0.895
    }
   },
   {
@@ -5825,8 +5843,8 @@
    "target": "language:CSS",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 5,
-    "share": 0.051
+    "files": 13,
+    "share": 0.098
    }
   },
   {
@@ -5993,6 +6011,16 @@
   },
   {
    "source": "project:CPSET",
+   "target": "lib:npm:@react-three/rapier",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:CPSET",
    "target": "lib:npm:@types/node",
    "type": "DEPENDS_ON",
    "props": {
@@ -6134,6 +6162,16 @@
    "target": "tech:Lucide icons",
    "type": "IMPLEMENTS",
    "props": {}
+  },
+  {
+   "source": "project:CPSET",
+   "target": "lib:npm:meshline",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
   },
   {
    "source": "project:CPSET",
@@ -6345,7 +6383,7 @@
    "target": "project:CPSET",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 94
+    "commits": 98
    }
   },
   {
@@ -9911,13 +9949,13 @@
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-3/1.1",
+   "source": "component:Fullstack/EXP-1/1.2",
    "target": "tech:React",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-1/1.2",
+   "source": "component:Fullstack/EXP-3/1.1",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -9947,7 +9985,7 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-2/1.2",
+   "source": "component:Fullstack/EXP-3/1.2",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
@@ -9959,7 +9997,7 @@
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-3/1.2",
+   "source": "component:Fullstack/EXP-2/1.2",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
@@ -9978,7 +10016,13 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-2/1.2",
+   "source": "component:Fullstack/EXP-2/1.1",
+   "target": "tech:Redux",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-3/1.2",
    "target": "tech:Redux",
    "type": "USES",
    "props": {}
@@ -9990,13 +10034,7 @@
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-2/1.1",
-   "target": "tech:Redux",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Fullstack/EXP-3/1.2",
+   "source": "component:Fullstack/EXP-2/1.2",
    "target": "tech:Redux",
    "type": "USES",
    "props": {}
@@ -10029,13 +10067,13 @@
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-3/1.1",
+   "source": "component:Fullstack/EXP-1/1.2",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-1/1.2",
+   "source": "component:Fullstack/EXP-3/1.1",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -11067,13 +11105,13 @@
    }
   },
   {
-   "source": "component:HR-tracker/server",
+   "source": "component:HR-tracker/client",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:HR-tracker/client",
+   "source": "component:HR-tracker/server",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
@@ -11122,13 +11160,13 @@
    }
   },
   {
-   "source": "component:HR-tracker/server",
+   "source": "component:HR-tracker/client",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:HR-tracker/client",
+   "source": "component:HR-tracker/server",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
@@ -12267,12 +12305,6 @@
    }
   },
   {
-   "source": "component:Labsmart/lab-portal",
-   "target": "tech:Axios",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:Axios",
    "type": "USES",
@@ -12280,6 +12312,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:Axios",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/lab-portal",
    "target": "tech:Axios",
    "type": "USES",
    "props": {}
@@ -12314,13 +12352,13 @@
    }
   },
   {
-   "source": "component:Labsmart/lab-portal",
+   "source": "component:Labsmart/patient-portal",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Labsmart/patient-portal",
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
@@ -12332,7 +12370,7 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
+   "source": "component:Labsmart/lab-portal",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
@@ -12383,13 +12421,13 @@
    }
   },
   {
-   "source": "component:Labsmart/lab-portal",
+   "source": "component:Labsmart/patient-portal",
    "target": "tech:Lucide icons",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Labsmart/patient-portal",
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:Lucide icons",
    "type": "USES",
    "props": {}
@@ -12401,7 +12439,7 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
+   "source": "component:Labsmart/lab-portal",
    "target": "tech:Lucide icons",
    "type": "USES",
    "props": {}
@@ -12463,19 +12501,7 @@
    }
   },
   {
-   "source": "component:Labsmart/lab-portal",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Labsmart/doctor-dashboard",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -12487,6 +12513,18 @@
    "props": {}
   },
   {
+   "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/lab-portal",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
    "source": "project:Labsmart",
    "target": "tech:React Router",
    "type": "USES",
@@ -12499,12 +12537,6 @@
    }
   },
   {
-   "source": "component:Labsmart/lab-portal",
-   "target": "tech:React Router",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:React Router",
    "type": "USES",
@@ -12512,6 +12544,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:React Router",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/lab-portal",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
@@ -12563,12 +12601,6 @@
    }
   },
   {
-   "source": "component:Labsmart/lab-portal",
-   "target": "tech:Tailwind CSS",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/patient-portal",
    "target": "tech:Tailwind CSS",
    "type": "USES",
@@ -12576,6 +12608,12 @@
   },
   {
    "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:Tailwind CSS",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/lab-portal",
    "target": "tech:Tailwind CSS",
    "type": "USES",
    "props": {}
@@ -12610,13 +12648,13 @@
    }
   },
   {
-   "source": "component:Labsmart/lab-portal",
+   "source": "component:Labsmart/patient-portal",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Labsmart/patient-portal",
+   "source": "component:Labsmart/Result-Entry",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -12628,7 +12666,7 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/Result-Entry",
+   "source": "component:Labsmart/lab-portal",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -17710,13 +17748,13 @@
    }
   },
   {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:Gradio",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/app/assets/models",
    "target": "tech:Gradio",
    "type": "USES",
    "props": {}
@@ -17777,13 +17815,7 @@
    }
   },
   {
-   "source": "component:Shield/backend/routing",
-   "target": "tech:NumPy",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
@@ -17795,7 +17827,13 @@
    "props": {}
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/backend/routing",
+   "target": "tech:NumPy",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Shield/app/assets/models",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
@@ -17847,13 +17885,13 @@
    }
   },
   {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:PyTorch",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/app/assets/models",
    "target": "tech:PyTorch",
    "type": "USES",
    "props": {}
@@ -18067,13 +18105,13 @@
    }
   },
   {
-   "source": "component:Shield/app/assets/models",
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:librosa",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/app/assets/models",
    "target": "tech:librosa",
    "type": "USES",
    "props": {}
@@ -19139,13 +19177,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
@@ -19169,13 +19207,13 @@
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/aptitude_quiz/backend",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Express",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/aptitude_quiz/backend",
    "target": "tech:Express",
    "type": "USES",
    "props": {}
@@ -19193,13 +19231,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:Lucide icons",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Lucide icons",
    "type": "USES",
    "props": {}
@@ -19285,13 +19323,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:React",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -19308,13 +19346,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
@@ -19333,18 +19371,6 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/code-collab/server",
-   "target": "tech:Socket.IO",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Skill-Bridge/aptitude_quiz/backend",
-   "target": "tech:Socket.IO",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Socket.IO",
    "type": "USES",
@@ -19352,6 +19378,18 @@
   },
   {
    "source": "component:Skill-Bridge/code-collab",
+   "target": "tech:Socket.IO",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Skill-Bridge/code-collab/server",
+   "target": "tech:Socket.IO",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Skill-Bridge/aptitude_quiz/backend",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
@@ -19389,13 +19427,13 @@
    }
   },
   {
-   "source": "component:Skill-Bridge/gd-room",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/gd-room",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -21853,8 +21891,8 @@
    "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 256,
-    "share": 0.651
+    "files": 258,
+    "share": 0.608
    }
   },
   {
@@ -21862,8 +21900,8 @@
    "target": "language:Rust",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 86,
-    "share": 0.219
+    "files": 115,
+    "share": 0.271
    }
   },
   {
@@ -21872,7 +21910,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 25,
-    "share": 0.064
+    "share": 0.059
    }
   },
   {
@@ -21881,7 +21919,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 18,
-    "share": 0.046
+    "share": 0.042
    }
   },
   {
@@ -21890,7 +21928,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
-    "share": 0.01
+    "share": 0.009
    }
   },
   {
@@ -21899,7 +21937,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
-    "share": 0.01
+    "share": 0.009
    }
   },
   {
@@ -22112,7 +22150,7 @@
    "target": "project:jarvis",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 125
+    "commits": 156
    }
   },
   {

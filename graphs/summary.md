@@ -1,18 +1,19 @@
 # Project knowledge graph: summary
 
-Generated 2026-11-30 13:31 UTC. 604 nodes (346 Library, 109 Technology, 38 Concept, 37 Component, 26 Project, 23 Service, 10 Language, 9 Person, 6 Platform), 1998 relationships.
+Generated 2026-12-07 13:15 UTC. 606 nodes (348 Library, 109 Technology, 38 Concept, 37 Component, 26 Project, 23 Service, 10 Language, 9 Person, 6 Platform), 2000 relationships.
 
 ## Projects
 | Project | Status | Last commit | Main stack | About |
 |---|---|---|---|---|
-| [jarvis](projects/jarvis/index.html) | active | 2026-11-28 | Flask, PyPDF, Pydantic, SQLite, pandas, python-docx | Audio / speech, Personal AI assistant, Career guidance & skills |
+| [jarvis](projects/jarvis/index.html) | active | 2026-12-05 | Flask, PyPDF, Pydantic, SQLite, pandas, python-docx | Audio / speech, Personal AI assistant, Career guidance & skills |
+| [CPSET](projects/CPSET/index.html) | active | 2026-12-03 | Next.js, Prisma, React, Three.js | Cybersecurity, Education / ed-tech, Authentication & access control |
 | [FFRE](projects/FFRE/index.html) | active | 2026-11-20 | Alembic, ChromaDB, Cryptography, FastAPI, JWT, LangChain | Retrieval-Augmented Generation (RAG), Vector / hybrid search, Fraud / financial risk |
 | [HR-tracker](projects/HR-tracker/index.html) | active | 2026-11-20 | CORS, Capacitor, Express, Helmet, JWT, Kafka | Transportation & mobility, Real-time tracking / IoT, Authentication & access control |
 | [ResearchReel](projects/ResearchReel/index.html) | active | 2026-11-20 | BM25, BullMQ, CORS, ChromaDB, Cohere, Express | Retrieval-Augmented Generation (RAG), Short-form video / social, Microservices |
 | [campusRideshare](projects/campusRideshare/index.html) | active | 2026-11-20 | Drizzle ORM, Express, FastAPI, JWT, NumPy, Passport.js | Transportation & mobility, Women / personal safety, Ride sharing |
 | [CICD](projects/CICD/index.html) | active | 2026-11-12 | Google Gemini, Pydantic | Automated code repair, LLM agents, CI/CD & DevOps |
-| [Portfolio](projects/Portfolio/index.html) | active | 2026-11-07 | Three.js, Vite | Portfolio / personal site |
-| [Cortex-Hub](projects/Cortex-Hub/index.html) | active | 2026-11-01 | Anthropic API, CORS, Express, Prisma | Retrieval-Augmented Generation (RAG), Vector / hybrid search, Enterprise AI platform |
+| [Portfolio](projects/Portfolio/index.html) | recent | 2026-11-07 | Three.js, Vite | Portfolio / personal site |
+| [Cortex-Hub](projects/Cortex-Hub/index.html) | recent | 2026-11-01 | Anthropic API, CORS, Express, Prisma | Retrieval-Augmented Generation (RAG), Vector / hybrid search, Enterprise AI platform |
 | [Shield](projects/Shield/index.html) | recent | 2026-10-27 | Expo, FastAPI, Firebase, Gradio, JWT, NetworkX | Audio / speech, Route optimisation, Women / personal safety |
 | [Skill-Bridge](projects/Skill-Bridge/index.html) | recent | 2026-10-27 | CORS, Express, Matplotlib, Monaco Editor, NumPy, Pydantic | Education / ed-tech, Career guidance & skills, Collaborative coding / interviews |
 | [Labsmart](projects/Labsmart/index.html) | recent | 2026-10-25 | CORS, Express, JWT, MinIO / S3, PostgreSQL, Prisma | Healthcare / diagnostics |
@@ -21,11 +22,10 @@ Generated 2026-11-30 13:31 UTC. 604 nodes (346 Library, 109 Technology, 38 Conce
 | [researchpaper2-](projects/researchpaper2-/index.html) | recent | 2026-10-06 | Accelerate, Anthropic API, Google Gemini, Hugging Face Datasets, Hugging Face Transformers, Matplotlib | Research paper / benchmark, LLM evaluation, LLM agents |
 | [simple-JWT-authentication](projects/simple-JWT-authentication/index.html) | recent | 2026-09-29 | React, Vite | Authentication & access control |
 | [GPH](projects/GPH/index.html) | recent | 2026-09-14 | Alembic, Cryptography, FastAPI, JWT, MinIO / S3, NumPy | Computer vision, Video intelligence / surveillance, Hackathon project |
-| [CPSET](projects/CPSET/index.html) | recent | 2026-09-12 | Next.js, Prisma, React, Three.js | Cybersecurity, Education / ed-tech, Authentication & access control |
 | [EV-optimal-charging-planner-for-long-routes](projects/EV-optimal-charging-planner-for-long-routes/index.html) | recent | 2026-09-09 | React, Vite | Transportation & mobility, Route optimisation, Electric vehicles |
 | [EduSteam](projects/EduSteam/index.html) | recent | 2026-09-09 | Drizzle ORM, Express, Passport.js, React, Recharts, TanStack Query | Education / ed-tech, Video platform |
 | [Fullstack](projects/Fullstack/index.html) | dormant | 2026-09-01 | React, React Router, Redux, Vite | Web development coursework |
-| [MMRA](projects/MMRA/index.html) | recent | 2026-09-01 | Matplotlib, NumPy, OpenAI API, SQLite, SciPy, Seaborn | Multi-agent systems, Research paper / benchmark, LLM evaluation |
+| [MMRA](projects/MMRA/index.html) | dormant | 2026-09-01 | Matplotlib, NumPy, OpenAI API, SQLite, SciPy, Seaborn | Multi-agent systems, Research paper / benchmark, LLM evaluation |
 | [SAP-hackathon-](projects/SAP-hackathon-/index.html) | dormant | 2026-08-31 | Matplotlib, NumPy, Pydantic | LLM agents, Career guidance & skills, Hackathon project |
 | [SHREE](projects/SHREE/index.html) | dormant | 2026-08-25 | CORS, Express, JWT, MongoDB, React, React Router | E-commerce |
 | [Vatica](projects/Vatica/index.html) | dormant | 2026-08-16 | Firebase, React, React Router, Vite, Zustand | E-commerce, Agriculture / environment |
