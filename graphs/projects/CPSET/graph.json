@@ -454,7 +454,7 @@
     "description": "Planner for long EV trips that picks optimal charging stops, with a route planner, station ranking, grid optimiser and a physics-based ML energy simulator.",
     "url": "https://github.com/Goldypahal/EV-optimal-charging-planner-for-long-routes",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 2,
     "files": 266,
     "first_commit": "2026-05-23",

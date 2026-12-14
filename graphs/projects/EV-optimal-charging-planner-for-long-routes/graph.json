@@ -206,7 +206,7 @@
     "description": "Planner for long EV trips that picks optimal charging stops, with a route planner, station ranking, grid optimiser and a physics-based ML energy simulator.",
     "url": "https://github.com/Goldypahal/EV-optimal-charging-planner-for-long-routes",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 2,
     "files": 266,
     "first_commit": "2026-05-23",
@@ -305,7 +305,7 @@
     "description": "Educational video platform where verified educators upload lessons and students stream them, with an admin panel for reviewing videos and educator applications.",
     "url": "https://github.com/Goldypahal/EduSteam",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 3,
     "files": 91,
     "first_commit": "2025-08-18",
@@ -399,7 +399,7 @@
   },
   {
    "source": "project:EV-optimal-charging-planner-for-long-routes",
-   "target": "language:Python",
+   "target": "language:JavaScript",
    "type": "WRITTEN_IN",
    "props": {
     "files": 1,
@@ -417,7 +417,7 @@
   },
   {
    "source": "project:EV-optimal-charging-planner-for-long-routes",
-   "target": "language:JavaScript",
+   "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
     "files": 1,

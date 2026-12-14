@@ -26,7 +26,7 @@ MERGE (n:Entity {id: "language:JavaScript"}) SET n:Language, n.`name` = "JavaScr
 MERGE (n:Entity {id: "language:HTML"}) SET n:Language, n.`name` = "HTML";
 MERGE (n:Entity {id: "lib:npm:@eslint/js"}) SET n:Library, n.`name` = "@eslint/js", n.`ecosystem` = "npm", n.`used_by_projects` = 8;
 MERGE (n:Entity {id: "lib:npm:globals"}) SET n:Library, n.`name` = "globals", n.`ecosystem` = "npm", n.`used_by_projects` = 8;
-MERGE (n:Entity {id: "project:EV-optimal-charging-planner-for-long-routes"}) SET n:Project, n.`name` = "EV-optimal-charging-planner-for-long-routes", n.`title` = "EV-optimal-charging-planner-for-long-routes", n.`description` = "Planner for long EV trips that picks optimal charging stops, with a route planner, station ranking, grid optimiser and a physics-based ML energy simulator.", n.`url` = "https://github.com/Goldypahal/EV-optimal-charging-planner-for-long-routes", n.`owner` = "Goldypahal", n.`status` = "recent", n.`commits` = 2, n.`files` = 266, n.`first_commit` = "2026-05-23", n.`last_commit` = "2026-09-09", n.`kind` = "product";
+MERGE (n:Entity {id: "project:EV-optimal-charging-planner-for-long-routes"}) SET n:Project, n.`name` = "EV-optimal-charging-planner-for-long-routes", n.`title` = "EV-optimal-charging-planner-for-long-routes", n.`description` = "Planner for long EV trips that picks optimal charging stops, with a route planner, station ranking, grid optimiser and a physics-based ML energy simulator.", n.`url` = "https://github.com/Goldypahal/EV-optimal-charging-planner-for-long-routes", n.`owner` = "Goldypahal", n.`status` = "dormant", n.`commits` = 2, n.`files` = 266, n.`first_commit` = "2026-05-23", n.`last_commit` = "2026-09-09", n.`kind` = "product";
 MERGE (n:Entity {id: "tech:Vite"}) SET n:Technology, n.`name` = "Vite", n.`category` = "Frontend framework";
 MERGE (n:Entity {id: "lib:npm:@tailwindcss/vite"}) SET n:Library, n.`name` = "@tailwindcss/vite", n.`ecosystem` = "npm", n.`used_by_projects` = 7, n.`technology` = "Tailwind CSS";
 MERGE (n:Entity {id: "lib:npm:@vitejs/plugin-react"}) SET n:Library, n.`name` = "@vitejs/plugin-react", n.`ecosystem` = "npm", n.`used_by_projects` = 11;
@@ -34,7 +34,7 @@ MERGE (n:Entity {id: "lib:npm:eslint-plugin-react-hooks"}) SET n:Library, n.`nam
 MERGE (n:Entity {id: "lib:npm:eslint-plugin-react-refresh"}) SET n:Library, n.`name` = "eslint-plugin-react-refresh", n.`ecosystem` = "npm", n.`used_by_projects` = 7;
 MERGE (n:Entity {id: "lib:npm:typescript-eslint"}) SET n:Library, n.`name` = "typescript-eslint", n.`ecosystem` = "npm", n.`used_by_projects` = 3;
 MERGE (n:Entity {id: "lib:npm:vite"}) SET n:Library, n.`name` = "vite", n.`ecosystem` = "npm", n.`used_by_projects` = 12, n.`technology` = "Vite";
-MERGE (n:Entity {id: "project:EduSteam"}) SET n:Project, n.`name` = "EduSteam", n.`title` = "EduSteam", n.`description` = "Educational video platform where verified educators upload lessons and students stream them, with an admin panel for reviewing videos and educator applications.", n.`url` = "https://github.com/Goldypahal/EduSteam", n.`owner` = "Goldypahal", n.`status` = "recent", n.`commits` = 3, n.`files` = 91, n.`first_commit` = "2025-08-18", n.`last_commit` = "2026-09-09", n.`kind` = "product";
+MERGE (n:Entity {id: "project:EduSteam"}) SET n:Project, n.`name` = "EduSteam", n.`title` = "EduSteam", n.`description` = "Educational video platform where verified educators upload lessons and students stream them, with an admin panel for reviewing videos and educator applications.", n.`url` = "https://github.com/Goldypahal/EduSteam", n.`owner` = "Goldypahal", n.`status` = "dormant", n.`commits` = 3, n.`files` = 91, n.`first_commit` = "2025-08-18", n.`last_commit` = "2026-09-09", n.`kind` = "product";
 MERGE (n:Entity {id: "tech:React Router"}) SET n:Technology, n.`name` = "React Router", n.`category` = "Frontend framework";
 MERGE (n:Entity {id: "tech:Zustand"}) SET n:Technology, n.`name` = "Zustand", n.`category` = "Frontend framework";
 MERGE (n:Entity {id: "lib:npm:react-router-dom"}) SET n:Library, n.`name` = "react-router-dom", n.`ecosystem` = "npm", n.`used_by_projects` = 7, n.`technology` = "React Router";
@@ -58,8 +58,8 @@ MATCH (a:Entity {id: "lib:npm:zustand"}), (b:Entity {id: "tech:Zustand"}) MERGE 
 MATCH (a:Entity {id: "lib:npm:firebase"}), (b:Entity {id: "tech:Firebase"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "project:Vatica"}), (b:Entity {id: "language:TypeScript"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 6, r.`share` = 0.6;
 MATCH (a:Entity {id: "project:Vatica"}), (b:Entity {id: "language:CSS"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 2, r.`share` = 0.2;
-MATCH (a:Entity {id: "project:Vatica"}), (b:Entity {id: "language:HTML"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 1, r.`share` = 0.1;
 MATCH (a:Entity {id: "project:Vatica"}), (b:Entity {id: "language:JavaScript"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 1, r.`share` = 0.1;
+MATCH (a:Entity {id: "project:Vatica"}), (b:Entity {id: "language:HTML"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 1, r.`share` = 0.1;
 MATCH (a:Entity {id: "project:Vatica"}), (b:Entity {id: "tech:ESLint"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["."];
 MATCH (a:Entity {id: "project:Vatica"}), (b:Entity {id: "tech:Firebase"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["."];
 MATCH (a:Entity {id: "project:Vatica"}), (b:Entity {id: "tech:Framer Motion"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["."];

@@ -193,15 +193,15 @@ MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Redux"}) MERGE
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:Redux"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:SQLAlchemy"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["imports"];
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client", "server"];
-MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:HR-tracker/server"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Tailwind CSS"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client"];
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:Tailwind CSS"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:TanStack Query"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client"];
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:TanStack Query"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client", "server"];
-MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:HR-tracker/server"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Vite"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client"];
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:Vite"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Vitest"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["server"];

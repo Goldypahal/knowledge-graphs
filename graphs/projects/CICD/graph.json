@@ -9,7 +9,7 @@
     "description": "GitFix-Agent, an autonomous AI maintenance agent that detects regressions introduced by git commits, finds the root cause, generates and verifies a patch, and commits the fix.",
     "url": "https://github.com/Goldypahal/CICD",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 8,
     "files": 58,
     "first_commit": "2026-09-06",

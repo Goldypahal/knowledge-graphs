@@ -178,10 +178,10 @@
     "url": "https://github.com/Goldypahal/jarvis",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 156,
-    "files": 687,
+    "commits": 160,
+    "files": 688,
     "first_commit": "2026-09-09",
-    "last_commit": "2026-12-05",
+    "last_commit": "2026-12-14",
     "kind": "personal"
    }
   },
@@ -285,7 +285,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "language:CSS",
+   "target": "language:SQL",
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
@@ -294,7 +294,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "language:SQL",
+   "target": "language:CSS",
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
@@ -511,7 +511,7 @@
    "target": "project:jarvis",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 156
+    "commits": 160
    }
   }
  ]
