@@ -101,6 +101,14 @@
    }
   },
   {
+   "id": "tech:Vitest",
+   "label": "Vitest",
+   "type": "Technology",
+   "props": {
+    "category": "Testing"
+   }
+  },
+  {
    "id": "tech:Zod",
    "label": "Zod",
    "type": "Technology",
@@ -213,6 +221,16 @@
    }
   },
   {
+   "id": "lib:npm:vitest",
+   "label": "vitest",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 5,
+    "technology": "Vitest"
+   }
+  },
+  {
    "id": "lib:npm:zod",
    "label": "zod",
    "type": "Library",
@@ -223,15 +241,21 @@
    }
   },
   {
-   "id": "concept:Education / ed-tech",
-   "label": "Education / ed-tech",
+   "id": "concept:Authentication & access control",
+   "label": "Authentication & access control",
    "type": "Concept",
    "props": {}
   },
   {
-   "id": "concept:Authentication & access control",
-   "label": "Authentication & access control",
-   "type": "Concept",
+   "id": "language:JavaScript",
+   "label": "JavaScript",
+   "type": "Language",
+   "props": {}
+  },
+  {
+   "id": "language:SQL",
+   "label": "SQL",
+   "type": "Language",
    "props": {}
   },
   {
@@ -256,6 +280,30 @@
     "ecosystem": "npm",
     "used_by_projects": 8,
     "technology": "Express"
+   }
+  },
+  {
+   "id": "service:Email (SMTP)",
+   "label": "Email (SMTP)",
+   "type": "Service",
+   "props": {
+    "category": "Tooling"
+   }
+  },
+  {
+   "id": "service:Razorpay",
+   "label": "Razorpay",
+   "type": "Service",
+   "props": {
+    "category": "Tooling"
+   }
+  },
+  {
+   "id": "service:Twilio",
+   "label": "Twilio",
+   "type": "Service",
+   "props": {
+    "category": "Tooling"
    }
   },
   {
@@ -628,24 +676,6 @@
    }
   },
   {
-   "id": "lib:npm:@replit/vite-plugin-cartographer",
-   "label": "@replit/vite-plugin-cartographer",
-   "type": "Library",
-   "props": {
-    "ecosystem": "npm",
-    "used_by_projects": 2
-   }
-  },
-  {
-   "id": "lib:npm:@replit/vite-plugin-runtime-error-modal",
-   "label": "@replit/vite-plugin-runtime-error-modal",
-   "type": "Library",
-   "props": {
-    "ecosystem": "npm",
-    "used_by_projects": 2
-   }
-  },
-  {
    "id": "lib:npm:@tailwindcss/typography",
    "label": "@tailwindcss/typography",
    "type": "Library",
@@ -1008,7 +1038,7 @@
     "description": "FFIRE, a Financial Fraud Investigation Reasoning Engine for running investigations over evidence, with a FastAPI backend, React frontend and a large enterprise specification set.",
     "url": "https://github.com/Goldypahal/FFRE",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 96,
     "files": 472,
     "first_commit": "2026-08-13",
@@ -1038,6 +1068,14 @@
    "type": "Technology",
    "props": {
     "category": "ML / data science"
+   }
+  },
+  {
+   "id": "tech:Playwright",
+   "label": "Playwright",
+   "type": "Technology",
+   "props": {
+    "category": "Documents / parsing"
    }
   },
   {
@@ -1078,6 +1116,16 @@
    "type": "Technology",
    "props": {
     "category": "ML / data science"
+   }
+  },
+  {
+   "id": "lib:npm:@playwright/test",
+   "label": "@playwright/test",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 3,
+    "technology": "Playwright"
    }
   },
   {
@@ -1195,26 +1243,43 @@
    }
   },
   {
+   "id": "concept:Real-time tracking / IoT",
+   "label": "Real-time tracking / IoT",
+   "type": "Concept",
+   "props": {}
+  },
+  {
    "id": "concept:Women / personal safety",
    "label": "Women / personal safety",
    "type": "Concept",
    "props": {}
   },
   {
-   "id": "project:Labsmart",
-   "label": "Labsmart",
-   "type": "Project",
+   "id": "lib:npm:@types/cookie-parser",
+   "label": "@types/cookie-parser",
+   "type": "Library",
    "props": {
-    "title": "Labsmart",
-    "description": "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.",
-    "url": "https://github.com/Goldypahal/Labsmart",
-    "owner": "Goldypahal",
-    "status": "recent",
-    "commits": 7,
-    "files": 243,
-    "first_commit": "2026-09-09",
-    "last_commit": "2026-10-25",
-    "kind": "product"
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "lib:npm:cookie-parser",
+   "label": "cookie-parser",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 3
+   }
+  },
+  {
+   "id": "lib:npm:ioredis",
+   "label": "ioredis",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2,
+    "technology": "Redis"
    }
   },
   {
@@ -1236,6 +1301,155 @@
    }
   },
   {
+   "id": "platform:Render",
+   "label": "Render",
+   "type": "Platform",
+   "props": {}
+  },
+  {
+   "id": "lib:npm:@sentry/node",
+   "label": "@sentry/node",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "project:Shield",
+   "label": "Shield",
+   "type": "Project",
+   "props": {
+    "title": "SHIELD (Heimdal) — personal safety platform",
+    "description": "Heimdal SafeRoute, a personal-safety app for the Chandigarh tricity with fastest/safest route planning and on-device ML such as scream detection.",
+    "url": "https://github.com/Goldypahal/Shield",
+    "owner": "Goldypahal",
+    "status": "recent",
+    "commits": 51,
+    "files": 309,
+    "first_commit": "2026-09-09",
+    "last_commit": "2026-10-27",
+    "kind": "product"
+   }
+  },
+  {
+   "id": "tech:Expo",
+   "label": "Expo",
+   "type": "Technology",
+   "props": {
+    "category": "Frontend framework"
+   }
+  },
+  {
+   "id": "tech:React Native",
+   "label": "React Native",
+   "type": "Technology",
+   "props": {
+    "category": "Frontend framework"
+   }
+  },
+  {
+   "id": "lib:npm:@expo/vector-icons",
+   "label": "@expo/vector-icons",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "lib:npm:@react-navigation/bottom-tabs",
+   "label": "@react-navigation/bottom-tabs",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "lib:npm:@react-navigation/native",
+   "label": "@react-navigation/native",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "lib:npm:@react-navigation/native-stack",
+   "label": "@react-navigation/native-stack",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "lib:npm:expo",
+   "label": "expo",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2,
+    "technology": "Expo"
+   }
+  },
+  {
+   "id": "lib:npm:expo-file-system",
+   "label": "expo-file-system",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "lib:npm:expo-location",
+   "label": "expo-location",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "lib:npm:expo-secure-store",
+   "label": "expo-secure-store",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "lib:npm:react-native",
+   "label": "react-native",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2,
+    "technology": "React Native"
+   }
+  },
+  {
+   "id": "lib:npm:react-native-safe-area-context",
+   "label": "react-native-safe-area-context",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
+   "id": "lib:npm:react-native-screens",
+   "label": "react-native-screens",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 2
+   }
+  },
+  {
    "id": "project:campusRideshare",
    "label": "campusRideshare",
    "type": "Project",
@@ -1245,10 +1459,10 @@
     "url": "https://github.com/Goldypahal/campusRideshare",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 20,
-    "files": 165,
+    "commits": 28,
+    "files": 252,
     "first_commit": "2025-09-08",
-    "last_commit": "2026-11-20",
+    "last_commit": "2026-12-20",
     "kind": "product"
    }
   },
@@ -1265,11 +1479,86 @@
    }
   },
   {
+   "id": "component:campusRideshare/mobile",
+   "label": "mobile",
+   "type": "Component",
+   "props": {
+    "project": "campusRideshare",
+    "role": "frontend",
+    "ecosystems": [
+     "npm"
+    ]
+   }
+  },
+  {
    "id": "tech:XGBoost",
    "label": "XGBoost",
    "type": "Technology",
    "props": {
     "category": "ML / data science"
+   }
+  },
+  {
+   "id": "lib:npm:@babel/core",
+   "label": "@babel/core",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:@opentelemetry/api",
+   "label": "@opentelemetry/api",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:@opentelemetry/exporter-trace-otlp-http",
+   "label": "@opentelemetry/exporter-trace-otlp-http",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:@opentelemetry/resources",
+   "label": "@opentelemetry/resources",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:@opentelemetry/sdk-trace-node",
+   "label": "@opentelemetry/sdk-trace-node",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:@opentelemetry/semantic-conventions",
+   "label": "@opentelemetry/semantic-conventions",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:@sentry/react",
+   "label": "@sentry/react",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
    }
   },
   {
@@ -1301,6 +1590,78 @@
    }
   },
   {
+   "id": "lib:npm:expo-asset",
+   "label": "expo-asset",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:expo-document-picker",
+   "label": "expo-document-picker",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:expo-image-picker",
+   "label": "expo-image-picker",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:expo-status-bar",
+   "label": "expo-status-bar",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:i18next",
+   "label": "i18next",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:prom-client",
+   "label": "prom-client",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:react-i18next",
+   "label": "react-i18next",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
+   "id": "lib:npm:rrule",
+   "label": "rrule",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
+   }
+  },
+  {
    "id": "lib:pip:xgboost",
    "label": "xgboost",
    "type": "Library",
@@ -1309,6 +1670,18 @@
     "used_by_projects": 1,
     "technology": "XGBoost"
    }
+  },
+  {
+   "id": "platform:AWS",
+   "label": "AWS",
+   "type": "Platform",
+   "props": {}
+  },
+  {
+   "id": "platform:Vercel",
+   "label": "Vercel",
+   "type": "Platform",
+   "props": {}
   },
   {
    "id": "concept:Ride sharing",
@@ -1357,6 +1730,12 @@
   {
    "source": "lib:npm:typescript",
    "target": "tech:TypeScript",
+   "type": "IMPLEMENTS",
+   "props": {}
+  },
+  {
+   "source": "lib:npm:vitest",
+   "target": "tech:Vitest",
    "type": "IMPLEMENTS",
    "props": {}
   },
@@ -1421,6 +1800,12 @@
    "props": {}
   },
   {
+   "source": "lib:npm:@playwright/test",
+   "target": "tech:Playwright",
+   "type": "IMPLEMENTS",
+   "props": {}
+  },
+  {
    "source": "lib:pip:fastapi",
    "target": "tech:FastAPI",
    "type": "IMPLEMENTS",
@@ -1457,8 +1842,26 @@
    "props": {}
   },
   {
+   "source": "lib:npm:ioredis",
+   "target": "tech:Redis",
+   "type": "IMPLEMENTS",
+   "props": {}
+  },
+  {
    "source": "lib:pip:pandas",
    "target": "tech:pandas",
+   "type": "IMPLEMENTS",
+   "props": {}
+  },
+  {
+   "source": "lib:npm:expo",
+   "target": "tech:Expo",
+   "type": "IMPLEMENTS",
+   "props": {}
+  },
+  {
+   "source": "lib:npm:react-native",
+   "target": "tech:React Native",
    "type": "IMPLEMENTS",
    "props": {}
   },
@@ -1467,8 +1870,8 @@
    "target": "language:TypeScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 115,
-    "share": 0.898
+    "files": 156,
+    "share": 0.891
    }
   },
   {
@@ -1477,7 +1880,16 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 5,
-    "share": 0.039
+    "share": 0.029
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "language:SQL",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 4,
+    "share": 0.023
    }
   },
   {
@@ -1486,12 +1898,27 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
-    "share": 0.031
+    "share": 0.023
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "language:JavaScript",
+   "type": "WRITTEN_IN",
+   "props": {
+    "files": 3,
+    "share": 0.017
    }
   },
   {
    "source": "project:campusRideshare",
    "target": "component:campusRideshare/ml_service",
+   "type": "HAS_COMPONENT",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "component:campusRideshare/mobile",
    "type": "HAS_COMPONENT",
    "props": {}
   },
@@ -1504,6 +1931,22 @@
      "."
     ]
    }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "tech:Expo",
+   "type": "USES",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "component:campusRideshare/mobile",
+   "target": "tech:Expo",
+   "type": "USES",
+   "props": {}
   },
   {
    "source": "project:campusRideshare",
@@ -1591,6 +2034,16 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "tech:Playwright",
+   "type": "USES",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "tech:PostgreSQL",
    "type": "USES",
    "props": {
@@ -1622,9 +2075,32 @@
    "type": "USES",
    "props": {
     "via": [
-     "."
+     ".",
+     "mobile"
     ]
    }
+  },
+  {
+   "source": "component:campusRideshare/mobile",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "tech:React Native",
+   "type": "USES",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "component:campusRideshare/mobile",
+   "target": "tech:React Native",
+   "type": "USES",
+   "props": {}
   },
   {
    "source": "project:campusRideshare",
@@ -1672,9 +2148,16 @@
    "type": "USES",
    "props": {
     "via": [
-     "."
+     ".",
+     "mobile"
     ]
    }
+  },
+  {
+   "source": "component:campusRideshare/mobile",
+   "target": "tech:TypeScript",
+   "type": "USES",
+   "props": {}
   },
   {
    "source": "project:campusRideshare",
@@ -1695,6 +2178,16 @@
   {
    "source": "project:campusRideshare",
    "target": "tech:Vite",
+   "type": "USES",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "tech:Vitest",
    "type": "USES",
    "props": {
     "via": [
@@ -1812,6 +2305,26 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "lib:npm:@babel/core",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@expo/vector-icons",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "lib:npm:@hookform/resolvers",
    "type": "DEPENDS_ON",
    "props": {
@@ -1833,6 +2346,66 @@
   {
    "source": "project:campusRideshare",
    "target": "lib:npm:@neondatabase/serverless",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@opentelemetry/api",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@opentelemetry/exporter-trace-otlp-http",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@opentelemetry/resources",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@opentelemetry/sdk-trace-node",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@opentelemetry/semantic-conventions",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@playwright/test",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -2112,7 +2685,37 @@
   },
   {
    "source": "project:campusRideshare",
-   "target": "lib:npm:@replit/vite-plugin-cartographer",
+   "target": "lib:npm:@react-navigation/bottom-tabs",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@react-navigation/native",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@react-navigation/native-stack",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@sentry/node",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -2122,7 +2725,7 @@
   },
   {
    "source": "project:campusRideshare",
-   "target": "lib:npm:@replit/vite-plugin-runtime-error-modal",
+   "target": "lib:npm:@sentry/react",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -2163,6 +2766,16 @@
   {
    "source": "project:campusRideshare",
    "target": "lib:npm:@types/connect-pg-simple",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:@types/cookie-parser",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -2246,7 +2859,8 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "."
+     ".",
+     "mobile"
     ]
    }
   },
@@ -2348,6 +2962,16 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "lib:npm:cookie-parser",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "lib:npm:cross-env",
    "type": "DEPENDS_ON",
    "props": {
@@ -2418,6 +3042,86 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "lib:npm:expo",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:expo-asset",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:expo-document-picker",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:expo-file-system",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:expo-image-picker",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:expo-location",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:expo-secure-store",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:expo-status-bar",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "lib:npm:express",
    "type": "DEPENDS_ON",
    "props": {
@@ -2448,7 +3152,27 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "lib:npm:i18next",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "lib:npm:input-otp",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:ioredis",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -2548,11 +3272,22 @@
   },
   {
    "source": "project:campusRideshare",
-   "target": "lib:npm:react",
+   "target": "lib:npm:prom-client",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
      "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:react",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     ".",
+     "mobile"
     ]
    }
   },
@@ -2588,11 +3323,51 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "lib:npm:react-i18next",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "lib:npm:react-icons",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
      "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:react-native",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:react-native-safe-area-context",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:react-native-screens",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "mobile"
     ]
    }
   },
@@ -2609,6 +3384,16 @@
   {
    "source": "project:campusRideshare",
    "target": "lib:npm:recharts",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:rrule",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -2672,7 +3457,8 @@
    "type": "DEPENDS_ON",
    "props": {
     "via": [
-     "."
+     ".",
+     "mobile"
     ]
    }
   },
@@ -2689,6 +3475,16 @@
   {
    "source": "project:campusRideshare",
    "target": "lib:npm:vite",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "."
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "lib:npm:vitest",
    "type": "DEPENDS_ON",
    "props": {
     "via": [
@@ -2824,6 +3620,16 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "service:Email (SMTP)",
+   "type": "CONNECTS_TO",
+   "props": {
+    "detected_from": [
+     "env"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "service:JWT",
    "type": "CONNECTS_TO",
    "props": {
@@ -2844,13 +3650,40 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "service:Razorpay",
+   "type": "CONNECTS_TO",
+   "props": {
+    "detected_from": [
+     "env"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "service:Redis",
    "type": "CONNECTS_TO",
    "props": {
     "detected_from": [
-     "docker-compose"
+     "docker-compose",
+     "env"
     ]
    }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "service:Twilio",
+   "type": "CONNECTS_TO",
+   "props": {
+    "detected_from": [
+     "env"
+    ]
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "platform:AWS",
+   "type": "DEPLOYS_WITH",
+   "props": {}
   },
   {
    "source": "project:campusRideshare",
@@ -2872,7 +3705,19 @@
   },
   {
    "source": "project:campusRideshare",
+   "target": "platform:Render",
+   "type": "DEPLOYS_WITH",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
    "target": "platform:Replit",
+   "type": "DEPLOYS_WITH",
+   "props": {}
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "platform:Vercel",
    "type": "DEPLOYS_WITH",
    "props": {}
   },
@@ -2905,20 +3750,20 @@
   },
   {
    "source": "project:campusRideshare",
-   "target": "concept:Education / ed-tech",
-   "type": "ABOUT",
-   "props": {
-    "source": "readme",
-    "mentions": 3
-   }
-  },
-  {
-   "source": "project:campusRideshare",
    "target": "concept:Authentication & access control",
    "type": "ABOUT",
    "props": {
     "source": "readme",
-    "mentions": 2
+    "mentions": 4
+   }
+  },
+  {
+   "source": "project:campusRideshare",
+   "target": "concept:Real-time tracking / IoT",
+   "type": "ABOUT",
+   "props": {
+    "source": "readme",
+    "mentions": 3
    }
   },
   {
@@ -2934,7 +3779,7 @@
    "target": "project:campusRideshare",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 20
+    "commits": 28
    }
   },
   {
@@ -2942,7 +3787,7 @@
    "target": "project:campusRideshare",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.52,
+    "score": 0.45,
     "shared": [
      "Drizzle ORM",
      "Express",
@@ -2966,12 +3811,13 @@
    "target": "project:campusRideshare",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.34,
+    "score": 0.37,
     "shared": [
      "FastAPI",
      "JWT",
      "Lucide icons",
      "NumPy",
+     "Playwright",
      "PostgreSQL",
      "Pydantic",
      "React",
@@ -2981,29 +3827,31 @@
      "TypeScript",
      "Uvicorn",
      "Vite",
-     "bcrypt",
-     "pytest"
+     "Vitest"
     ]
    }
   },
   {
-   "source": "project:campusRideshare",
-   "target": "project:Labsmart",
+   "source": "project:Shield",
+   "target": "project:campusRideshare",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.32,
+    "score": 0.33,
     "shared": [
-     "Express",
+     "Expo",
+     "FastAPI",
      "JWT",
-     "Lucide icons",
+     "NumPy",
      "PostgreSQL",
+     "Pydantic",
      "React",
+     "React Native",
      "Redis",
-     "Tailwind CSS",
      "TypeScript",
-     "Vite",
-     "Zod",
-     "bcrypt"
+     "Uvicorn",
+     "bcrypt",
+     "pytest",
+     "scikit-learn"
     ]
    }
   },
@@ -3012,7 +3860,7 @@
    "target": "project:EduSteam",
    "type": "SHARES_CODE_WITH",
    "props": {
-    "identical_files": 49,
+    "identical_files": 48,
     "examples": [
      "client/src/components/ui/accordion.tsx",
      "client/src/components/ui/alert-dialog.tsx",

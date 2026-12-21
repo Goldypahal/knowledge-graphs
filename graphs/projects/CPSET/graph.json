@@ -401,7 +401,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 4,
+    "used_by_projects": 5,
     "technology": "Vitest"
    }
   },

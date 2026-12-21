@@ -15,7 +15,7 @@ MERGE (n:Entity {id: "lib:npm:framer-motion"}) SET n:Library, n.`name` = "framer
 MERGE (n:Entity {id: "lib:npm:lucide-react"}) SET n:Library, n.`name` = "lucide-react", n.`ecosystem` = "npm", n.`used_by_projects` = 11, n.`technology` = "Lucide icons";
 MERGE (n:Entity {id: "lib:npm:react"}) SET n:Library, n.`name` = "react", n.`ecosystem` = "npm", n.`used_by_projects` = 14, n.`technology` = "React";
 MERGE (n:Entity {id: "lib:npm:react-dom"}) SET n:Library, n.`name` = "react-dom", n.`ecosystem` = "npm", n.`used_by_projects` = 14;
-MERGE (n:Entity {id: "lib:npm:vitest"}) SET n:Library, n.`name` = "vitest", n.`ecosystem` = "npm", n.`used_by_projects` = 4, n.`technology` = "Vitest";
+MERGE (n:Entity {id: "lib:npm:vitest"}) SET n:Library, n.`name` = "vitest", n.`ecosystem` = "npm", n.`used_by_projects` = 5, n.`technology` = "Vitest";
 MERGE (n:Entity {id: "language:JavaScript"}) SET n:Language, n.`name` = "JavaScript";
 MERGE (n:Entity {id: "language:HTML"}) SET n:Language, n.`name` = "HTML";
 MERGE (n:Entity {id: "tech:CORS"}) SET n:Technology, n.`name` = "CORS", n.`category` = "Auth / security";
@@ -42,7 +42,7 @@ MERGE (n:Entity {id: "lib:npm:@testing-library/jest-dom"}) SET n:Library, n.`nam
 MERGE (n:Entity {id: "lib:npm:@testing-library/react"}) SET n:Library, n.`name` = "@testing-library/react", n.`ecosystem` = "npm", n.`used_by_projects` = 2, n.`technology` = "Testing Library";
 MERGE (n:Entity {id: "lib:npm:jsdom"}) SET n:Library, n.`name` = "jsdom", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
 MERGE (n:Entity {id: "lib:npm:react-router-dom"}) SET n:Library, n.`name` = "react-router-dom", n.`ecosystem` = "npm", n.`used_by_projects` = 7, n.`technology` = "React Router";
-MERGE (n:Entity {id: "project:HR-tracker"}) SET n:Project, n.`name` = "HR-tracker", n.`title` = "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)", n.`description` = "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.", n.`url` = "https://github.com/Goldypahal/HR-tracker", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 17, n.`files` = 7721, n.`first_commit` = "2026-02-04", n.`last_commit` = "2026-11-20", n.`kind` = "product";
+MERGE (n:Entity {id: "project:HR-tracker"}) SET n:Project, n.`name` = "HR-tracker", n.`title` = "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)", n.`description` = "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.", n.`url` = "https://github.com/Goldypahal/HR-tracker", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 21, n.`files` = 236, n.`first_commit` = "2026-02-04", n.`last_commit` = "2026-12-20", n.`kind` = "product";
 MERGE (n:Entity {id: "tech:Nodemon"}) SET n:Technology, n.`name` = "Nodemon", n.`category` = "Tooling";
 MERGE (n:Entity {id: "lib:npm:bcryptjs"}) SET n:Library, n.`name` = "bcryptjs", n.`ecosystem` = "npm", n.`used_by_projects` = 3, n.`technology` = "bcrypt";
 MERGE (n:Entity {id: "lib:npm:jsonwebtoken"}) SET n:Library, n.`name` = "jsonwebtoken", n.`ecosystem` = "npm", n.`used_by_projects` = 5, n.`technology` = "JWT";

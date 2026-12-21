@@ -602,7 +602,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 2
+    "used_by_projects": 1
    }
   },
   {
@@ -611,7 +611,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 2
+    "used_by_projects": 1
    }
   },
   {
@@ -1047,10 +1047,10 @@
     "url": "https://github.com/Goldypahal/campusRideshare",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 20,
-    "files": 165,
+    "commits": 28,
+    "files": 252,
     "first_commit": "2025-09-08",
-    "last_commit": "2026-11-20",
+    "last_commit": "2026-12-20",
     "kind": "product"
    }
   }
@@ -2272,7 +2272,7 @@
    "target": "project:campusRideshare",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.52,
+    "score": 0.45,
     "shared": [
      "Drizzle ORM",
      "Express",
@@ -2327,7 +2327,7 @@
    "target": "project:EduSteam",
    "type": "SHARES_CODE_WITH",
    "props": {
-    "identical_files": 49,
+    "identical_files": 48,
     "examples": [
      "client/src/components/ui/accordion.tsx",
      "client/src/components/ui/alert-dialog.tsx",

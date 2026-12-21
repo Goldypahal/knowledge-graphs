@@ -258,7 +258,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 4,
+    "used_by_projects": 5,
     "technology": "Vitest"
    }
   },
@@ -404,7 +404,7 @@
     "description": "FFIRE, a Financial Fraud Investigation Reasoning Engine for running investigations over evidence, with a FastAPI backend, React frontend and a large enterprise specification set.",
     "url": "https://github.com/Goldypahal/FFRE",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 96,
     "files": 472,
     "first_commit": "2026-08-13",
@@ -668,7 +668,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 2,
+    "used_by_projects": 3,
     "technology": "Playwright"
    }
   },
@@ -1091,10 +1091,10 @@
     "url": "https://github.com/Goldypahal/campusRideshare",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 20,
-    "files": 165,
+    "commits": 28,
+    "files": 252,
     "first_commit": "2025-09-08",
-    "last_commit": "2026-11-20",
+    "last_commit": "2026-12-20",
     "kind": "product"
    }
   }
@@ -2734,6 +2734,31 @@
   },
   {
    "source": "project:FFRE",
+   "target": "project:campusRideshare",
+   "type": "SIMILAR_STACK",
+   "props": {
+    "score": 0.37,
+    "shared": [
+     "FastAPI",
+     "JWT",
+     "Lucide icons",
+     "NumPy",
+     "Playwright",
+     "PostgreSQL",
+     "Pydantic",
+     "React",
+     "Redis",
+     "Tailwind CSS",
+     "TanStack Query",
+     "TypeScript",
+     "Uvicorn",
+     "Vite",
+     "Vitest"
+    ]
+   }
+  },
+  {
+   "source": "project:FFRE",
    "target": "project:Shield",
    "type": "SIMILAR_STACK",
    "props": {
@@ -2754,31 +2779,6 @@
      "Zustand",
      "bcrypt",
      "joblib"
-    ]
-   }
-  },
-  {
-   "source": "project:FFRE",
-   "target": "project:campusRideshare",
-   "type": "SIMILAR_STACK",
-   "props": {
-    "score": 0.34,
-    "shared": [
-     "FastAPI",
-     "JWT",
-     "Lucide icons",
-     "NumPy",
-     "PostgreSQL",
-     "Pydantic",
-     "React",
-     "Redis",
-     "Tailwind CSS",
-     "TanStack Query",
-     "TypeScript",
-     "Uvicorn",
-     "Vite",
-     "bcrypt",
-     "pytest"
     ]
    }
   }

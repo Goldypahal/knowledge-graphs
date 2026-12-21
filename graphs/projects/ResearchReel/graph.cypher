@@ -65,7 +65,7 @@ MERGE (n:Entity {id: "tech:PyMuPDF"}) SET n:Technology, n.`name` = "PyMuPDF", n.
 MERGE (n:Entity {id: "tech:Redis"}) SET n:Technology, n.`name` = "Redis", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "tech:SQLite"}) SET n:Technology, n.`name` = "SQLite", n.`category` = "Database / storage";
 MERGE (n:Entity {id: "tech:Uvicorn"}) SET n:Technology, n.`name` = "Uvicorn", n.`category` = "Backend framework";
-MERGE (n:Entity {id: "lib:npm:@playwright/test"}) SET n:Library, n.`name` = "@playwright/test", n.`ecosystem` = "npm", n.`used_by_projects` = 2, n.`technology` = "Playwright";
+MERGE (n:Entity {id: "lib:npm:@playwright/test"}) SET n:Library, n.`name` = "@playwright/test", n.`ecosystem` = "npm", n.`used_by_projects` = 3, n.`technology` = "Playwright";
 MERGE (n:Entity {id: "lib:pip:chromadb"}) SET n:Library, n.`name` = "chromadb", n.`ecosystem` = "pip", n.`used_by_projects` = 3, n.`technology` = "ChromaDB";
 MERGE (n:Entity {id: "lib:pip:fastapi"}) SET n:Library, n.`name` = "fastapi", n.`ecosystem` = "pip", n.`used_by_projects` = 6, n.`technology` = "FastAPI";
 MERGE (n:Entity {id: "lib:pip:pytest-mock"}) SET n:Library, n.`name` = "pytest-mock", n.`ecosystem` = "pip", n.`used_by_projects` = 3;
@@ -77,7 +77,7 @@ MERGE (n:Entity {id: "service:Redis"}) SET n:Service, n.`name` = "Redis", n.`cat
 MERGE (n:Entity {id: "platform:Docker"}) SET n:Platform, n.`name` = "Docker";
 MERGE (n:Entity {id: "platform:Docker Compose"}) SET n:Platform, n.`name` = "Docker Compose";
 MERGE (n:Entity {id: "tech:MinIO / S3"}) SET n:Technology, n.`name` = "MinIO / S3", n.`category` = "Database / storage";
-MERGE (n:Entity {id: "project:HR-tracker"}) SET n:Project, n.`name` = "HR-tracker", n.`title` = "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)", n.`description` = "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.", n.`url` = "https://github.com/Goldypahal/HR-tracker", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 17, n.`files` = 7721, n.`first_commit` = "2026-02-04", n.`last_commit` = "2026-11-20", n.`kind` = "product";
+MERGE (n:Entity {id: "project:HR-tracker"}) SET n:Project, n.`name` = "HR-tracker", n.`title` = "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)", n.`description` = "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.", n.`url` = "https://github.com/Goldypahal/HR-tracker", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 21, n.`files` = 236, n.`first_commit` = "2026-02-04", n.`last_commit` = "2026-12-20", n.`kind` = "product";
 MERGE (n:Entity {id: "tech:Axios"}) SET n:Technology, n.`name` = "Axios", n.`category` = "Tooling";
 MERGE (n:Entity {id: "tech:Helmet"}) SET n:Technology, n.`name` = "Helmet", n.`category` = "Auth / security";
 MERGE (n:Entity {id: "tech:Nodemon"}) SET n:Technology, n.`name` = "Nodemon", n.`category` = "Tooling";
@@ -97,7 +97,7 @@ MERGE (n:Entity {id: "lib:npm:redis"}) SET n:Library, n.`name` = "redis", n.`eco
 MERGE (n:Entity {id: "lib:npm:socket.io"}) SET n:Library, n.`name` = "socket.io", n.`ecosystem` = "npm", n.`used_by_projects` = 3, n.`technology` = "Socket.IO";
 MERGE (n:Entity {id: "lib:npm:socket.io-client"}) SET n:Library, n.`name` = "socket.io-client", n.`ecosystem` = "npm", n.`used_by_projects` = 3, n.`technology` = "Socket.IO";
 MERGE (n:Entity {id: "lib:npm:winston"}) SET n:Library, n.`name` = "winston", n.`ecosystem` = "npm", n.`used_by_projects` = 2, n.`technology` = "Pino / Winston logging";
-MERGE (n:Entity {id: "lib:npm:cookie-parser"}) SET n:Library, n.`name` = "cookie-parser", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
+MERGE (n:Entity {id: "lib:npm:cookie-parser"}) SET n:Library, n.`name` = "cookie-parser", n.`ecosystem` = "npm", n.`used_by_projects` = 3;
 MERGE (n:Entity {id: "service:JWT"}) SET n:Service, n.`name` = "JWT", n.`category` = "Auth / security";
 MERGE (n:Entity {id: "lib:pip:pandas"}) SET n:Library, n.`name` = "pandas", n.`ecosystem` = "pip", n.`used_by_projects` = 6, n.`technology` = "pandas";
 MERGE (n:Entity {id: "lib:pip:tenacity"}) SET n:Library, n.`name` = "tenacity", n.`ecosystem` = "pip", n.`used_by_projects` = 4;
@@ -120,7 +120,7 @@ MERGE (n:Entity {id: "lib:pip:rank-bm25"}) SET n:Library, n.`name` = "rank-bm25"
 MERGE (n:Entity {id: "lib:pip:sentence-transformers"}) SET n:Library, n.`name` = "sentence-transformers", n.`ecosystem` = "pip", n.`used_by_projects` = 3, n.`technology` = "Sentence Transformers";
 MERGE (n:Entity {id: "lib:pip:unstructured"}) SET n:Library, n.`name` = "unstructured", n.`ecosystem` = "pip", n.`used_by_projects` = 2, n.`technology` = "Unstructured";
 MERGE (n:Entity {id: "platform:Render"}) SET n:Platform, n.`name` = "Render";
-MERGE (n:Entity {id: "project:ResearchReel"}) SET n:Project, n.`name` = "ResearchReel", n.`title` = "ResearchReel", n.`description` = "A social platform for research. People share findings as posts, papers and short video reels, follow each other, discuss, collaborate on projects, host live lectures, and ask an AI assistant about papers.", n.`url` = "https://github.com/Goldypahal/ResearchReel", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 33, n.`files` = 435, n.`first_commit` = "2026-06-29", n.`last_commit` = "2026-11-20", n.`kind` = "product";
+MERGE (n:Entity {id: "project:ResearchReel"}) SET n:Project, n.`name` = "ResearchReel", n.`title` = "ResearchReel", n.`description` = "A social platform for research. People share findings as posts, papers and short video reels, follow each other, discuss, collaborate on projects, host live lectures, and ask an AI assistant about papers.", n.`url` = "https://github.com/Goldypahal/ResearchReel", n.`owner` = "Goldypahal", n.`status` = "recent", n.`commits` = 33, n.`files` = 435, n.`first_commit` = "2026-06-29", n.`last_commit` = "2026-11-20", n.`kind` = "product";
 MERGE (n:Entity {id: "component:ResearchReel/backend"}) SET n:Component, n.`name` = "backend", n.`project` = "ResearchReel", n.`role` = "backend", n.`ecosystems` = ["npm"], n.`description` = "ResearchReel API server";
 MERGE (n:Entity {id: "component:ResearchReel/backend/research_rag"}) SET n:Component, n.`name` = "backend/research_rag", n.`project` = "ResearchReel", n.`role` = "backend", n.`ecosystems` = ["pip"];
 MERGE (n:Entity {id: "component:ResearchReel/e2e"}) SET n:Component, n.`name` = "e2e", n.`project` = "ResearchReel", n.`role` = "module", n.`ecosystems` = ["npm"], n.`description` = "Browser tests against a running ResearchReel stack (web + API + Postgres + Redis + Mailpit).";
@@ -133,7 +133,7 @@ MERGE (n:Entity {id: "tech:pdf.js"}) SET n:Technology, n.`name` = "pdf.js", n.`c
 MERGE (n:Entity {id: "lib:npm:@aws-sdk/client-s3"}) SET n:Library, n.`name` = "@aws-sdk/client-s3", n.`ecosystem` = "npm", n.`used_by_projects` = 1, n.`technology` = "MinIO / S3";
 MERGE (n:Entity {id: "lib:npm:@hello-pangea/dnd"}) SET n:Library, n.`name` = "@hello-pangea/dnd", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
 MERGE (n:Entity {id: "lib:npm:@sentry/nextjs"}) SET n:Library, n.`name` = "@sentry/nextjs", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
-MERGE (n:Entity {id: "lib:npm:@sentry/node"}) SET n:Library, n.`name` = "@sentry/node", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
+MERGE (n:Entity {id: "lib:npm:@sentry/node"}) SET n:Library, n.`name` = "@sentry/node", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
 MERGE (n:Entity {id: "lib:npm:bullmq"}) SET n:Library, n.`name` = "bullmq", n.`ecosystem` = "npm", n.`used_by_projects` = 1, n.`technology` = "BullMQ";
 MERGE (n:Entity {id: "lib:npm:jest"}) SET n:Library, n.`name` = "jest", n.`ecosystem` = "npm", n.`used_by_projects` = 2, n.`technology` = "Jest";
 MERGE (n:Entity {id: "lib:npm:node-pg-migrate"}) SET n:Library, n.`name` = "node-pg-migrate", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
@@ -195,8 +195,8 @@ MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "component:Researc
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "component:ResearchReel/e2e"}) MERGE (a)-[r:HAS_COMPONENT]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "component:ResearchReel/frontend"}) MERGE (a)-[r:HAS_COMPONENT]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Axios"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "frontend"];
-MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:Axios"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:ResearchReel/backend"}), (b:Entity {id: "tech:Axios"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:Axios"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:BM25"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/research_rag", "imports"];
 MATCH (a:Entity {id: "component:ResearchReel/backend/research_rag"}), (b:Entity {id: "tech:BM25"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:BullMQ"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend"];
@@ -246,8 +246,8 @@ MATCH (a:Entity {id: "component:ResearchReel/backend"}), (b:Entity {id: "tech:Pi
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Playwright"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["e2e"];
 MATCH (a:Entity {id: "component:ResearchReel/e2e"}), (b:Entity {id: "tech:Playwright"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:PostgreSQL"}) MERGE (a)-[r:USES]->(b) SET r.`via` = [".", "backend", "e2e"];
-MATCH (a:Entity {id: "component:ResearchReel/backend"}), (b:Entity {id: "tech:PostgreSQL"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:ResearchReel/e2e"}), (b:Entity {id: "tech:PostgreSQL"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:ResearchReel/backend"}), (b:Entity {id: "tech:PostgreSQL"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:PyMuPDF"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/research_rag", "imports"];
 MATCH (a:Entity {id: "component:ResearchReel/backend/research_rag"}), (b:Entity {id: "tech:PyMuPDF"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Pydantic"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/research_rag", "imports"];
@@ -260,8 +260,8 @@ MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:SQLite"}) ME
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Sentence Transformers"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/research_rag", "imports"];
 MATCH (a:Entity {id: "component:ResearchReel/backend/research_rag"}), (b:Entity {id: "tech:Sentence Transformers"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "frontend"];
-MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:ResearchReel/backend"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Supertest"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend"];
 MATCH (a:Entity {id: "component:ResearchReel/backend"}), (b:Entity {id: "tech:Supertest"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Tailwind CSS"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["frontend"];
@@ -269,8 +269,8 @@ MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:T
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Three.js"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["frontend"];
 MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:Three.js"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["e2e", "frontend"];
-MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:ResearchReel/e2e"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:ResearchReel/frontend"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Unstructured"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/research_rag", "imports"];
 MATCH (a:Entity {id: "component:ResearchReel/backend/research_rag"}), (b:Entity {id: "tech:Unstructured"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:ResearchReel"}), (b:Entity {id: "tech:Uvicorn"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/research_rag", "imports"];

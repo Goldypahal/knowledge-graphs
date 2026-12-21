@@ -131,7 +131,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 4,
+    "used_by_projects": 5,
     "technology": "Vitest"
    }
   },
@@ -371,10 +371,10 @@
     "url": "https://github.com/Goldypahal/HR-tracker",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 17,
-    "files": 7721,
+    "commits": 21,
+    "files": 236,
     "first_commit": "2026-02-04",
-    "last_commit": "2026-11-20",
+    "last_commit": "2026-12-20",
     "kind": "product"
    }
   },

@@ -13,6 +13,12 @@
    "props": {}
   },
   {
+   "id": "person:Goldy Pahal",
+   "label": "Goldy Pahal",
+   "type": "Person",
+   "props": {}
+  },
+  {
    "id": "language:TypeScript",
    "label": "TypeScript",
    "type": "Language",
@@ -202,7 +208,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 4,
+    "used_by_projects": 5,
     "technology": "Vitest"
    }
   },
@@ -580,10 +586,10 @@
     "url": "https://github.com/Goldypahal/HR-tracker",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 17,
-    "files": 7721,
+    "commits": 21,
+    "files": 236,
     "first_commit": "2026-02-04",
-    "last_commit": "2026-11-20",
+    "last_commit": "2026-12-20",
     "kind": "product"
    }
   },
@@ -733,6 +739,15 @@
     "ecosystem": "npm",
     "used_by_projects": 1,
     "technology": "Capacitor"
+   }
+  },
+  {
+   "id": "lib:npm:@socket.io/redis-adapter",
+   "label": "@socket.io/redis-adapter",
+   "type": "Library",
+   "props": {
+    "ecosystem": "npm",
+    "used_by_projects": 1
    }
   },
   {
@@ -1124,7 +1139,7 @@
     "description": "A social platform for research. People share findings as posts, papers and short video reels, follow each other, discuss, collaborate on projects, host live lectures, and ask an AI assistant about papers.",
     "url": "https://github.com/Goldypahal/ResearchReel",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 33,
     "files": 435,
     "first_commit": "2026-06-29",
@@ -1646,13 +1661,13 @@
    }
   },
   {
-   "source": "component:HR-tracker/server",
+   "source": "component:HR-tracker/client",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:HR-tracker/client",
+   "source": "component:HR-tracker/server",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
@@ -1701,13 +1716,13 @@
    }
   },
   {
-   "source": "component:HR-tracker/server",
+   "source": "component:HR-tracker/client",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:HR-tracker/client",
+   "source": "component:HR-tracker/server",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
@@ -1881,6 +1896,16 @@
    "props": {
     "via": [
      "client"
+    ]
+   }
+  },
+  {
+   "source": "project:HR-tracker",
+   "target": "lib:npm:@socket.io/redis-adapter",
+   "type": "DEPENDS_ON",
+   "props": {
+    "via": [
+     "server"
     ]
    }
   },
@@ -2755,7 +2780,15 @@
    "target": "project:HR-tracker",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 17
+    "commits": 20
+   }
+  },
+  {
+   "source": "person:Goldy Pahal",
+   "target": "project:HR-tracker",
+   "type": "CONTRIBUTED_TO",
+   "props": {
+    "commits": 1
    }
   },
   {

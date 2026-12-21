@@ -2,6 +2,7 @@
 CREATE CONSTRAINT node_id IF NOT EXISTS FOR (n:Entity) REQUIRE n.id IS UNIQUE;
 MERGE (n:Entity {id: "language:Python"}) SET n:Language, n.`name` = "Python";
 MERGE (n:Entity {id: "platform:GitHub Actions"}) SET n:Platform, n.`name` = "GitHub Actions";
+MERGE (n:Entity {id: "person:Goldy Pahal"}) SET n:Person, n.`name` = "Goldy Pahal";
 MERGE (n:Entity {id: "language:TypeScript"}) SET n:Language, n.`name` = "TypeScript";
 MERGE (n:Entity {id: "tech:ESLint"}) SET n:Technology, n.`name` = "ESLint", n.`category` = "Tooling";
 MERGE (n:Entity {id: "tech:Framer Motion"}) SET n:Technology, n.`name` = "Framer Motion", n.`category` = "UI / styling";
@@ -23,7 +24,7 @@ MERGE (n:Entity {id: "lib:npm:react"}) SET n:Library, n.`name` = "react", n.`eco
 MERGE (n:Entity {id: "lib:npm:react-dom"}) SET n:Library, n.`name` = "react-dom", n.`ecosystem` = "npm", n.`used_by_projects` = 14;
 MERGE (n:Entity {id: "lib:npm:tailwindcss"}) SET n:Library, n.`name` = "tailwindcss", n.`ecosystem` = "npm", n.`used_by_projects` = 10, n.`technology` = "Tailwind CSS";
 MERGE (n:Entity {id: "lib:npm:typescript"}) SET n:Library, n.`name` = "typescript", n.`ecosystem` = "npm", n.`used_by_projects` = 11, n.`technology` = "TypeScript";
-MERGE (n:Entity {id: "lib:npm:vitest"}) SET n:Library, n.`name` = "vitest", n.`ecosystem` = "npm", n.`used_by_projects` = 4, n.`technology` = "Vitest";
+MERGE (n:Entity {id: "lib:npm:vitest"}) SET n:Library, n.`name` = "vitest", n.`ecosystem` = "npm", n.`used_by_projects` = 5, n.`technology` = "Vitest";
 MERGE (n:Entity {id: "lib:npm:zod"}) SET n:Library, n.`name` = "zod", n.`ecosystem` = "npm", n.`used_by_projects` = 7, n.`technology` = "Zod";
 MERGE (n:Entity {id: "concept:Authentication & access control"}) SET n:Concept, n.`name` = "Authentication & access control";
 MERGE (n:Entity {id: "language:JavaScript"}) SET n:Language, n.`name` = "JavaScript";
@@ -67,7 +68,7 @@ MERGE (n:Entity {id: "platform:Docker Compose"}) SET n:Platform, n.`name` = "Doc
 MERGE (n:Entity {id: "tech:Redux"}) SET n:Technology, n.`name` = "Redux", n.`category` = "Frontend framework";
 MERGE (n:Entity {id: "lib:npm:@reduxjs/toolkit"}) SET n:Library, n.`name` = "@reduxjs/toolkit", n.`ecosystem` = "npm", n.`used_by_projects` = 2, n.`technology` = "Redux";
 MERGE (n:Entity {id: "lib:npm:react-redux"}) SET n:Library, n.`name` = "react-redux", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
-MERGE (n:Entity {id: "project:HR-tracker"}) SET n:Project, n.`name` = "HR-tracker", n.`title` = "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)", n.`description` = "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.", n.`url` = "https://github.com/Goldypahal/HR-tracker", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 17, n.`files` = 7721, n.`first_commit` = "2026-02-04", n.`last_commit` = "2026-11-20", n.`kind` = "product";
+MERGE (n:Entity {id: "project:HR-tracker"}) SET n:Project, n.`name` = "HR-tracker", n.`title` = "HR Bus Tracker — Industrial Scale Platform (1M Daily Users)", n.`description` = "Haryana Bus Tracker, a real-time bus tracking app for Haryana Roadways with route search, complaints and an admin panel, plus a PDF schedule ingestion pipeline covering 8,700+ routes.", n.`url` = "https://github.com/Goldypahal/HR-tracker", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 21, n.`files` = 236, n.`first_commit` = "2026-02-04", n.`last_commit` = "2026-12-20", n.`kind` = "product";
 MERGE (n:Entity {id: "component:HR-tracker/client"}) SET n:Component, n.`name` = "client", n.`project` = "HR-tracker", n.`role` = "frontend", n.`ecosystems` = ["npm"];
 MERGE (n:Entity {id: "component:HR-tracker/server"}) SET n:Component, n.`name` = "server", n.`project` = "HR-tracker", n.`role` = "backend", n.`ecosystems` = ["npm"];
 MERGE (n:Entity {id: "tech:Axios"}) SET n:Technology, n.`name` = "Axios", n.`category` = "Tooling";
@@ -85,6 +86,7 @@ MERGE (n:Entity {id: "tech:pdfplumber"}) SET n:Technology, n.`name` = "pdfplumbe
 MERGE (n:Entity {id: "lib:npm:@capacitor/android"}) SET n:Library, n.`name` = "@capacitor/android", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
 MERGE (n:Entity {id: "lib:npm:@capacitor/cli"}) SET n:Library, n.`name` = "@capacitor/cli", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
 MERGE (n:Entity {id: "lib:npm:@capacitor/core"}) SET n:Library, n.`name` = "@capacitor/core", n.`ecosystem` = "npm", n.`used_by_projects` = 1, n.`technology` = "Capacitor";
+MERGE (n:Entity {id: "lib:npm:@socket.io/redis-adapter"}) SET n:Library, n.`name` = "@socket.io/redis-adapter", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
 MERGE (n:Entity {id: "lib:npm:@tailwindcss/postcss"}) SET n:Library, n.`name` = "@tailwindcss/postcss", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
 MERGE (n:Entity {id: "lib:npm:@types/bcryptjs"}) SET n:Library, n.`name` = "@types/bcryptjs", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
 MERGE (n:Entity {id: "lib:npm:@types/compression"}) SET n:Library, n.`name` = "@types/compression", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
@@ -126,7 +128,7 @@ MERGE (n:Entity {id: "concept:Real-time tracking / IoT"}) SET n:Concept, n.`name
 MERGE (n:Entity {id: "concept:Women / personal safety"}) SET n:Concept, n.`name` = "Women / personal safety";
 MERGE (n:Entity {id: "person:HR Bus Tracker Dev"}) SET n:Person, n.`name` = "HR Bus Tracker Dev";
 MERGE (n:Entity {id: "project:Labsmart"}) SET n:Project, n.`name` = "Labsmart", n.`title` = "Labsmart", n.`description` = "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.", n.`url` = "https://github.com/Goldypahal/Labsmart", n.`owner` = "Goldypahal", n.`status` = "recent", n.`commits` = 7, n.`files` = 243, n.`first_commit` = "2026-09-09", n.`last_commit` = "2026-10-25", n.`kind` = "product";
-MERGE (n:Entity {id: "project:ResearchReel"}) SET n:Project, n.`name` = "ResearchReel", n.`title` = "ResearchReel", n.`description` = "A social platform for research. People share findings as posts, papers and short video reels, follow each other, discuss, collaborate on projects, host live lectures, and ask an AI assistant about papers.", n.`url` = "https://github.com/Goldypahal/ResearchReel", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 33, n.`files` = 435, n.`first_commit` = "2026-06-29", n.`last_commit` = "2026-11-20", n.`kind` = "product";
+MERGE (n:Entity {id: "project:ResearchReel"}) SET n:Project, n.`name` = "ResearchReel", n.`title` = "ResearchReel", n.`description` = "A social platform for research. People share findings as posts, papers and short video reels, follow each other, discuss, collaborate on projects, host live lectures, and ask an AI assistant about papers.", n.`url` = "https://github.com/Goldypahal/ResearchReel", n.`owner` = "Goldypahal", n.`status` = "recent", n.`commits` = 33, n.`files` = 435, n.`first_commit` = "2026-06-29", n.`last_commit` = "2026-11-20", n.`kind` = "product";
 MERGE (n:Entity {id: "project:SHREE"}) SET n:Project, n.`name` = "SHREE", n.`title` = "SHREE", n.`description` = "SHREE, an e-commerce store for premium ethnic wear with product catalogue, cart, orders, inquiries and auth on an Express + MongoDB backend.", n.`url` = "https://github.com/Goldypahal/SHREE", n.`owner` = "Goldypahal", n.`status` = "dormant", n.`commits` = 18, n.`files` = 103, n.`first_commit` = "2026-04-12", n.`last_commit` = "2026-08-25", n.`kind` = "product";
 MATCH (a:Entity {id: "lib:npm:eslint"}), (b:Entity {id: "tech:ESLint"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:npm:framer-motion"}), (b:Entity {id: "tech:Framer Motion"}) MERGE (a)-[r:IMPLEMENTS]->(b);
@@ -193,15 +195,15 @@ MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Redux"}) MERGE
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:Redux"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:SQLAlchemy"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["imports"];
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client", "server"];
-MATCH (a:Entity {id: "component:HR-tracker/server"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:HR-tracker/server"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Tailwind CSS"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client"];
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:Tailwind CSS"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:TanStack Query"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client"];
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:TanStack Query"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client", "server"];
-MATCH (a:Entity {id: "component:HR-tracker/server"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:HR-tracker/server"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Vite"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["client"];
 MATCH (a:Entity {id: "component:HR-tracker/client"}), (b:Entity {id: "tech:Vite"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "tech:Vitest"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["server"];
@@ -222,6 +224,7 @@ MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "lib:npm:@capacitor/
 MATCH (a:Entity {id: "lib:npm:@capacitor/core"}), (b:Entity {id: "tech:Capacitor"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "lib:npm:@eslint/js"}) MERGE (a)-[r:DEPENDS_ON]->(b) SET r.`via` = ["client"];
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "lib:npm:@reduxjs/toolkit"}) MERGE (a)-[r:DEPENDS_ON]->(b) SET r.`via` = ["client"];
+MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "lib:npm:@socket.io/redis-adapter"}) MERGE (a)-[r:DEPENDS_ON]->(b) SET r.`via` = ["server"];
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "lib:npm:@tailwindcss/postcss"}) MERGE (a)-[r:DEPENDS_ON]->(b) SET r.`via` = ["client"];
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "lib:npm:@tailwindcss/vite"}) MERGE (a)-[r:DEPENDS_ON]->(b) SET r.`via` = ["client"];
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "lib:npm:@tanstack/react-query"}) MERGE (a)-[r:DEPENDS_ON]->(b) SET r.`via` = ["client"];
@@ -316,7 +319,8 @@ MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "concept:Real-time t
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "concept:Authentication & access control"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 7;
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "concept:Route optimisation"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 2;
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "concept:Women / personal safety"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 2;
-MATCH (a:Entity {id: "person:HR Bus Tracker Dev"}), (b:Entity {id: "project:HR-tracker"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 17;
+MATCH (a:Entity {id: "person:HR Bus Tracker Dev"}), (b:Entity {id: "project:HR-tracker"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 20;
+MATCH (a:Entity {id: "person:Goldy Pahal"}), (b:Entity {id: "project:HR-tracker"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 1;
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "project:Labsmart"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.43, r.`shared` = ["Axios", "CORS", "ESLint", "Express", "JWT", "Lucide icons", "PostgreSQL", "React", "React Router", "Redis", "Tailwind CSS", "TypeScript", "Vite", "Zod", "bcrypt"];
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "project:SHREE"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.37, r.`shared` = ["CORS", "ESLint", "Express", "Framer Motion", "JWT", "Lucide icons", "Multer (uploads)", "Nodemon", "React", "React Router", "Vite", "Vitest", "bcrypt", "dotenv"];
 MATCH (a:Entity {id: "project:HR-tracker"}), (b:Entity {id: "project:ResearchReel"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.35, r.`shared` = ["Axios", "CORS", "ESLint", "Express", "Framer Motion", "Helmet", "JWT", "Lucide icons", "Multer (uploads)", "Nodemon", "Pino / Winston logging", "PostgreSQL", "React", "Redis", "Socket.IO"];

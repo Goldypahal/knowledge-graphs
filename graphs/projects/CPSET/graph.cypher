@@ -44,7 +44,7 @@ MERGE (n:Entity {id: "lib:npm:sharp"}) SET n:Library, n.`name` = "sharp", n.`eco
 MERGE (n:Entity {id: "lib:npm:tailwindcss"}) SET n:Library, n.`name` = "tailwindcss", n.`ecosystem` = "npm", n.`used_by_projects` = 10, n.`technology` = "Tailwind CSS";
 MERGE (n:Entity {id: "lib:npm:three"}) SET n:Library, n.`name` = "three", n.`ecosystem` = "npm", n.`used_by_projects` = 4, n.`technology` = "Three.js";
 MERGE (n:Entity {id: "lib:npm:typescript"}) SET n:Library, n.`name` = "typescript", n.`ecosystem` = "npm", n.`used_by_projects` = 11, n.`technology` = "TypeScript";
-MERGE (n:Entity {id: "lib:npm:vitest"}) SET n:Library, n.`name` = "vitest", n.`ecosystem` = "npm", n.`used_by_projects` = 4, n.`technology` = "Vitest";
+MERGE (n:Entity {id: "lib:npm:vitest"}) SET n:Library, n.`name` = "vitest", n.`ecosystem` = "npm", n.`used_by_projects` = 5, n.`technology` = "Vitest";
 MERGE (n:Entity {id: "lib:npm:zod"}) SET n:Library, n.`name` = "zod", n.`ecosystem` = "npm", n.`used_by_projects` = 7, n.`technology` = "Zod";
 MERGE (n:Entity {id: "concept:Cybersecurity"}) SET n:Concept, n.`name` = "Cybersecurity";
 MERGE (n:Entity {id: "concept:Education / ed-tech"}) SET n:Concept, n.`name` = "Education / ed-tech";

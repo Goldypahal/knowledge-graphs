@@ -559,7 +559,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 2,
+    "used_by_projects": 3,
     "technology": "Playwright"
    }
   },
@@ -665,10 +665,10 @@
     "url": "https://github.com/Goldypahal/HR-tracker",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 17,
-    "files": 7721,
+    "commits": 21,
+    "files": 236,
     "first_commit": "2026-02-04",
-    "last_commit": "2026-11-20",
+    "last_commit": "2026-12-20",
     "kind": "product"
    }
   },
@@ -852,7 +852,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 2
+    "used_by_projects": 3
    }
   },
   {
@@ -1066,7 +1066,7 @@
     "description": "A social platform for research. People share findings as posts, papers and short video reels, follow each other, discuss, collaborate on projects, host live lectures, and ask an AI assistant about papers.",
     "url": "https://github.com/Goldypahal/ResearchReel",
     "owner": "Goldypahal",
-    "status": "active",
+    "status": "recent",
     "commits": 33,
     "files": 435,
     "first_commit": "2026-06-29",
@@ -1198,7 +1198,7 @@
    "type": "Library",
    "props": {
     "ecosystem": "npm",
-    "used_by_projects": 1
+    "used_by_projects": 2
    }
   },
   {
@@ -1623,13 +1623,13 @@
    }
   },
   {
-   "source": "component:ResearchReel/frontend",
+   "source": "component:ResearchReel/backend",
    "target": "tech:Axios",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:ResearchReel/backend",
+   "source": "component:ResearchReel/frontend",
    "target": "tech:Axios",
    "type": "USES",
    "props": {}
@@ -2040,13 +2040,13 @@
    }
   },
   {
-   "source": "component:ResearchReel/backend",
+   "source": "component:ResearchReel/e2e",
    "target": "tech:PostgreSQL",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:ResearchReel/e2e",
+   "source": "component:ResearchReel/backend",
    "target": "tech:PostgreSQL",
    "type": "USES",
    "props": {}
@@ -2157,13 +2157,13 @@
    }
   },
   {
-   "source": "component:ResearchReel/frontend",
+   "source": "component:ResearchReel/backend",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:ResearchReel/backend",
+   "source": "component:ResearchReel/frontend",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
@@ -2228,13 +2228,13 @@
    }
   },
   {
-   "source": "component:ResearchReel/frontend",
+   "source": "component:ResearchReel/e2e",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:ResearchReel/e2e",
+   "source": "component:ResearchReel/frontend",
    "target": "tech:TypeScript",
    "type": "USES",
    "props": {}

@@ -30,7 +30,7 @@ MERGE (n:Entity {id: "lib:npm:react-dom"}) SET n:Library, n.`name` = "react-dom"
 MERGE (n:Entity {id: "lib:npm:tailwindcss"}) SET n:Library, n.`name` = "tailwindcss", n.`ecosystem` = "npm", n.`used_by_projects` = 10, n.`technology` = "Tailwind CSS";
 MERGE (n:Entity {id: "lib:npm:three"}) SET n:Library, n.`name` = "three", n.`ecosystem` = "npm", n.`used_by_projects` = 4, n.`technology` = "Three.js";
 MERGE (n:Entity {id: "lib:npm:typescript"}) SET n:Library, n.`name` = "typescript", n.`ecosystem` = "npm", n.`used_by_projects` = 11, n.`technology` = "TypeScript";
-MERGE (n:Entity {id: "lib:npm:vitest"}) SET n:Library, n.`name` = "vitest", n.`ecosystem` = "npm", n.`used_by_projects` = 4, n.`technology` = "Vitest";
+MERGE (n:Entity {id: "lib:npm:vitest"}) SET n:Library, n.`name` = "vitest", n.`ecosystem` = "npm", n.`used_by_projects` = 5, n.`technology` = "Vitest";
 MERGE (n:Entity {id: "concept:Authentication & access control"}) SET n:Concept, n.`name` = "Authentication & access control";
 MERGE (n:Entity {id: "language:HTML"}) SET n:Language, n.`name` = "HTML";
 MERGE (n:Entity {id: "tech:dotenv"}) SET n:Technology, n.`name` = "dotenv", n.`category` = "Tooling";
@@ -48,7 +48,7 @@ MERGE (n:Entity {id: "tech:TanStack Query"}) SET n:Technology, n.`name` = "TanSt
 MERGE (n:Entity {id: "lib:npm:@tanstack/react-query"}) SET n:Library, n.`name` = "@tanstack/react-query", n.`ecosystem` = "npm", n.`used_by_projects` = 4, n.`technology` = "TanStack Query";
 MERGE (n:Entity {id: "lib:npm:clsx"}) SET n:Library, n.`name` = "clsx", n.`ecosystem` = "npm", n.`used_by_projects` = 4;
 MERGE (n:Entity {id: "lib:npm:tailwind-merge"}) SET n:Library, n.`name` = "tailwind-merge", n.`ecosystem` = "npm", n.`used_by_projects` = 4;
-MERGE (n:Entity {id: "project:FFRE"}) SET n:Project, n.`name` = "FFRE", n.`title` = "Financial Fraud Investigation Reasoning Engine (FFIRE)", n.`description` = "FFIRE, a Financial Fraud Investigation Reasoning Engine for running investigations over evidence, with a FastAPI backend, React frontend and a large enterprise specification set.", n.`url` = "https://github.com/Goldypahal/FFRE", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 96, n.`files` = 472, n.`first_commit` = "2026-08-13", n.`last_commit` = "2026-11-20", n.`kind` = "product";
+MERGE (n:Entity {id: "project:FFRE"}) SET n:Project, n.`name` = "FFRE", n.`title` = "Financial Fraud Investigation Reasoning Engine (FFIRE)", n.`description` = "FFIRE, a Financial Fraud Investigation Reasoning Engine for running investigations over evidence, with a FastAPI backend, React frontend and a large enterprise specification set.", n.`url` = "https://github.com/Goldypahal/FFRE", n.`owner` = "Goldypahal", n.`status` = "recent", n.`commits` = 96, n.`files` = 472, n.`first_commit` = "2026-08-13", n.`last_commit` = "2026-11-20", n.`kind` = "product";
 MERGE (n:Entity {id: "component:FFRE/backend"}) SET n:Component, n.`name` = "backend", n.`project` = "FFRE", n.`role` = "backend", n.`ecosystems` = ["pip"];
 MERGE (n:Entity {id: "component:FFRE/frontend"}) SET n:Component, n.`name` = "frontend", n.`project` = "FFRE", n.`role` = "frontend", n.`ecosystems` = ["npm"];
 MERGE (n:Entity {id: "tech:Alembic"}) SET n:Technology, n.`name` = "Alembic", n.`category` = "Database / storage";
@@ -79,7 +79,7 @@ MERGE (n:Entity {id: "tech:joblib"}) SET n:Technology, n.`name` = "joblib", n.`c
 MERGE (n:Entity {id: "tech:scikit-learn"}) SET n:Technology, n.`name` = "scikit-learn", n.`category` = "ML / data science";
 MERGE (n:Entity {id: "lib:npm:@fontsource-variable/bricolage-grotesque"}) SET n:Library, n.`name` = "@fontsource-variable/bricolage-grotesque", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
 MERGE (n:Entity {id: "lib:npm:@fontsource-variable/instrument-sans"}) SET n:Library, n.`name` = "@fontsource-variable/instrument-sans", n.`ecosystem` = "npm", n.`used_by_projects` = 1;
-MERGE (n:Entity {id: "lib:npm:@playwright/test"}) SET n:Library, n.`name` = "@playwright/test", n.`ecosystem` = "npm", n.`used_by_projects` = 2, n.`technology` = "Playwright";
+MERGE (n:Entity {id: "lib:npm:@playwright/test"}) SET n:Library, n.`name` = "@playwright/test", n.`ecosystem` = "npm", n.`used_by_projects` = 3, n.`technology` = "Playwright";
 MERGE (n:Entity {id: "lib:npm:@testing-library/jest-dom"}) SET n:Library, n.`name` = "@testing-library/jest-dom", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
 MERGE (n:Entity {id: "lib:npm:@testing-library/react"}) SET n:Library, n.`name` = "@testing-library/react", n.`ecosystem` = "npm", n.`used_by_projects` = 2, n.`technology` = "Testing Library";
 MERGE (n:Entity {id: "lib:npm:jsdom"}) SET n:Library, n.`name` = "jsdom", n.`ecosystem` = "npm", n.`used_by_projects` = 2;
@@ -124,7 +124,7 @@ MERGE (n:Entity {id: "concept:Research paper / benchmark"}) SET n:Concept, n.`na
 MERGE (n:Entity {id: "concept:Multi-agent systems"}) SET n:Concept, n.`name` = "Multi-agent systems";
 MERGE (n:Entity {id: "person:Claude"}) SET n:Person, n.`name` = "Claude";
 MERGE (n:Entity {id: "project:Shield"}) SET n:Project, n.`name` = "Shield", n.`title` = "SHIELD (Heimdal) — personal safety platform", n.`description` = "Heimdal SafeRoute, a personal-safety app for the Chandigarh tricity with fastest/safest route planning and on-device ML such as scream detection.", n.`url` = "https://github.com/Goldypahal/Shield", n.`owner` = "Goldypahal", n.`status` = "recent", n.`commits` = 51, n.`files` = 309, n.`first_commit` = "2026-09-09", n.`last_commit` = "2026-10-27", n.`kind` = "product";
-MERGE (n:Entity {id: "project:campusRideshare"}) SET n:Project, n.`name` = "campusRideshare", n.`title` = "CampusRideshare", n.`description` = "Campus ride-sharing platform with ML-ranked smart matching, atomic seat booking, WebSocket messaging and safety verification.", n.`url` = "https://github.com/Goldypahal/campusRideshare", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 20, n.`files` = 165, n.`first_commit` = "2025-09-08", n.`last_commit` = "2026-11-20", n.`kind` = "product";
+MERGE (n:Entity {id: "project:campusRideshare"}) SET n:Project, n.`name` = "campusRideshare", n.`title` = "CampusRideshare", n.`description` = "Campus ride-sharing platform with ML-ranked smart matching, atomic seat booking, WebSocket messaging and safety verification.", n.`url` = "https://github.com/Goldypahal/campusRideshare", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 28, n.`files` = 252, n.`first_commit` = "2025-09-08", n.`last_commit` = "2026-12-20", n.`kind` = "product";
 MATCH (a:Entity {id: "lib:pip:pydantic"}), (b:Entity {id: "tech:Pydantic"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:pip:pytest"}), (b:Entity {id: "tech:pytest"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:npm:@react-three/fiber"}), (b:Entity {id: "tech:Three.js"}) MERGE (a)-[r:IMPLEMENTS]->(b);
@@ -317,5 +317,5 @@ MATCH (a:Entity {id: "project:FFRE"}), (b:Entity {id: "concept:LLM agents"}) MER
 MATCH (a:Entity {id: "project:FFRE"}), (b:Entity {id: "concept:Multi-agent systems"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 3;
 MATCH (a:Entity {id: "person:Goldy Pahal"}), (b:Entity {id: "project:FFRE"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 84;
 MATCH (a:Entity {id: "person:Claude"}), (b:Entity {id: "project:FFRE"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 12;
+MATCH (a:Entity {id: "project:FFRE"}), (b:Entity {id: "project:campusRideshare"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.37, r.`shared` = ["FastAPI", "JWT", "Lucide icons", "NumPy", "Playwright", "PostgreSQL", "Pydantic", "React", "Redis", "Tailwind CSS", "TanStack Query", "TypeScript", "Uvicorn", "Vite", "Vitest"];
 MATCH (a:Entity {id: "project:FFRE"}), (b:Entity {id: "project:Shield"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.36, r.`shared` = ["FastAPI", "JWT", "NetworkX", "NumPy", "PostgreSQL", "Pydantic", "React", "Redis", "Requests / HTTPX", "SciPy", "TypeScript", "Uvicorn", "Zustand", "bcrypt", "joblib"];
-MATCH (a:Entity {id: "project:FFRE"}), (b:Entity {id: "project:campusRideshare"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.34, r.`shared` = ["FastAPI", "JWT", "Lucide icons", "NumPy", "PostgreSQL", "Pydantic", "React", "Redis", "Tailwind CSS", "TanStack Query", "TypeScript", "Uvicorn", "Vite", "bcrypt", "pytest"];
