@@ -55,7 +55,7 @@ MERGE (n:Entity {id: "tech:Socket.IO"}) SET n:Technology, n.`name` = "Socket.IO"
 MERGE (n:Entity {id: "lib:npm:socket.io"}) SET n:Library, n.`name` = "socket.io", n.`ecosystem` = "npm", n.`used_by_projects` = 3, n.`technology` = "Socket.IO";
 MERGE (n:Entity {id: "lib:npm:socket.io-client"}) SET n:Library, n.`name` = "socket.io-client", n.`ecosystem` = "npm", n.`used_by_projects` = 3, n.`technology` = "Socket.IO";
 MERGE (n:Entity {id: "concept:Real-time tracking / IoT"}) SET n:Concept, n.`name` = "Real-time tracking / IoT";
-MERGE (n:Entity {id: "project:Labsmart"}) SET n:Project, n.`name` = "Labsmart", n.`title` = "Labsmart", n.`description` = "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.", n.`url` = "https://github.com/Goldypahal/Labsmart", n.`owner` = "Goldypahal", n.`status` = "recent", n.`commits` = 7, n.`files` = 243, n.`first_commit` = "2026-09-09", n.`last_commit` = "2026-10-25", n.`kind` = "product";
+MERGE (n:Entity {id: "project:Labsmart"}) SET n:Project, n.`name` = "Labsmart", n.`title` = "Labsmart", n.`description` = "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.", n.`url` = "https://github.com/Goldypahal/Labsmart", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 12, n.`files` = 254, n.`first_commit` = "2026-09-09", n.`last_commit` = "2026-12-22", n.`kind` = "product";
 MERGE (n:Entity {id: "tech:Matplotlib"}) SET n:Technology, n.`name` = "Matplotlib", n.`category` = "Charts / visualisation";
 MERGE (n:Entity {id: "service:Google Gemini"}) SET n:Service, n.`name` = "Google Gemini", n.`category` = "LLM / GenAI";
 MERGE (n:Entity {id: "concept:Career guidance & skills"}) SET n:Concept, n.`name` = "Career guidance & skills";
@@ -140,8 +140,8 @@ MATCH (a:Entity {id: "component:Skill-Bridge/gd-room"}), (b:Entity {id: "tech:Re
 MATCH (a:Entity {id: "component:Skill-Bridge/code-collab"}), (b:Entity {id: "tech:React Router"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Skill-Bridge"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["aptitude_quiz/backend", "code-collab", "code-collab/server", "gd-room"];
 MATCH (a:Entity {id: "component:Skill-Bridge/gd-room"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
-MATCH (a:Entity {id: "component:Skill-Bridge/aptitude_quiz/backend"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Skill-Bridge/code-collab"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:Skill-Bridge/aptitude_quiz/backend"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Skill-Bridge/code-collab/server"}), (b:Entity {id: "tech:Socket.IO"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Skill-Bridge"}), (b:Entity {id: "tech:Tailwind CSS"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["."];
 MATCH (a:Entity {id: "project:Skill-Bridge"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["."];
@@ -208,6 +208,6 @@ MATCH (a:Entity {id: "person:Om Tiwari"}), (b:Entity {id: "project:Skill-Bridge"
 MATCH (a:Entity {id: "person:Om07092208"}), (b:Entity {id: "project:Skill-Bridge"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 3;
 MATCH (a:Entity {id: "person:naveen7-learn"}), (b:Entity {id: "project:Skill-Bridge"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 2;
 MATCH (a:Entity {id: "project:EV-optimal-charging-planner-for-long-routes"}), (b:Entity {id: "project:Skill-Bridge"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.35, r.`shared` = ["ESLint", "Lucide icons", "React", "Tailwind CSS", "TypeScript", "Vite"];
-MATCH (a:Entity {id: "project:Labsmart"}), (b:Entity {id: "project:Skill-Bridge"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.38, r.`shared` = ["CORS", "ESLint", "Express", "Lucide icons", "React", "React Router", "Tailwind CSS", "TypeScript", "Vite", "dotenv"];
+MATCH (a:Entity {id: "project:Labsmart"}), (b:Entity {id: "project:Skill-Bridge"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.42, r.`shared` = ["CORS", "ESLint", "Express", "Lucide icons", "React", "React Router", "Tailwind CSS", "TypeScript", "Vite", "dotenv"];
 MATCH (a:Entity {id: "project:Skill-Bridge"}), (b:Entity {id: "project:Vatica"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.35, r.`shared` = ["ESLint", "Lucide icons", "React", "React Router", "Tailwind CSS", "TypeScript", "Vite"];
 MATCH (a:Entity {id: "project:Skill-Bridge"}), (b:Entity {id: "project:SAP-hackathon-"}) MERGE (a)-[r:SHARES_CODE_WITH]->(b) SET r.`identical_files` = 18, r.`examples` = ["ai-career-engine/agents/__init__.py", "ai-career-engine/agents/base_agent.py", "ai-career-engine/agents/career_research_agent.py", "ai-career-engine/agents/industry_intelligence_agent.py", "ai-career-engine/agents/learning_agent.py", "ai-career-engine/agents/opportunity_agent.py", "ai-career-engine/agents/profile_intelligence_agent.py", "ai-career-engine/agents/skill_analysis_agent.py"];

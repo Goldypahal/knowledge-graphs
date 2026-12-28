@@ -408,7 +408,7 @@
   },
   {
    "source": "project:EV-optimal-charging-planner-for-long-routes",
-   "target": "language:Python",
+   "target": "language:JavaScript",
    "type": "WRITTEN_IN",
    "props": {
     "files": 1,
@@ -417,7 +417,7 @@
   },
   {
    "source": "project:EV-optimal-charging-planner-for-long-routes",
-   "target": "language:JavaScript",
+   "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
     "files": 1,

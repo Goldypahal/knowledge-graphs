@@ -1885,7 +1885,7 @@
   },
   {
    "source": "project:campusRideshare",
-   "target": "language:SQL",
+   "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
@@ -1894,7 +1894,7 @@
   },
   {
    "source": "project:campusRideshare",
-   "target": "language:Python",
+   "target": "language:SQL",
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,

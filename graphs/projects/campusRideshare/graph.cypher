@@ -221,8 +221,8 @@ MATCH (a:Entity {id: "lib:npm:expo"}), (b:Entity {id: "tech:Expo"}) MERGE (a)-[r
 MATCH (a:Entity {id: "lib:npm:react-native"}), (b:Entity {id: "tech:React Native"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "project:campusRideshare"}), (b:Entity {id: "language:TypeScript"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 156, r.`share` = 0.891;
 MATCH (a:Entity {id: "project:campusRideshare"}), (b:Entity {id: "language:HTML"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 5, r.`share` = 0.029;
-MATCH (a:Entity {id: "project:campusRideshare"}), (b:Entity {id: "language:SQL"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 4, r.`share` = 0.023;
 MATCH (a:Entity {id: "project:campusRideshare"}), (b:Entity {id: "language:Python"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 4, r.`share` = 0.023;
+MATCH (a:Entity {id: "project:campusRideshare"}), (b:Entity {id: "language:SQL"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 4, r.`share` = 0.023;
 MATCH (a:Entity {id: "project:campusRideshare"}), (b:Entity {id: "language:JavaScript"}) MERGE (a)-[r:WRITTEN_IN]->(b) SET r.`files` = 3, r.`share` = 0.017;
 MATCH (a:Entity {id: "project:campusRideshare"}), (b:Entity {id: "component:campusRideshare/ml_service"}) MERGE (a)-[r:HAS_COMPONENT]->(b);
 MATCH (a:Entity {id: "project:campusRideshare"}), (b:Entity {id: "component:campusRideshare/mobile"}) MERGE (a)-[r:HAS_COMPONENT]->(b);

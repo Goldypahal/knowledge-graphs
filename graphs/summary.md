@@ -1,13 +1,14 @@
 # Project knowledge graph: summary
 
-Generated 2026-12-21 10:29 UTC. 625 nodes (364 Library, 109 Technology, 38 Concept, 38 Component, 26 Project, 23 Service, 10 Language, 9 Person, 8 Platform), 2049 relationships.
+Generated 2026-12-28 11:21 UTC. 623 nodes (362 Library, 109 Technology, 38 Concept, 38 Component, 26 Project, 23 Service, 10 Language, 9 Person, 8 Platform), 2045 relationships.
 
 ## Projects
 | Project | Status | Last commit | Main stack | About |
 |---|---|---|---|---|
+| [jarvis](projects/jarvis/index.html) | active | 2026-12-26 | Flask, PyPDF, Pydantic, SQLite, pandas, python-docx | Audio / speech, Personal AI assistant, Career guidance & skills |
+| [Labsmart](projects/Labsmart/index.html) | active | 2026-12-22 | CORS, Express, JWT, PostgreSQL, Prisma, React | Healthcare / diagnostics |
 | [HR-tracker](projects/HR-tracker/index.html) | active | 2026-12-20 | CORS, Capacitor, Express, Helmet, JWT, Kafka | Transportation & mobility, Real-time tracking / IoT, Authentication & access control |
 | [campusRideshare](projects/campusRideshare/index.html) | active | 2026-12-20 | Drizzle ORM, Expo, Express, FastAPI, JWT, NumPy | Transportation & mobility, Women / personal safety, Ride sharing |
-| [jarvis](projects/jarvis/index.html) | active | 2026-12-14 | Flask, PyPDF, Pydantic, SQLite, pandas, python-docx | Audio / speech, Personal AI assistant, Career guidance & skills |
 | [researchpaper1](projects/researchpaper1/index.html) | active | 2026-12-13 | Anthropic API, Hugging Face Transformers, Matplotlib, NumPy, OpenAI API, Optuna | Research paper / benchmark, LLM evaluation, LLM agents |
 | [CPSET](projects/CPSET/index.html) | active | 2026-12-03 | Next.js, Prisma, React, Three.js | Cybersecurity, Education / ed-tech, Authentication & access control |
 | [FFRE](projects/FFRE/index.html) | recent | 2026-11-20 | Alembic, ChromaDB, Cryptography, FastAPI, JWT, LangChain | Retrieval-Augmented Generation (RAG), Vector / hybrid search, Fraud / financial risk |
@@ -17,10 +18,9 @@ Generated 2026-12-21 10:29 UTC. 625 nodes (364 Library, 109 Technology, 38 Conce
 | [Cortex-Hub](projects/Cortex-Hub/index.html) | recent | 2026-11-01 | Anthropic API, CORS, Express, Prisma | Retrieval-Augmented Generation (RAG), Vector / hybrid search, Enterprise AI platform |
 | [Shield](projects/Shield/index.html) | recent | 2026-10-27 | Expo, FastAPI, Firebase, Gradio, JWT, NetworkX | Audio / speech, Route optimisation, Women / personal safety |
 | [Skill-Bridge](projects/Skill-Bridge/index.html) | recent | 2026-10-27 | CORS, Express, Matplotlib, Monaco Editor, NumPy, Pydantic | Education / ed-tech, Career guidance & skills, Collaborative coding / interviews |
-| [Labsmart](projects/Labsmart/index.html) | recent | 2026-10-25 | CORS, Express, JWT, MinIO / S3, PostgreSQL, Prisma | Healthcare / diagnostics |
 | [RAGS](projects/RAGS/index.html) | recent | 2026-10-25 | Hugging Face Datasets, Hugging Face Transformers, Matplotlib, NumPy, PyTorch, SciPy | Retrieval-Augmented Generation (RAG), Research paper / benchmark, LLM evaluation |
 | [researchpaper2-](projects/researchpaper2-/index.html) | recent | 2026-10-06 | Accelerate, Anthropic API, Google Gemini, Hugging Face Datasets, Hugging Face Transformers, Matplotlib | Research paper / benchmark, LLM evaluation, LLM agents |
-| [simple-JWT-authentication](projects/simple-JWT-authentication/index.html) | recent | 2026-09-29 | React, Vite | Authentication & access control |
+| [simple-JWT-authentication](projects/simple-JWT-authentication/index.html) | dormant | 2026-09-29 | React, Vite | Authentication & access control |
 | [GPH](projects/GPH/index.html) | dormant | 2026-09-14 | Alembic, Cryptography, FastAPI, JWT, MinIO / S3, NumPy | Computer vision, Video intelligence / surveillance, Hackathon project |
 | [EV-optimal-charging-planner-for-long-routes](projects/EV-optimal-charging-planner-for-long-routes/index.html) | dormant | 2026-09-09 | React, Vite | Transportation & mobility, Route optimisation, Electric vehicles |
 | [EduSteam](projects/EduSteam/index.html) | dormant | 2026-09-09 | Drizzle ORM, Express, Passport.js, React, Recharts, TanStack Query | Education / ed-tech, Video platform |
@@ -62,6 +62,8 @@ Generated 2026-12-21 10:29 UTC. 625 nodes (364 Library, 109 Technology, 38 Conce
 ## Projects with similar stacks
 - CPSET ↔ EV-optimal-charging-planner-for-long-routes (score 0.38: ESLint, Lucide icons, React, Tailwind CSS, TypeScript)
 - CPSET ↔ Vatica (score 0.38: ESLint, Framer Motion, Lucide icons, React, Tailwind CSS, TypeScript)
+- CPSET ↔ Labsmart (score 0.32: ESLint, Lucide icons, Prisma, React, Tailwind CSS, TypeScript)
+- Cortex-Hub ↔ Labsmart (score 0.32: CORS, ESLint, Express, Prisma, Zod, dotenv)
 - EV-optimal-charging-planner-for-long-routes ↔ Vatica (score 0.6: ESLint, Lucide icons, React, Tailwind CSS, TypeScript, Vite)
 - EV-optimal-charging-planner-for-long-routes ↔ Skill-Bridge (score 0.35: ESLint, Lucide icons, React, Tailwind CSS, TypeScript, Vite)
 - EduSteam ↔ campusRideshare (score 0.45: Drizzle ORM, Express, Framer Motion, Lucide icons, Passport.js, React)
@@ -69,11 +71,11 @@ Generated 2026-12-21 10:29 UTC. 625 nodes (364 Library, 109 Technology, 38 Conce
 - EduSteam ↔ EV-optimal-charging-planner-for-long-routes (score 0.31: Lucide icons, React, Tailwind CSS, TypeScript, Vite)
 - FFRE ↔ campusRideshare (score 0.37: FastAPI, JWT, Lucide icons, NumPy, Playwright, PostgreSQL)
 - FFRE ↔ Shield (score 0.36: FastAPI, JWT, NetworkX, NumPy, PostgreSQL, Pydantic)
-- HR-tracker ↔ Labsmart (score 0.43: Axios, CORS, ESLint, Express, JWT, Lucide icons)
+- HR-tracker ↔ Labsmart (score 0.46: Axios, CORS, ESLint, Express, JWT, Lucide icons)
 - HR-tracker ↔ SHREE (score 0.37: CORS, ESLint, Express, Framer Motion, JWT, Lucide icons)
 - HR-tracker ↔ ResearchReel (score 0.35: Axios, CORS, ESLint, Express, Framer Motion, Helmet)
-- Labsmart ↔ Skill-Bridge (score 0.38: CORS, ESLint, Express, Lucide icons, React, React Router)
-- Labsmart ↔ SHREE (score 0.37: CORS, ESLint, Express, JWT, Lucide icons, React)
+- Labsmart ↔ Skill-Bridge (score 0.42: CORS, ESLint, Express, Lucide icons, React, React Router)
+- Labsmart ↔ SHREE (score 0.4: CORS, ESLint, Express, JWT, Lucide icons, React)
 - MMRA ↔ researchpaper2- (score 0.45: Matplotlib, NumPy, OpenAI API, Rich (CLI), SciPy, Seaborn)
 - MMRA ↔ Multi-Dimensional-Spatio-Temporal-Fusion-Transformer-for-Intermittent-Demand-Forecasting (score 0.41: Matplotlib, NumPy, SciPy, Seaborn, pandas, scikit-learn)
 - Multi-Dimensional-Spatio-Temporal-Fusion-Transformer-for-Intermittent-Demand-Forecasting ↔ researchpaper2- (score 0.33: Matplotlib, NumPy, PyTorch, SciPy, Seaborn, pandas)

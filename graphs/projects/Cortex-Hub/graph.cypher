@@ -42,6 +42,7 @@ MERGE (n:Entity {id: "concept:Enterprise AI platform"}) SET n:Concept, n.`name` 
 MERGE (n:Entity {id: "concept:Audio / speech"}) SET n:Concept, n.`name` = "Audio / speech";
 MERGE (n:Entity {id: "concept:Healthcare / diagnostics"}) SET n:Concept, n.`name` = "Healthcare / diagnostics";
 MERGE (n:Entity {id: "concept:Fraud / financial risk"}) SET n:Concept, n.`name` = "Fraud / financial risk";
+MERGE (n:Entity {id: "project:Labsmart"}) SET n:Project, n.`name` = "Labsmart", n.`title` = "Labsmart", n.`description` = "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.", n.`url` = "https://github.com/Goldypahal/Labsmart", n.`owner` = "Goldypahal", n.`status` = "active", n.`commits` = 12, n.`files` = 254, n.`first_commit` = "2026-09-09", n.`last_commit` = "2026-12-22", n.`kind` = "product";
 MATCH (a:Entity {id: "lib:npm:@prisma/client"}), (b:Entity {id: "tech:Prisma"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:npm:eslint"}), (b:Entity {id: "tech:ESLint"}) MERGE (a)-[r:IMPLEMENTS]->(b);
 MATCH (a:Entity {id: "lib:npm:prisma"}), (b:Entity {id: "tech:Prisma"}) MERGE (a)-[r:IMPLEMENTS]->(b);
@@ -92,3 +93,4 @@ MATCH (a:Entity {id: "project:Cortex-Hub"}), (b:Entity {id: "concept:LLM agents"
 MATCH (a:Entity {id: "project:Cortex-Hub"}), (b:Entity {id: "concept:Healthcare / diagnostics"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 2;
 MATCH (a:Entity {id: "project:Cortex-Hub"}), (b:Entity {id: "concept:Fraud / financial risk"}) MERGE (a)-[r:ABOUT]->(b) SET r.`source` = "readme", r.`mentions` = 2;
 MATCH (a:Entity {id: "person:Goldy Pahal"}), (b:Entity {id: "project:Cortex-Hub"}) MERGE (a)-[r:CONTRIBUTED_TO]->(b) SET r.`commits` = 9;
+MATCH (a:Entity {id: "project:Cortex-Hub"}), (b:Entity {id: "project:Labsmart"}) MERGE (a)-[r:SIMILAR_STACK]->(b) SET r.`score` = 0.32, r.`shared` = ["CORS", "ESLint", "Express", "Prisma", "Zod", "dotenv"];

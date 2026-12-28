@@ -165,7 +165,7 @@
     "description": "A modern React application demonstrating client-side JSON Web Token (JWT) authentication, token generation, storage in localStorage, token decoding, and role-based access control.",
     "url": "https://github.com/Goldypahal/simple-JWT-authentication",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 1,
     "files": 19,
     "first_commit": "2026-09-29",

@@ -1122,11 +1122,11 @@
     "description": "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.",
     "url": "https://github.com/Goldypahal/Labsmart",
     "owner": "Goldypahal",
-    "status": "recent",
-    "commits": 7,
-    "files": 243,
+    "status": "active",
+    "commits": 12,
+    "files": 254,
     "first_commit": "2026-09-09",
-    "last_commit": "2026-10-25",
+    "last_commit": "2026-12-22",
     "kind": "product"
    }
   },
@@ -2796,7 +2796,7 @@
    "target": "project:Labsmart",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.43,
+    "score": 0.46,
     "shared": [
      "Axios",
      "CORS",

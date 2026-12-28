@@ -2419,7 +2419,7 @@
    "label": "Fullstack",
    "type": "Project",
    "props": {
-    "title": "EXP-2/1.2 — Memoized Selectors and Performance",
+    "title": "EXP-1/1.2 — Draft Manager (Frontend)",
     "description": "Full-stack web development lab experiments (React + Vite apps such as a multi-platform post composer).",
     "url": "https://github.com/Goldypahal/Fullstack",
     "owner": "Goldypahal",
@@ -3229,11 +3229,11 @@
     "description": "Hospital-grade LIMS and EMR platform with a backend API, doctor dashboard, lab portal, patient portal and result-entry app.",
     "url": "https://github.com/Goldypahal/Labsmart",
     "owner": "Goldypahal",
-    "status": "recent",
-    "commits": 7,
-    "files": 243,
+    "status": "active",
+    "commits": 12,
+    "files": 254,
     "first_commit": "2026-09-09",
-    "last_commit": "2026-10-25",
+    "last_commit": "2026-12-22",
     "kind": "product"
    }
   },
@@ -3299,15 +3299,6 @@
    }
   },
   {
-   "id": "lib:npm:@prisma/adapter-better-sqlite3",
-   "label": "@prisma/adapter-better-sqlite3",
-   "type": "Library",
-   "props": {
-    "ecosystem": "npm",
-    "used_by_projects": 1
-   }
-  },
-  {
    "id": "lib:npm:@prisma/adapter-pg",
    "label": "@prisma/adapter-pg",
    "type": "Library",
@@ -3323,16 +3314,6 @@
    "props": {
     "ecosystem": "npm",
     "used_by_projects": 2
-   }
-  },
-  {
-   "id": "lib:npm:better-sqlite3",
-   "label": "better-sqlite3",
-   "type": "Library",
-   "props": {
-    "ecosystem": "npm",
-    "used_by_projects": 1,
-    "technology": "SQLite"
    }
   },
   {
@@ -5400,10 +5381,10 @@
     "url": "https://github.com/Goldypahal/jarvis",
     "owner": "Goldypahal",
     "status": "active",
-    "commits": 160,
-    "files": 688,
+    "commits": 168,
+    "files": 691,
     "first_commit": "2026-09-09",
-    "last_commit": "2026-12-14",
+    "last_commit": "2026-12-26",
     "kind": "personal"
    }
   },
@@ -5747,7 +5728,7 @@
     "description": "A modern React application demonstrating client-side JSON Web Token (JWT) authentication, token generation, storage in localStorage, token decoding, and role-based access control.",
     "url": "https://github.com/Goldypahal/simple-JWT-authentication",
     "owner": "Goldypahal",
-    "status": "recent",
+    "status": "dormant",
     "commits": 1,
     "files": 19,
     "first_commit": "2026-09-29",
@@ -7024,7 +7005,7 @@
   },
   {
    "source": "project:EV-optimal-charging-planner-for-long-routes",
-   "target": "language:Python",
+   "target": "language:JavaScript",
    "type": "WRITTEN_IN",
    "props": {
     "files": 1,
@@ -7033,7 +7014,7 @@
   },
   {
    "source": "project:EV-optimal-charging-planner-for-long-routes",
-   "target": "language:JavaScript",
+   "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
     "files": 1,
@@ -10105,18 +10086,6 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-2/1.2",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Fullstack/EXP-1/1.1",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Fullstack/EXP-2/1.1",
    "target": "tech:React",
    "type": "USES",
@@ -10130,6 +10099,18 @@
   },
   {
    "source": "component:Fullstack/EXP-3/1.1",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-2/1.2",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-1/1.1",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -10153,6 +10134,12 @@
    }
   },
   {
+   "source": "component:Fullstack/EXP-3/1.1",
+   "target": "tech:React Router",
+   "type": "USES",
+   "props": {}
+  },
+  {
    "source": "component:Fullstack/EXP-2/1.2",
    "target": "tech:React Router",
    "type": "USES",
@@ -10160,12 +10147,6 @@
   },
   {
    "source": "component:Fullstack/EXP-3/1.2",
-   "target": "tech:React Router",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Fullstack/EXP-3/1.1",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
@@ -10184,7 +10165,7 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-2/1.1",
+   "source": "component:Fullstack/EXP-3/1.1",
    "target": "tech:Redux",
    "type": "USES",
    "props": {}
@@ -10196,13 +10177,13 @@
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-3/1.2",
+   "source": "component:Fullstack/EXP-2/1.1",
    "target": "tech:Redux",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Fullstack/EXP-3/1.1",
+   "source": "component:Fullstack/EXP-3/1.2",
    "target": "tech:Redux",
    "type": "USES",
    "props": {}
@@ -10223,18 +10204,6 @@
    }
   },
   {
-   "source": "component:Fullstack/EXP-2/1.2",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Fullstack/EXP-1/1.1",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Fullstack/EXP-2/1.1",
    "target": "tech:Vite",
    "type": "USES",
@@ -10248,6 +10217,18 @@
   },
   {
    "source": "component:Fullstack/EXP-3/1.1",
+   "target": "tech:Vite",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-2/1.2",
+   "target": "tech:Vite",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Fullstack/EXP-1/1.1",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -12408,8 +12389,8 @@
    "target": "language:JavaScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 104,
-    "share": 0.698
+    "files": 107,
+    "share": 0.686
    }
   },
   {
@@ -12417,8 +12398,8 @@
    "target": "language:TypeScript",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 25,
-    "share": 0.168
+    "files": 29,
+    "share": 0.186
    }
   },
   {
@@ -12427,7 +12408,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 7,
-    "share": 0.047
+    "share": 0.045
    }
   },
   {
@@ -12436,7 +12417,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 6,
-    "share": 0.04
+    "share": 0.038
    }
   },
   {
@@ -12445,7 +12426,7 @@
    "type": "WRITTEN_IN",
    "props": {
     "files": 5,
-    "share": 0.034
+    "share": 0.032
    }
   },
   {
@@ -12491,6 +12472,12 @@
    }
   },
   {
+   "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:Axios",
+   "type": "USES",
+   "props": {}
+  },
+  {
    "source": "component:Labsmart/lab-portal",
    "target": "tech:Axios",
    "type": "USES",
@@ -12498,12 +12485,6 @@
   },
   {
    "source": "component:Labsmart/patient-portal",
-   "target": "tech:Axios",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Labsmart/doctor-dashboard",
    "target": "tech:Axios",
    "type": "USES",
    "props": {}
@@ -12544,12 +12525,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/patient-portal",
-   "target": "tech:ESLint",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/doctor-dashboard",
    "target": "tech:ESLint",
    "type": "USES",
@@ -12557,6 +12532,12 @@
   },
   {
    "source": "component:Labsmart/lab-portal",
+   "target": "tech:ESLint",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/patient-portal",
    "target": "tech:ESLint",
    "type": "USES",
    "props": {}
@@ -12613,12 +12594,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/patient-portal",
-   "target": "tech:Lucide icons",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/doctor-dashboard",
    "target": "tech:Lucide icons",
    "type": "USES",
@@ -12631,14 +12606,10 @@
    "props": {}
   },
   {
-   "source": "project:Labsmart",
-   "target": "tech:MinIO / S3",
+   "source": "component:Labsmart/patient-portal",
+   "target": "tech:Lucide icons",
    "type": "USES",
-   "props": {
-    "via": [
-     "."
-    ]
-   }
+   "props": {}
   },
   {
    "source": "project:Labsmart",
@@ -12693,12 +12664,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/patient-portal",
-   "target": "tech:React",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/doctor-dashboard",
    "target": "tech:React",
    "type": "USES",
@@ -12706,6 +12671,12 @@
   },
   {
    "source": "component:Labsmart/lab-portal",
+   "target": "tech:React",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/patient-portal",
    "target": "tech:React",
    "type": "USES",
    "props": {}
@@ -12723,6 +12694,12 @@
    }
   },
   {
+   "source": "component:Labsmart/doctor-dashboard",
+   "target": "tech:React Router",
+   "type": "USES",
+   "props": {}
+  },
+  {
    "source": "component:Labsmart/lab-portal",
    "target": "tech:React Router",
    "type": "USES",
@@ -12730,12 +12707,6 @@
   },
   {
    "source": "component:Labsmart/patient-portal",
-   "target": "tech:React Router",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "component:Labsmart/doctor-dashboard",
    "target": "tech:React Router",
    "type": "USES",
    "props": {}
@@ -12759,22 +12730,6 @@
   },
   {
    "source": "project:Labsmart",
-   "target": "tech:SQLite",
-   "type": "USES",
-   "props": {
-    "via": [
-     "backend"
-    ]
-   }
-  },
-  {
-   "source": "component:Labsmart/backend",
-   "target": "tech:SQLite",
-   "type": "USES",
-   "props": {}
-  },
-  {
-   "source": "project:Labsmart",
    "target": "tech:Tailwind CSS",
    "type": "USES",
    "props": {
@@ -12787,7 +12742,7 @@
    }
   },
   {
-   "source": "component:Labsmart/lab-portal",
+   "source": "component:Labsmart/doctor-dashboard",
    "target": "tech:Tailwind CSS",
    "type": "USES",
    "props": {}
@@ -12799,7 +12754,7 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/doctor-dashboard",
+   "source": "component:Labsmart/lab-portal",
    "target": "tech:Tailwind CSS",
    "type": "USES",
    "props": {}
@@ -12840,12 +12795,6 @@
    "props": {}
   },
   {
-   "source": "component:Labsmart/patient-portal",
-   "target": "tech:Vite",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Labsmart/doctor-dashboard",
    "target": "tech:Vite",
    "type": "USES",
@@ -12853,6 +12802,12 @@
   },
   {
    "source": "component:Labsmart/lab-portal",
+   "target": "tech:Vite",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Labsmart/patient-portal",
    "target": "tech:Vite",
    "type": "USES",
    "props": {}
@@ -12914,16 +12869,6 @@
      "doctor-dashboard",
      "lab-portal",
      "patient-portal"
-    ]
-   }
-  },
-  {
-   "source": "project:Labsmart",
-   "target": "lib:npm:@prisma/adapter-better-sqlite3",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "backend"
     ]
    }
   },
@@ -13101,22 +13046,6 @@
      "backend"
     ]
    }
-  },
-  {
-   "source": "project:Labsmart",
-   "target": "lib:npm:better-sqlite3",
-   "type": "DEPENDS_ON",
-   "props": {
-    "via": [
-     "backend"
-    ]
-   }
-  },
-  {
-   "source": "lib:npm:better-sqlite3",
-   "target": "tech:SQLite",
-   "type": "IMPLEMENTS",
-   "props": {}
   },
   {
    "source": "project:Labsmart",
@@ -13408,16 +13337,6 @@
   },
   {
    "source": "project:Labsmart",
-   "target": "service:MinIO / S3",
-   "type": "CONNECTS_TO",
-   "props": {
-    "detected_from": [
-     "docker-compose"
-    ]
-   }
-  },
-  {
-   "source": "project:Labsmart",
    "target": "service:OpenRouteService",
    "type": "CONNECTS_TO",
    "props": {
@@ -13462,6 +13381,12 @@
   },
   {
    "source": "project:Labsmart",
+   "target": "platform:GitHub Actions",
+   "type": "AUTOMATED_BY",
+   "props": {}
+  },
+  {
+   "source": "project:Labsmart",
    "target": "concept:Healthcare / diagnostics",
    "type": "ABOUT",
    "props": {
@@ -13474,7 +13399,7 @@
    "target": "project:Labsmart",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 7
+    "commits": 12
    }
   },
   {
@@ -16966,7 +16891,7 @@
   },
   {
    "source": "project:SAP-hackathon-",
-   "target": "language:JavaScript",
+   "target": "language:CSS",
    "type": "WRITTEN_IN",
    "props": {
     "files": 1,
@@ -16975,7 +16900,7 @@
   },
   {
    "source": "project:SAP-hackathon-",
-   "target": "language:CSS",
+   "target": "language:JavaScript",
    "type": "WRITTEN_IN",
    "props": {
     "files": 1,
@@ -17895,13 +17820,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/routing",
+   "source": "component:Shield/backend",
    "target": "tech:FastAPI",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/backend",
+   "source": "component:Shield/backend/routing",
    "target": "tech:FastAPI",
    "type": "USES",
    "props": {}
@@ -17975,13 +17900,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/routing",
+   "source": "component:Shield/backend",
    "target": "tech:NetworkX",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/backend",
+   "source": "component:Shield/backend/routing",
    "target": "tech:NetworkX",
    "type": "USES",
    "props": {}
@@ -18001,25 +17926,25 @@
    }
   },
   {
-   "source": "component:Shield/backend/routing",
-   "target": "tech:NumPy",
-   "type": "USES",
-   "props": {}
-  },
-  {
    "source": "component:Shield/app/assets/models",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/backend/ml/models/scream_detection",
+   "source": "component:Shield/backend",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/backend",
+   "source": "component:Shield/backend/routing",
+   "target": "tech:NumPy",
+   "type": "USES",
+   "props": {}
+  },
+  {
+   "source": "component:Shield/backend/ml/models/scream_detection",
    "target": "tech:NumPy",
    "type": "USES",
    "props": {}
@@ -18224,13 +18149,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/routing",
+   "source": "component:Shield/backend",
    "target": "tech:Uvicorn",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/backend",
+   "source": "component:Shield/backend/routing",
    "target": "tech:Uvicorn",
    "type": "USES",
    "props": {}
@@ -18315,13 +18240,13 @@
    }
   },
   {
-   "source": "component:Shield/backend/routing",
+   "source": "component:Shield/backend",
    "target": "tech:pytest",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Shield/backend",
+   "source": "component:Shield/backend/routing",
    "target": "tech:pytest",
    "type": "USES",
    "props": {}
@@ -19563,13 +19488,13 @@
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/aptitude_quiz/backend",
+   "source": "component:Skill-Bridge/code-collab",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
   },
   {
-   "source": "component:Skill-Bridge/code-collab",
+   "source": "component:Skill-Bridge/aptitude_quiz/backend",
    "target": "tech:Socket.IO",
    "type": "USES",
    "props": {}
@@ -20617,7 +20542,7 @@
   },
   {
    "source": "project:campusRideshare",
-   "target": "language:SQL",
+   "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
@@ -20626,7 +20551,7 @@
   },
   {
    "source": "project:campusRideshare",
-   "target": "language:Python",
+   "target": "language:SQL",
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
@@ -22519,8 +22444,8 @@
    "target": "language:Python",
    "type": "WRITTEN_IN",
    "props": {
-    "files": 258,
-    "share": 0.608
+    "files": 259,
+    "share": 0.609
    }
   },
   {
@@ -22552,7 +22477,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "language:SQL",
+   "target": "language:CSS",
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
@@ -22561,7 +22486,7 @@
   },
   {
    "source": "project:jarvis",
-   "target": "language:CSS",
+   "target": "language:SQL",
    "type": "WRITTEN_IN",
    "props": {
     "files": 4,
@@ -22778,7 +22703,7 @@
    "target": "project:jarvis",
    "type": "CONTRIBUTED_TO",
    "props": {
-    "commits": 160
+    "commits": 168
    }
   },
   {
@@ -24129,6 +24054,39 @@
    }
   },
   {
+   "source": "project:CPSET",
+   "target": "project:Labsmart",
+   "type": "SIMILAR_STACK",
+   "props": {
+    "score": 0.32,
+    "shared": [
+     "ESLint",
+     "Lucide icons",
+     "Prisma",
+     "React",
+     "Tailwind CSS",
+     "TypeScript",
+     "Zod"
+    ]
+   }
+  },
+  {
+   "source": "project:Cortex-Hub",
+   "target": "project:Labsmart",
+   "type": "SIMILAR_STACK",
+   "props": {
+    "score": 0.32,
+    "shared": [
+     "CORS",
+     "ESLint",
+     "Express",
+     "Prisma",
+     "Zod",
+     "dotenv"
+    ]
+   }
+  },
+  {
    "source": "project:EV-optimal-charging-planner-for-long-routes",
    "target": "project:Vatica",
    "type": "SIMILAR_STACK",
@@ -24270,7 +24228,7 @@
    "target": "project:Labsmart",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.43,
+    "score": 0.46,
     "shared": [
      "Axios",
      "CORS",
@@ -24344,7 +24302,7 @@
    "target": "project:Skill-Bridge",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.38,
+    "score": 0.42,
     "shared": [
      "CORS",
      "ESLint",
@@ -24364,7 +24322,7 @@
    "target": "project:SHREE",
    "type": "SIMILAR_STACK",
    "props": {
-    "score": 0.37,
+    "score": 0.4,
     "shared": [
      "CORS",
      "ESLint",

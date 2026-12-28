@@ -158,8 +158,8 @@ MATCH (a:Entity {id: "component:Shield/app"}), (b:Entity {id: "tech:Axios"}) MER
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:Expo"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["app"];
 MATCH (a:Entity {id: "component:Shield/app"}), (b:Entity {id: "tech:Expo"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:FastAPI"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "backend/routing", "imports"];
-MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:FastAPI"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/backend"}), (b:Entity {id: "tech:FastAPI"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:FastAPI"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:Firebase"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["app"];
 MATCH (a:Entity {id: "component:Shield/app"}), (b:Entity {id: "tech:Firebase"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:Gradio"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["app/assets/models", "backend/ml/models/scream_detection"];
@@ -168,13 +168,13 @@ MATCH (a:Entity {id: "component:Shield/app/assets/models"}), (b:Entity {id: "tec
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:JWT"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "imports"];
 MATCH (a:Entity {id: "component:Shield/backend"}), (b:Entity {id: "tech:JWT"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:NetworkX"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "backend/routing", "imports"];
-MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:NetworkX"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/backend"}), (b:Entity {id: "tech:NetworkX"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:NetworkX"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["app/assets/models", "backend", "backend/ml/models/scream_detection", "backend/routing", "imports"];
-MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/app/assets/models"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
-MATCH (a:Entity {id: "component:Shield/backend/ml/models/scream_detection"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/backend"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:Shield/backend/ml/models/scream_detection"}), (b:Entity {id: "tech:NumPy"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:OSMnx"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend/routing", "imports"];
 MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:OSMnx"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:PostgreSQL"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "imports"];
@@ -198,8 +198,8 @@ MATCH (a:Entity {id: "component:Shield/backend"}), (b:Entity {id: "tech:Twilio"}
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["app"];
 MATCH (a:Entity {id: "component:Shield/app"}), (b:Entity {id: "tech:TypeScript"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:Uvicorn"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "backend/routing", "imports"];
-MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:Uvicorn"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/backend"}), (b:Entity {id: "tech:Uvicorn"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:Uvicorn"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:Zustand"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["app"];
 MATCH (a:Entity {id: "component:Shield/app"}), (b:Entity {id: "tech:Zustand"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:bcrypt"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "imports"];
@@ -209,8 +209,8 @@ MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:librosa"}) MERGE (
 MATCH (a:Entity {id: "component:Shield/backend/ml/models/scream_detection"}), (b:Entity {id: "tech:librosa"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/app/assets/models"}), (b:Entity {id: "tech:librosa"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:pytest"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["backend", "backend/routing", "imports"];
-MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:pytest"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "component:Shield/backend"}), (b:Entity {id: "tech:pytest"}) MERGE (a)-[r:USES]->(b);
+MATCH (a:Entity {id: "component:Shield/backend/routing"}), (b:Entity {id: "tech:pytest"}) MERGE (a)-[r:USES]->(b);
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "tech:scikit-learn"}) MERGE (a)-[r:USES]->(b) SET r.`via` = ["imports"];
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "lib:npm:@expo/vector-icons"}) MERGE (a)-[r:DEPENDS_ON]->(b) SET r.`via` = ["app"];
 MATCH (a:Entity {id: "project:Shield"}), (b:Entity {id: "lib:npm:@maplibre/maplibre-react-native"}) MERGE (a)-[r:DEPENDS_ON]->(b) SET r.`via` = ["app"];
